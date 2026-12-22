@@ -21,7 +21,7 @@ val googleMapsAPIKey =
 
 val gmsImplementation: Configuration by configurations.creating
 
-val versionNameValue = "0.1.1" // Trailkeep's own version (OwnTracks base: 2.6.0)
+val versionNameValue = "0.1.2" // Trailkeep's own version (OwnTracks base: 2.6.0)
 
 fun generateVersionCode(versionName: String): Int {
   val parts = versionName.split(".")
