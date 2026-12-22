@@ -29,6 +29,8 @@ Trailkeep is provided as is, without warranty of any kind. It is not medically o
 
 - **App ID:** `io.github.stoyanovdenislav.trailkeep`. It installs next to OwnTracks; the two don't share data.
 - **Releases:** signed APKs on GitHub Releases, which can be followed with Obtainium. IzzyOnDroid and F-Droid listings are being prepared.
+- **Signing certificate** (SHA-256), to check that an APK is really from this project:
+  `09:99:81:95:9F:50:78:66:FC:8D:28:E4:BB:1C:F5:E2:61:BB:CC:1D:7B:76:C6:D3:15:17:93:B4:BD:81:69:D6`
 - **Making a release:** see [fdroid/RELEASING.md](fdroid/RELEASING.md).
 
 ## Hosting and name

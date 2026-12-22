@@ -11,6 +11,8 @@ keytool -genkeypair -v -keystore ~/trailkeep.release.keystore.jks \
   -alias trailkeep -keyalg RSA -keysize 4096 -validity 36500
 ```
 
+On a Mac, the `keytool` that comes with macOS is only a placeholder that says "Unable to locate a Java Runtime". Use the one from Homebrew's OpenJDK instead: `/opt/homebrew/opt/openjdk@21/bin/keytool`. Or add `export PATH="/opt/homebrew/opt/openjdk@21/bin:$PATH"` to `~/.zshrc`.
+
 - **Choose a long passphrase** and keep it in your password manager.
 - **Back up the `.jks` file in two places**, and not in the git repository. `*.jks` is git-ignored anyway.
 - **Note the certificate fingerprint** for the README and for IzzyOnDroid:
@@ -20,6 +22,7 @@ keytool -genkeypair -v -keystore ~/trailkeep.release.keystore.jks \
 
 ```sh
 cd project
+export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home   # macOS with Homebrew's OpenJDK
 export KEYSTORE_FILE=~/trailkeep.release.keystore.jks KEY_ALIAS=trailkeep
 read -s KEYSTORE_PASSPHRASE && export KEYSTORE_PASSPHRASE
 ./gradlew :app:assembleOssRelease
