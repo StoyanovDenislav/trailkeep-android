@@ -18,18 +18,18 @@
     <string name="accept">Glac leis</string>
     <string name="addWaypoint">Cuir pointe bealaigh leis</string>
     <string name="aLocation">réigiún</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Más mian leat go mbaileoidh OwnTracks sonraí suímh fiú nuair atá sé ag rith sa chúlra, tá cead breise ag teastáil chun ligean do OwnTracks suíomhanna a fháil \"an t-am ar fad\".</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Más mian leat go mbaileoidh Trailkeep sonraí suímh fiú nuair atá sé ag rith sa chúlra, tá cead breise ag teastáil chun ligean do Trailkeep suíomhanna a fháil \"an t-am ar fad\".</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Cead suímh sa chúlra</string>
-    <string name="backgroundLocationRestrictionNotificationText">Cuireann an leagan seo de Android cosc ar OwnTracks suíomhanna a fháil nuair a thosaítear é sa chúlra, go dtí go n-osclaítear an aip. Tapáil an fógra seo chun an aip a oscailt agus rianú suímh a thosú.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Cuireann an leagan seo de Android cosc ar Trailkeep suíomhanna a fháil nuair a thosaítear é sa chúlra, go dtí go n-osclaítear an aip. Tapáil an fógra seo chun an aip a oscailt agus rianú suímh a thosú.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Rianú suímh ar sos</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Socruithe barrfheabhsaithe ceallraí</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Má dhíolmhaíonn tú OwnTracks ó bharrfheabhsú ceallraí, b\'fhéidir go rianóidh sé suíomhanna níos iontaofa agus go bhfanfaidh sé i dteagmháil leis an bhfreastalaí.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Má dhíolmhaíonn tú Trailkeep ó bharrfheabhsú ceallraí, b\'fhéidir go rianóidh sé suíomhanna níos iontaofa agus go bhfanfaidh sé i dteagmháil leis an bhfreastalaí.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Barrfheabhsú ceallraí</string>
     <string name="cancel">Cealaigh</string>
     <string name="navigateUp">Téigh suas</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Oscail socruithe</string>
-    <string name="certificateMigrationRequiredNotificationText">Úsáideann OwnTracks teastais TLS ó stór teastas an ghléis anois.\n\nMá bhí CA saincheaptha nó teastais chliaint TLS in úsáid agat, cuir iad le stór teastas an ghléis, le do thoil.</string>
+    <string name="certificateMigrationRequiredNotificationText">Úsáideann Trailkeep teastais TLS ó stór teastas an ghléis anois.\n\nMá bhí CA saincheaptha nó teastais chliaint TLS in úsáid agat, cuir iad le stór teastas an ghléis, le do thoil.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Tá imirce teastas ag teastáil</string>
     <string name="clear_log">Glan</string>
     <string name="logViewerClearMessage">Bainfear iad freisin as aon logaí a roinnfidh tú ina dhiaidh seo.</string>
@@ -73,20 +73,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Scrios</string>
     <string name="deleteWaypointTitle">Scrios pointe bealaigh</string>
     <string name="description">Cur síos</string>
-    <string name="deviceLocationDisabledDialogMessage">Tá seirbhísí suímh múchta ar an ngléas seo faoi láthair, mar sin ní féidir le OwnTracks do shuíomh reatha a rianú.\n\nChun é seo a cheadú, cuir Suíomh ar siúl i socruithe an ghléis, le do thoil.</string>
+    <string name="deviceLocationDisabledDialogMessage">Tá seirbhísí suímh múchta ar an ngléas seo faoi láthair, mar sin ní féidir le Trailkeep do shuíomh reatha a rianú.\n\nChun é seo a cheadú, cuir Suíomh ar siúl i socruithe an ghléis, le do thoil.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Socruithe suímh</string>
     <string name="deviceLocationDisabledDialogTitle">Suíomh an ghléis múchta</string>
     <string name="DISCONNECTED">Dícheangailte</string>
     <string name="divider">Deighilteoir</string>
     <string name="done_heading">Déanta</string>
-    <string name="enjoy_description">Roghnaigh sainroghanna ón roghchlár (nó úsáid an nasc thíos) agus cumraigh OwnTracks do d\'fhreastalaí sula n-úsáideann tú é</string>
+    <string name="enjoy_description">Roghnaigh sainroghanna ón roghchlár (nó úsáid an nasc thíos) agus cumraigh Trailkeep do d\'fhreastalaí sula n-úsáideann tú é</string>
     <string name="ERROR">Earráid</string>
     <string name="ERROR_CONFIGURATION">Cumraíocht neamhiomlán</string>
     <string name="errorPreferencesImportFailed">Theip ar an iompórtáil: %s</string>
     <string name="events">Imeachtaí</string>
     <string name="exportConfiguration">Easpórtáil</string>
     <string name="exportLogFilePrompt">Easpórtáil comhad loga</string>
-    <string name="exportLogFileSubject">Comhad loga OwnTracks</string>
+    <string name="exportLogFileSubject">Comhad loga Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Foilsigh pointí bealaigh</string>
     <string name="fixProblemLabel">Deisigh</string>
     <string name="geocoderDisabled">Tá an tseirbhís gheochódaithe díchumasaithe</string>
@@ -97,7 +97,7 @@
     <string name="geocoderRateLimited">Tá teorainn ráta curtha ar an tseirbhís gheochódaithe. Ní dhéanfar iarracht arís go dtí %s</string>
     <string name="geocoderUnavailable">Níl an tseirbhís gheochódaithe ar fáil faoi láthair</string>
     <string name="icon_description_done">Déanta</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Rabhadh</string>
     <string name="IDLE">Díomhaoin</string>
     <string name="importConfig">Iompórtáil</string>
@@ -123,7 +123,7 @@
         <item quantity="other">%d socrú gan athrú</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Níor tugadh cead suímh</string>
-    <string name="locationPermissionRequestDialogMessage">Chun do shuíomh reatha a rianú, tabhair ceadanna suímh do OwnTracks, le do thoil.</string>
+    <string name="locationPermissionRequestDialogMessage">Chun do shuíomh reatha a rianú, tabhair ceadanna suímh do Trailkeep, le do thoil.</string>
     <string name="locationPermissionRequestDialogTitle">Iarratas ar chead suímh</string>
     <string name="logViewerActivityTitle">Logaí</string>
     <string name="longitude">Domhanfhad</string>
@@ -174,9 +174,9 @@
     <string name="play_services_now_available">Tá Google Play Services ar fáil anois</string>
     <string name="play_services_update_required">Tá nuashonrú Google Play Services ag teastáil</string>
     <string name="preferencesAdvanced">Ardleibhéal</string>
-    <string name="preferencesAdvancedAutostartWarning">Cuireann an leagan seo de Android cosc ar OwnTracks suíomhanna a fháil nuair a thosaítear é go huathoibríoch agus an gléas á thosú, go dtí go n-osclaítear an aip.</string>
+    <string name="preferencesAdvancedAutostartWarning">Cuireann an leagan seo de Android cosc ar Trailkeep suíomhanna a fháil nuair a thosaítear é go huathoibríoch agus an gléas á thosú, go dtí go n-osclaítear an aip.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Polasaí príobháideachais OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Chun geochódóir OpenCage a úsáid, seolfaidh OwnTracks gach suíomh a phróiseálann sé chuig OpenCage thar cheangal atá criptithe le TLS.\n\nTá polasaí príobháideachais OpenCage le fáil <a href="https://opencagedata.com/api#privacy">ar a suíomh gréasáin</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Chun geochódóir OpenCage a úsáid, seolfaidh Trailkeep gach suíomh a phróiseálann sé chuig OpenCage thar cheangal atá criptithe le TLS.\n\nTá polasaí príobháideachais OpenCage le fáil <a href="https://opencagedata.com/api#privacy">ar a suíomh gréasáin</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Polasaí príobháideachais OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Glac leis</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Cealaigh</string>
@@ -361,7 +361,7 @@
     <string name="statusLocationPermissionsFineBackground">Beacht (ar fáil sa chúlra)</string>
     <string name="statusLocationPermissionsUnknown">Anaithnid</string>
     <string name="statusLocationPermissionsPromptTitle">Suíomh sa chúlra</string>
-    <string name="statusLocationPermissionsPromptText">Más mian leat suíomhanna a rianú go huathoibríoch sa chúlra, is féidir leat ceadanna suímh sa chúlra a chumasú trí rochtain ar do shuíomh a thabhairt do OwnTracks \"an t-am ar fad\".</string>
+    <string name="statusLocationPermissionsPromptText">Más mian leat suíomhanna a rianú go huathoibríoch sa chúlra, is féidir leat ceadanna suímh sa chúlra a chumasú trí rochtain ar do shuíomh a thabhairt do Trailkeep \"an t-am ar fad\".</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Socruithe na haipe</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Cealaigh</string>
     <string name="title_activity_about">Maidir leis</string>
@@ -385,24 +385,24 @@
     <string name="welcome_connection_setup_description">Oibríonn OwnTracks trí do shonraí suímh a sheoladh chuig freastalaí atá agat féin (nó ag duine a bhfuil muinín agat as), ionas go bhfanann smacht agat ar do chuid sonraí.\n\nBí cinnte go bhfuil sonraí ceangail d\'fhreastalaí ar eolas agat, cibé an bhfuil sé inrochtana thar HTTPS nó MQTT, agus aon dintiúir logála isteach.\n\nNuair a bheidh an chuid fáilte seo críochnaithe agat, beidh ort an aip a chumrú le sonraí an fhreastalaí, in Sainroghanna→Ceangal.\n\nLe haghaidh tuilleadh sonraí, féach ar an OwnTracks Booklet.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Oscail an Booklet</string>
     <string name="welcome_connection_setup_title">Socraigh ceangal</string>
-    <string name="welcome_description">Cabhróidh na céimeanna seo a leanas leat tosú le OwnTracks</string>
+    <string name="welcome_description">Cabhróidh na céimeanna seo a leanas leat tosú le Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Oscail Sainroghanna</string>
     <string name="welcome_heading">Fáilte</string>
     <string name="welcome_background_location_permission_request">Iarr cead cúlra</string>
     <string name="welcome_location_permission_title">Ceadanna suímh</string>
-    <string name="welcome_location_permission_description">Chun do shuíomh reatha a fháil agus é a sheoladh chuig do chríochphointe OwnTracks, teastaíonn do chead ó OwnTracks chun rochtain a fháil ar shuíomh do ghléis.\n\nIs féidir leat athbhreithniú a dhéanamh ar an gcead seo ón leathanach Stádas.\n\nD\'fhéadfadh cead suímh sa chúlra minicíocht agus iontaofacht na sonraí suímh a fheabhsú, ag brath ar do ghléas agus ar do chumraíocht.</string>
+    <string name="welcome_location_permission_description">Chun do shuíomh reatha a fháil agus é a sheoladh chuig do chríochphointe Trailkeep, teastaíonn do chead ó Trailkeep chun rochtain a fháil ar shuíomh do ghléis.\n\nIs féidir leat athbhreithniú a dhéanamh ar an gcead seo ón leathanach Stádas.\n\nD\'fhéadfadh cead suímh sa chúlra minicíocht agus iontaofacht na sonraí suímh a fheabhsú, ag brath ar do ghléas agus ar do chumraíocht.</string>
     <string name="welcome_location_permission_granted">Ceadanna suímh tugtha</string>
     <string name="welcome_location_permission_request">Iarr cead</string>
     <string name="welcome_notification_permission_title">Ceadanna fógraí</string>
-    <string name="welcome_notification_permission_description">Chun feidhmiú go hiomlán, teastaíonn do chead ó OwnTracks chun roinnt fógraí a thaispeáint.\n\nTaispeánfar fógra buan chun rianú suímh agus an ceangal a choinneáil beo, agus is féidir leat fógraí a chur ar siúl freisin do theagmhálaithe a théann isteach i bpointí bealaigh nó a fhágann iad.</string>
+    <string name="welcome_notification_permission_description">Chun feidhmiú go hiomlán, teastaíonn do chead ó Trailkeep chun roinnt fógraí a thaispeáint.\n\nTaispeánfar fógra buan chun rianú suímh agus an ceangal a choinneáil beo, agus is féidir leat fógraí a chur ar siúl freisin do theagmhálaithe a théann isteach i bpointí bealaigh nó a fhágann iad.</string>
     <string name="welcome_notification_permission_granted">Ceadanna fógraí tugtha</string>
     <string name="welcome_notification_permission_request">Iarr cead</string>
-    <string name="welcome_play_description">Teastaíonn Google Play Services ó OwnTracks</string>
+    <string name="welcome_play_description">Teastaíonn Google Play Services ó Trailkeep</string>
     <string name="welcome_play_heading">Google Play Services</string>
     <string name="waypointMigrationErrorNotificationTitle">Earráid agus pointí bealaigh á n-aistriú</string>
     <string name="waypointMigrationErrorNotificationText">Tharla earráid agus pointí bealaigh á n-aistriú. B\'fhéidir nár aistríodh cuid acu, mar sin seiceáil na logaí agus cuir leis arís iad.</string>
     <string name="welcomeFixIssue">Deisigh</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Theip ar roinnt comhpháirteanna tosú i gceart, mar sin b\'fhéidir nach n-oibreoidh OwnTracks i gceart. B\'fhéidir go mbeidh ort an aip a athshuiteáil nó sonraí an úsáideora a ghlanadh.\n\nSeiceáil na logaí le haghaidh tuilleadh sonraí, le do thoil.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Theip ar roinnt comhpháirteanna tosú i gceart, mar sin b\'fhéidir nach n-oibreoidh Trailkeep i gceart. B\'fhéidir go mbeidh ort an aip a athshuiteáil nó sonraí an úsáideora a ghlanadh.\n\nSeiceáil na logaí le haghaidh tuilleadh sonraí, le do thoil.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Oscail socruithe na haipe</string>
     <string name="workmanagerInitializationErrorDialogTitle">Earráid túsaithe</string>
     <string name="navigation_drawer_open">Oscail an tarraiceán nascleanúna</string>

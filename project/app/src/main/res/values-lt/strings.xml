@@ -17,18 +17,18 @@
     <string name="accept">Priimti</string>
     <string name="addWaypoint">Pridėti tašką</string>
     <string name="aLocation">regionas</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Jei norite, kad OwnTracks rinktų vietos duomenis ir veikdama fone, reikia papildomo leidimo, kad OwnTracks galėtų gauti vietą „visada“.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Jei norite, kad Trailkeep rinktų vietos duomenis ir veikdama fone, reikia papildomo leidimo, kad Trailkeep galėtų gauti vietą „visada“.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Vietos leidimas fone</string>
-    <string name="backgroundLocationRestrictionNotificationText">Ši Android versija neleidžia OwnTracks gauti vietos, kai ji paleista fone, kol programėlė neatidaryta. Palieskite šį pranešimą, kad atidarytumėte programėlę ir pradėtumėte sekti vietą.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Ši Android versija neleidžia Trailkeep gauti vietos, kai ji paleista fone, kol programėlė neatidaryta. Palieskite šį pranešimą, kad atidarytumėte programėlę ir pradėtumėte sekti vietą.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Vietos sekimas pristabdytas</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Akumuliatoriaus optimizavimo nustatymai</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Jei OwnTracks bus pašalinta iš akumuliatoriaus optimizavimo, ji galės patikimiau sekti vietą ir palaikyti ryšį su serveriu.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Jei Trailkeep bus pašalinta iš akumuliatoriaus optimizavimo, ji galės patikimiau sekti vietą ir palaikyti ryšį su serveriu.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Akumuliatoriaus optimizavimas</string>
     <string name="cancel">Atšaukti</string>
     <string name="navigateUp">Grįžti aukštyn</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Atidaryti nustatymus</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks dabar naudoja TLS sertifikatus iš įrenginio sertifikatų saugyklos.\n\nJei naudojote pasirinktinį CA arba TLS kliento sertifikatus, pridėkite juos į įrenginio sertifikatų saugyklą.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep dabar naudoja TLS sertifikatus iš įrenginio sertifikatų saugyklos.\n\nJei naudojote pasirinktinį CA arba TLS kliento sertifikatus, pridėkite juos į įrenginio sertifikatų saugyklą.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Reikia perkelti sertifikatus</string>
     <string name="clear_log">Išvalyti</string>
     <string name="logViewerClearMessage">Jie taip pat bus pašalinti iš žurnalų, kuriais bendrinsite vėliau.</string>
@@ -72,20 +72,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Ištrinti</string>
     <string name="deleteWaypointTitle">Ištrinti tašką</string>
     <string name="description">Aprašas</string>
-    <string name="deviceLocationDisabledDialogMessage">Šiame įrenginyje vietos paslaugos šiuo metu išjungtos, todėl OwnTracks negali nustatyti jūsų dabartinės vietos.\n\nNorėdami tai leisti, įjunkite vietą įrenginio nustatymuose.</string>
+    <string name="deviceLocationDisabledDialogMessage">Šiame įrenginyje vietos paslaugos šiuo metu išjungtos, todėl Trailkeep negali nustatyti jūsų dabartinės vietos.\n\nNorėdami tai leisti, įjunkite vietą įrenginio nustatymuose.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Vietos nustatymai</string>
     <string name="deviceLocationDisabledDialogTitle">Įrenginio vieta išjungta</string>
     <string name="DISCONNECTED">Atsijungta</string>
     <string name="divider">Skirtukas</string>
     <string name="done_heading">Atlikta</string>
-    <string name="enjoy_description">Prieš pradėdami naudotis, meniu atidarykite nustatymus (arba naudokite toliau esančią nuorodą) ir sukonfigūruokite OwnTracks savo serveriui</string>
+    <string name="enjoy_description">Prieš pradėdami naudotis, meniu atidarykite nustatymus (arba naudokite toliau esančią nuorodą) ir sukonfigūruokite Trailkeep savo serveriui</string>
     <string name="ERROR">Klaida</string>
     <string name="ERROR_CONFIGURATION">Konfigūracija nebaigta</string>
     <string name="errorPreferencesImportFailed">Importuoti nepavyko: %s</string>
     <string name="events">Įvykiai</string>
     <string name="exportConfiguration">Eksportuoti</string>
     <string name="exportLogFilePrompt">Eksportuoti žurnalo failą</string>
-    <string name="exportLogFileSubject">OwnTracks žurnalo failas</string>
+    <string name="exportLogFileSubject">Trailkeep žurnalo failas</string>
     <string name="exportWaypointsToEndpoint">Skelbti taškus</string>
     <string name="fixProblemLabel">Taisyti</string>
     <string name="geocoderDisabled">Geokodavimo paslauga išjungta</string>
@@ -96,7 +96,7 @@
     <string name="geocoderRateLimited">Geokodavimo paslaugai pasiektas užklausų limitas. Bandoma iš naujo ne anksčiau kaip %s</string>
     <string name="geocoderUnavailable">Geokodavimo paslauga laikinai nepasiekiama</string>
     <string name="icon_description_done">Atlikta</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Įspėjimas</string>
     <string name="IDLE">Neaktyvus</string>
     <string name="importConfig">Importuoti</string>
@@ -121,7 +121,7 @@
         <item quantity="other">%d nustatymų nepakeista</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Vietos leidimas nesuteiktas</string>
-    <string name="locationPermissionRequestDialogMessage">Kad būtų galima sekti jūsų dabartinę vietą, suteikite OwnTracks vietos leidimus.</string>
+    <string name="locationPermissionRequestDialogMessage">Kad būtų galima sekti jūsų dabartinę vietą, suteikite Trailkeep vietos leidimus.</string>
     <string name="locationPermissionRequestDialogTitle">Vietos leidimo užklausa</string>
     <string name="logViewerActivityTitle">Žurnalai</string>
     <string name="longitude">Ilguma</string>
@@ -171,9 +171,9 @@
     <string name="play_services_now_available">Google Play paslaugos dabar pasiekiamos</string>
     <string name="play_services_update_required">Reikia atnaujinti Google Play paslaugas</string>
     <string name="preferencesAdvanced">Išplėstiniai</string>
-    <string name="preferencesAdvancedAutostartWarning">Ši Android versija neleidžia OwnTracks gauti vietos, kai ji paleidžiama automatiškai įjungus įrenginį, kol programėlė neatidaryta.</string>
+    <string name="preferencesAdvancedAutostartWarning">Ši Android versija neleidžia Trailkeep gauti vietos, kai ji paleidžiama automatiškai įjungus įrenginį, kol programėlė neatidaryta.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCage privatumo politika</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Kad galėtų naudoti OpenCage geokoduotuvą, OwnTracks siųs kiekvieną apdorotą vietą į OpenCage TLS šifruotu ryšiu.\n\nOpenCage privatumo politiką rasite <a href="https://opencagedata.com/api#privacy">jų svetainėje</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Kad galėtų naudoti OpenCage geokoduotuvą, Trailkeep siųs kiekvieną apdorotą vietą į OpenCage TLS šifruotu ryšiu.\n\nOpenCage privatumo politiką rasite <a href="https://opencagedata.com/api#privacy">jų svetainėje</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCage privatumo politika</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Priimti</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Atšaukti</string>
@@ -358,7 +358,7 @@
     <string name="statusLocationPermissionsFineBackground">Tiksli (pasiekiama fone)</string>
     <string name="statusLocationPermissionsUnknown">Nežinoma</string>
     <string name="statusLocationPermissionsPromptTitle">Vieta fone</string>
-    <string name="statusLocationPermissionsPromptText">Jei norite automatiškai sekti vietą fone, galite įjungti vietos fone leidimą, suteikdami OwnTracks prieigą prie jūsų vietos „visada“.</string>
+    <string name="statusLocationPermissionsPromptText">Jei norite automatiškai sekti vietą fone, galite įjungti vietos fone leidimą, suteikdami Trailkeep prieigą prie jūsų vietos „visada“.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Programėlės nustatymai</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Atšaukti</string>
     <string name="title_activity_about">Apie</string>
@@ -382,24 +382,24 @@
     <string name="welcome_connection_setup_description">OwnTracks veikia siųsdama jūsų vietos duomenis į serverį, priklausantį jums (arba kam nors, kuo pasitikite), todėl jūsų duomenys lieka jūsų kontrolėje.\n\nĮsitikinkite, kad žinote savo serverio ryšio duomenis, ar jis pasiekiamas per HTTPS ar MQTT, ir visus prisijungimo duomenis.\n\nUžbaigus šį pasveikinimo skyrių, programėlėje reikės nurodyti serverio duomenis skiltyje Nustatymai → Ryšys.\n\nDaugiau informacijos rasite OwnTracks knygelėje.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Atidaryti knygelę</string>
     <string name="welcome_connection_setup_title">Ryšio nustatymas</string>
-    <string name="welcome_description">Šie žingsniai padės jums pradėti naudotis OwnTracks</string>
+    <string name="welcome_description">Šie žingsniai padės jums pradėti naudotis Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Atidaryti nustatymus</string>
     <string name="welcome_heading">Sveiki</string>
     <string name="welcome_background_location_permission_request">Prašyti leidimo fone</string>
     <string name="welcome_location_permission_title">Vietos leidimai</string>
-    <string name="welcome_location_permission_description">Kad gautų jūsų dabartinę vietą ir išsiųstų ją į jūsų OwnTracks galinį tašką, OwnTracks reikia jūsų leidimo pasiekti įrenginio vietą.\n\nŠį leidimą galite peržiūrėti puslapyje Būsena.\n\nVietos fone leidimas gali pagerinti vietos duomenų dažnį ir patikimumą, priklausomai nuo jūsų įrenginio ir konfigūracijos.</string>
+    <string name="welcome_location_permission_description">Kad gautų jūsų dabartinę vietą ir išsiųstų ją į jūsų Trailkeep galinį tašką, Trailkeep reikia jūsų leidimo pasiekti įrenginio vietą.\n\nŠį leidimą galite peržiūrėti puslapyje Būsena.\n\nVietos fone leidimas gali pagerinti vietos duomenų dažnį ir patikimumą, priklausomai nuo jūsų įrenginio ir konfigūracijos.</string>
     <string name="welcome_location_permission_granted">Vietos leidimai suteikti</string>
     <string name="welcome_location_permission_request">Prašyti leidimo</string>
     <string name="welcome_notification_permission_title">Pranešimų leidimai</string>
-    <string name="welcome_notification_permission_description">Kad veiktų visapusiškai, OwnTracks reikia jūsų leidimo rodyti kai kuriuos pranešimus.\n\nBus rodomas nuolatinis pranešimas, kad vietos sekimas ir ryšys liktų aktyvūs, be to, galite įjungti pranešimus apie kontaktus, kertančius taškus.</string>
+    <string name="welcome_notification_permission_description">Kad veiktų visapusiškai, Trailkeep reikia jūsų leidimo rodyti kai kuriuos pranešimus.\n\nBus rodomas nuolatinis pranešimas, kad vietos sekimas ir ryšys liktų aktyvūs, be to, galite įjungti pranešimus apie kontaktus, kertančius taškus.</string>
     <string name="welcome_notification_permission_granted">Pranešimų leidimai suteikti</string>
     <string name="welcome_notification_permission_request">Prašyti leidimo</string>
-    <string name="welcome_play_description">OwnTracks reikia Google Play paslaugų</string>
+    <string name="welcome_play_description">Trailkeep reikia Google Play paslaugų</string>
     <string name="welcome_play_heading">Google Play paslaugos</string>
     <string name="waypointMigrationErrorNotificationTitle">Klaida perkeliant taškus</string>
     <string name="waypointMigrationErrorNotificationText">Perkeliant taškus įvyko klaida. Kai kurie galėjo būti neperkelti, todėl patikrinkite žurnalus ir pridėkite juos iš naujo.</string>
     <string name="welcomeFixIssue">Taisyti</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Kai kurių komponentų nepavyko tinkamai inicijuoti, todėl OwnTracks gali veikti netinkamai. Gali tekti iš naujo įdiegti programėlę arba išvalyti naudotojo duomenis.\n\nDaugiau informacijos rasite žurnaluose.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Kai kurių komponentų nepavyko tinkamai inicijuoti, todėl Trailkeep gali veikti netinkamai. Gali tekti iš naujo įdiegti programėlę arba išvalyti naudotojo duomenis.\n\nDaugiau informacijos rasite žurnaluose.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Atidaryti programėlės nustatymus</string>
     <string name="workmanagerInitializationErrorDialogTitle">Inicijavimo klaida</string>
     <string name="navigation_drawer_open">Atidaryti naršymo stalčių</string>

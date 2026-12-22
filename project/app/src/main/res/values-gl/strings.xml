@@ -13,14 +13,14 @@
     <string name="accept">"Aceptar"</string>
     <string name="addWaypoint">"Engadir punto de paso"</string>
     <string name="aLocation">"unha rexión"</string>
-    <string name="app_name">"OwnTracks"</string>
+    <string name="app_name">Trailkeep</string>
     <string name="backgroundLocationRestrictionNotificationText">"Esta versión de Android restrinxe a OwnTrack de recibir localizacións cando se inicia en segundo plano ata que se abra a aplicación. Prema nesta notificación para abrir a aplicación e comezar a trazar a localización."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Trazado da localización en pausa"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Axustes de optimización da batería"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"A inclusión de OwnTracks na lista de autorización da optimización da batería pode axudarlle a realizar un trazado máis fiábel das localizacións e manter o contacto co servidor."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"A inclusión de Trailkeep na lista de autorización da optimización da batería pode axudarlle a realizar un trazado máis fiábel das localizacións e manter o contacto co servidor."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Optimización da batería"</string>
     <string name="cancel">"Cancelar"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks agora usa certificados TLS do almacén de certificados do dispositivo.\n\nSe estabas a usar unha AC personalizada ou certificados de cliente TLS, engádaos ao almacén de certificados do dispositivo."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep agora usa certificados TLS do almacén de certificados do dispositivo.\n\nSe estabas a usar unha AC personalizada ou certificados de cliente TLS, engádaos ao almacén de certificados do dispositivo."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"É necesaria a migración do certificado"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Abrir os axustes"</string>
     <string name="clear_log">"Limpar"</string>
@@ -52,7 +52,7 @@
     <string name="deleteWaypointConfirmationText">"Confirma que quere eliminar este punto de paso?"</string>
     <string name="deleteWaypointTitle">"Eliminar punto de paso"</string>
     <string name="description">"Descrición"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Os servizos de localización deste dispositivo están actualmente desactivados, polo que OwnTracks non pode trazar a súa localización actual.
+    <string name="deviceLocationDisabledDialogMessage">"Os servizos de localización deste dispositivo están actualmente desactivados, polo que Trailkeep non pode trazar a súa localización actual.
 
 Para permitir isto, active a localización nos axustes do dispositivo."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Axustes de localización"</string>
@@ -60,14 +60,14 @@ Para permitir isto, active a localización nos axustes do dispositivo."</string>
     <string name="DISCONNECTED">"Desconectado"</string>
     <string name="divider">"Divisor"</string>
     <string name="done_heading">"Feito"</string>
-    <string name="enjoy_description">"Seleccione preferencias no menú (ou use a ligazón a continuación) e configure OwnTracks para o seu servidor antes de usalo"</string>
+    <string name="enjoy_description">"Seleccione preferencias no menú (ou use a ligazón a continuación) e configure Trailkeep para o seu servidor antes de usalo"</string>
     <string name="ERROR">"Erro"</string>
     <string name="ERROR_CONFIGURATION">"Configuración incompleta"</string>
     <string name="errorPreferencesImportFailed">"Produciuse un fallo na importación: %s"</string>
     <string name="events">"Eventos"</string>
     <string name="exportConfiguration">"Exportar"</string>
     <string name="exportLogFilePrompt">"Exportar o ficheiro de rexistro"</string>
-    <string name="exportLogFileSubject">"Ficheiro de rexistro de OwnTracks"</string>
+    <string name="exportLogFileSubject">"Ficheiro de rexistro de Trailkeep"</string>
     <string name="exportWaypointsToEndpoint">"Publicar os puntos de paso"</string>
     <string name="fixProblemLabel">"Arranxar"</string>
     <string name="geocoderDisabled">"O servizo de xeocodificación está desactivado"</string>
@@ -78,7 +78,7 @@ Para permitir isto, active a localización nos axustes do dispositivo."</string>
     <string name="geocoderRateLimited">"O servizo de xeocodificación ten unha taxa limitada. Non volva tentalo ata %s"</string>
     <string name="geocoderUnavailable">"O servizo de xeocodificación non está dispoñíbel temporalmente"</string>
     <string name="icon_description_done">"Feito"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Advertencia"</string>
     <string name="IDLE">"Inactivo"</string>
     <string name="importConfig">"Importar"</string>
@@ -87,7 +87,7 @@ Para permitir isto, active a localización nos axustes do dispositivo."</string>
     <string name="loadActivityNoFileExplorerFound">"Non se atopou ningunha aplicación de explorador de ficheiros"</string>
     <string name="loadActivitySelectAFile">"Seleccionar un ficheiro"</string>
     <string name="locationPermissionNotGrantedNotification">"Non foi concedido o permiso de localización"</string>
-    <string name="locationPermissionRequestDialogMessage">"Para trazar a súa localización actual, conceda permisos de localización a OwnTracks."</string>
+    <string name="locationPermissionRequestDialogMessage">"Para trazar a súa localización actual, conceda permisos de localización a Trailkeep."</string>
     <string name="locationPermissionRequestDialogTitle">"Solicitude de permiso de localización"</string>
     <string name="logViewerActivityTitle">"Rexistros"</string>
     <string name="longitude">"Lonxitude"</string>
@@ -133,11 +133,11 @@ Para permitir isto, active a localización nos axustes do dispositivo."</string>
     <string name="play_services_now_available">"Xa está dispoñíbel Google Play Services"</string>
     <string name="play_services_update_required">"É necesario actualizar Google Play Services"</string>
     <string name="preferencesAdvanced">"Avanzado"</string>
-    <string name="preferencesAdvancedAutostartWarning">"Esta versión de Android restrinxe a OwnTracks de recibir localizacións cando se inicia automaticamente no arrinque do dispositivo ata que se abra a aplicación."</string>
+    <string name="preferencesAdvancedAutostartWarning">"Esta versión de Android restrinxe a Trailkeep de recibir localizacións cando se inicia automaticamente no arrinque do dispositivo ata que se abra a aplicación."</string>
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;Directiva de privacidade de OpenCage&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Aceptar"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Cancelar"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"Para usar o xeocodificador OpenCage, OwnTracks enviará a OpenCage todas as localizacións que procese a través dunha conexión cifrada con TLS.
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"Para usar o xeocodificador OpenCage, Trailkeep enviará a OpenCage todas as localizacións que procese a través dunha conexión cifrada con TLS.
 
 A política de privacidade de OpenCage pódese atopar en &lt;a href=\"https://opencagedata.com/api#privacy\"&gt;no seu sitio web&lt;/a&gt;.o"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"Directiva de privacidade de OpenCage"</string>
@@ -287,7 +287,7 @@ A política de privacidade de OpenCage pódese atopar en &lt;a href=\"https://op
     <string name="statusLocationPermissionsPromptPositiveButton">"Axustes da aplicación"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"Se querefacer un trazado automático das localizacións ao reiniciar o dispositivo, pode activar os permisos de localización en segundo plano concedendo a OwnTracks acceso á súa localización «sempre»."</string>
+    <string name="statusLocationPermissionsPromptText">"Se querefacer un trazado automático das localizacións ao reiniciar o dispositivo, pode activar os permisos de localización en segundo plano concedendo a Trailkeep acceso á súa localización «sempre»."</string>
     <string name="statusLocationPermissionsPromptTitle">"Localización en segundo plano"</string>
     <string name="statusLocationPermissionsUnknown">"Descoñecido"</string>
     <string name="title_activity_about">"Sobre"</string>
@@ -319,12 +319,12 @@ Unha vez que teña completado esta sección de benvida, terá que configurar a a
 Para obter máis detalles, bótelle un ollo ao folleto de OwnTracks."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Abrir o folleto"</string>
     <string name="welcome_connection_setup_title">"Configurar unha conexión"</string>
-    <string name="welcome_description">"Os seguintes pasos axudaralle a comezar con OwnTracks"</string>
+    <string name="welcome_description">"Os seguintes pasos axudaralle a comezar con Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Abrir as preferencias"</string>
     <string name="welcome_heading">"Dámoslle a benvida"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"A fin de recibir a súa localización actual para enviar ao seu punto final de OwnTracks, OwnTracks precisa do seu permiso para acceder á localización do seu dispositivo.
+    <string name="welcome_location_permission_description">"A fin de recibir a súa localización actual para enviar ao seu punto final de Trailkeep, Trailkeep precisa do seu permiso para acceder á localización do seu dispositivo.
 
 Pode revisar este permiso e solicitar permisos adicionais de localización (en segundo plano) dende a páxina Estado.
 
@@ -334,22 +334,22 @@ O permiso de localización en segundo plano pode mellorar a frecuencia e a fiabi
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"Solicitar"</string>
     <string name="welcome_location_permission_title">"Permisos de localización"</string>
-    <string name="welcome_notification_permission_description">"Para funcionar plenamente, OwnTracks precisa do seu permiso para presentar algunhas notificacións.
+    <string name="welcome_notification_permission_description">"Para funcionar plenamente, Trailkeep precisa do seu permiso para presentar algunhas notificacións.
 
 Presentarase unha notificación permanente para manter activos o trazado da localización e a conexión, e tamén pode optar por activar as notificacións para os contactos en transición entre puntos de paso."</string>
     <string name="welcome_notification_permission_granted">"Concedéronse os permisos de notificación"</string>
     <string name="welcome_notification_permission_title">"Permisos de notificación"</string>
-    <string name="welcome_play_description">"OwnTracks precisa de Google Play Services"</string>
+    <string name="welcome_play_description">"Trailkeep precisa de Google Play Services"</string>
     <string name="welcome_play_heading">"Google Play Services"</string>
     <string name="welcomeFixIssue">"Arranxar"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Algúns compoñentes non se iniciaron correctamente, polo que é posíbel que OwnTracks non funcione correctamente. Pode ser necesario reinstalar a aplicación ou borrar os datos do usuario.
+    <string name="workmanagerInitializationErrorDialogMessage">"Algúns compoñentes non se iniciaron correctamente, polo que é posíbel que Trailkeep non funcione correctamente. Pode ser necesario reinstalar a aplicación ou borrar os datos do usuario.
 
 Consulte os rexistros para obter máis detalles."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Abrir os axustes da aplicación"</string>
     <string name="workmanagerInitializationErrorDialogTitle">"produciuse un erro no inicio"</string>
     <string name="aboutCommit">"Commit"</string>
     <string name="aboutCommitCopied">"Commit copiado no portapapeis"</string>
-    <string name="backgroundLocationPermissionRequestDialogText">"Se quere que OwnTracks recompile datos de localización mesmo cando se executa en segundo plano, precísase un permiso adicional para que OwnTracks poida recibir localizacións «todo o tempo»."</string>
+    <string name="backgroundLocationPermissionRequestDialogText">"Se quere que Trailkeep recompile datos de localización mesmo cando se executa en segundo plano, precísase un permiso adicional para que Trailkeep poida recibir localizacións «todo o tempo»."</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">"Permiso de localización en segundo plano"</string>
     <string name="navigateUp">"Navegar cara arriba"</string>
     <string name="logViewerClearMessage">"Isto tamén os elimina de calquera rexistro que comparta despois."</string>

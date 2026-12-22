@@ -13,13 +13,13 @@
     <string name="accept">"Acceptér"</string>
     <string name="addWaypoint">"Tilføj rutepunkt"</string>
     <string name="aLocation">"en region"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"Denne version af Android blokerer OwnTracks fra at modtage positioner i baggrunden før app'en er blevet åbnet. Tryk på denne notifikation for at åbne app'en og starte sporing af position."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationRestrictionNotificationText">"Denne version af Android blokerer Trailkeep fra at modtage positioner i baggrunden før app'en er blevet åbnet. Tryk på denne notifikation for at åbne app'en og starte sporing af position."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Positionssporing pauseret"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Batterioptimering indstillinger"</string>
 
     <!-- Fuzzy -->
-    <string name="batteryOptimizationWhitelistDialogMessage">"Fritagelse fra batterioptimering kan hjælpe OwnTracks med at spore position mere pålideligt og holde kontakt med serveren."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Fritagelse fra batterioptimering kan hjælpe Trailkeep med at spore position mere pålideligt og holde kontakt med serveren."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Batterioptimering"</string>
     <string name="cancel">"Anullér"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Åbn Indstillinger"</string>
@@ -54,7 +54,7 @@
     <string name="deleteWaypointConfirmationText">"Er du sikker på at du vil slette dette punkt?"</string>
     <string name="deleteWaypointTitle">"Slet punkt"</string>
     <string name="description">"Beskrivelse"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Positionstjenesterne på denne enhed er i øjeblikket slået fra, så OwnTracks kan ikke spore dine nuværende position.
+    <string name="deviceLocationDisabledDialogMessage">"Positionstjenesterne på denne enhed er i øjeblikket slået fra, så Trailkeep kan ikke spore dine nuværende position.
 
 Slå venligst position til i enhedsindstillingerne for at løse dette."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Positionsindstillinger"</string>
@@ -62,7 +62,7 @@ Slå venligst position til i enhedsindstillingerne for at løse dette."</string>
     <string name="DISCONNECTED">"Afbryder"</string>
     <string name="divider">"Opdeler"</string>
     <string name="done_heading">"Færdig"</string>
-    <string name="enjoy_description">"Vælg præferencer fra menuen (eller brug linket herunder) og forbind OwnTracks til din server før du bruger det"</string>
+    <string name="enjoy_description">"Vælg præferencer fra menuen (eller brug linket herunder) og forbind Trailkeep til din server før du bruger det"</string>
     <string name="ERROR">"Fejl"</string>
     <string name="ERROR_CONFIGURATION">"Konfiguration er ufuldstændig"</string>
 
@@ -71,7 +71,7 @@ Slå venligst position til i enhedsindstillingerne for at løse dette."</string>
     <string name="events">"Begivenheder"</string>
     <string name="exportConfiguration">"Eksportér"</string>
     <string name="exportLogFilePrompt">"Eksportér logfil"</string>
-    <string name="exportLogFileSubject">"OwnTracks logfil"</string>
+    <string name="exportLogFileSubject">"Trailkeep logfil"</string>
     <string name="exportWaypointsToEndpoint">"Offentliggør rutepunkter"</string>
     <string name="fixProblemLabel">"Fiks"</string>
     <string name="geocoderDisabled">"Geokodningsservice slået fra"</string>
@@ -82,7 +82,7 @@ Slå venligst position til i enhedsindstillingerne for at løse dette."</string>
     <string name="geocoderRateLimited">"Geokodningsservice er blevet hastighedsbegrænset. Prøver ikke igen før %s"</string>
     <string name="geocoderUnavailable">"Geokodningstjeneste er midlertidigt utilgængelig"</string>
     <string name="icon_description_done">"Færdig"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Advarsel"</string>
     <string name="IDLE">"Ledig"</string>
     <string name="importConfig">"Importér"</string>
@@ -90,7 +90,7 @@ Slå venligst position til i enhedsindstillingerne for at løse dette."</string>
     <string name="latitude">"Breddegrad"</string>
     <string name="loadActivitySelectAFile">"Vælg en fil"</string>
     <string name="locationPermissionNotGrantedNotification">"Positionstilladelse er ikke givet"</string>
-    <string name="locationPermissionRequestDialogMessage">"For at spore din nuværende position, giv venligst OwnTracks positionstilladelser."</string>
+    <string name="locationPermissionRequestDialogMessage">"For at spore din nuværende position, giv venligst Trailkeep positionstilladelser."</string>
     <string name="locationPermissionRequestDialogTitle">"Anmodning om adgang til position"</string>
     <string name="logViewerActivityTitle">"Logs"</string>
     <string name="longitude">"Længdegrad"</string>
@@ -140,7 +140,7 @@ Slå venligst position til i enhedsindstillingerne for at løse dette."</string>
     <string name="play_services_now_available">"Google Play Services er nu tilgængelig"</string>
     <string name="play_services_update_required">"Opdatering af Google Play Tjenester er nødvendig"</string>
     <string name="preferencesAdvanced">"Avanceret"</string>
-    <string name="preferencesAdvancedAutostartWarning">"Denne version af Android blokerer OwnTracks fra at modtage positioner når automatisk startet efter genstart før app'en er blevet åbnet."</string>
+    <string name="preferencesAdvancedAutostartWarning">"Denne version af Android blokerer Trailkeep fra at modtage positioner når automatisk startet efter genstart før app'en er blevet åbnet."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Acceptér"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Annullér"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"OpenCage Privatslivspolitik"</string>
@@ -308,10 +308,10 @@ Når du er kommet igennem denne velkomstsektion får du brug for at konfigurere 
 For flere detaljer, læs OwnTracks Booklet."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Åbn Booklet"</string>
     <string name="welcome_connection_setup_title">"Opret en forbindelse"</string>
-    <string name="welcome_description">"De næste instruktioner vil hjælpe dig i gang med OwnTracks"</string>
+    <string name="welcome_description">"De næste instruktioner vil hjælpe dig i gang med Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Åbn Præferencer"</string>
     <string name="welcome_heading">"Velkommen"</string>
-    <string name="welcome_play_description">"OwnTracks kræver Google Play Tjenester"</string>
+    <string name="welcome_play_description">"Trailkeep kræver Google Play Tjenester"</string>
     <string name="welcome_play_heading">"Google Play Tjenester"</string>
     <string name="welcomeFixIssue">"Fiks"</string>
     <string name="workmanagerInitializationErrorDialogMessage">"Nogle komponenter kunne ikke starte rigtigt, så Owntracks virker måske ikke som det skal. Det kan være nødvendigt at geninstallere app'en eller rydde den eksisterende brugerdata.
@@ -321,10 +321,10 @@ Tjek venligst loggen for flere detaljer."</string>
     <string name="workmanagerInitializationErrorDialogTitle">"Startfejl"</string>
     <string name="aboutCommit">Commit</string>
     <string name="aboutCommitCopied">Commit kopieret til udklipsholderen</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Hvis du vil have, at OwnTracks indsamler positionsdata, også når appen kører i baggrunden, kræves en ekstra tilladelse, så OwnTracks kan modtage positioner \"hele tiden\".</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Hvis du vil have, at Trailkeep indsamler positionsdata, også når appen kører i baggrunden, kræves en ekstra tilladelse, så Trailkeep kan modtage positioner \"hele tiden\".</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Tilladelse til position i baggrunden</string>
     <string name="navigateUp">Naviger op</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks bruger nu TLS-certifikater fra enhedens certifikatlager.\n\nHvis du brugte en egen CA eller TLS-klientcertifikater, skal du tilføje dem til enhedens certifikatlager.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep bruger nu TLS-certifikater fra enhedens certifikatlager.\n\nHvis du brugte en egen CA eller TLS-klientcertifikater, skal du tilføje dem til enhedens certifikatlager.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Certifikatmigrering påkrævet</string>
     <string name="logViewerClearMessage">Det fjerner dem også fra logs, du deler bagefter.</string>
     <string name="logViewerClearTitle">Ryd alle logs?</string>
@@ -357,7 +357,7 @@ Tjek venligst loggen for flere detaljer."</string>
     <string name="menuContactRequestLocation">Anmod om position</string>
     <string name="openInAnotherApp">Åbn i en anden app</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCages privatlivspolitik</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">For at bruge OpenCage-geokoderen sender OwnTracks hver position, den behandler, til OpenCage over en TLS-krypteret forbindelse.\n\nOpenCages privatlivspolitik finder du <a href="https://opencagedata.com/api#privacy">på deres hjemmeside</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">For at bruge OpenCage-geokoderen sender Trailkeep hver position, den behandler, til OpenCage over en TLS-krypteret forbindelse.\n\nOpenCages privatlivspolitik finder du <a href="https://opencagedata.com/api#privacy">på deres hjemmeside</a>.</string>
     <string name="preferencesAllowIntentControl">Tillad styring via intents</string>
     <string name="preferencesAllowIntentControlSummary">Tillad andre apps (f.eks. Tasker) at udløse afsendelse af position og skifte overvågningstilstand via intents. Husk at sende intent-godkendelsesnøglen (nedenfor) i intentens ekstra data.</string>
     <string name="preferencesIntentAuthKey">Intent-godkendelsesnøgle</string>
@@ -424,14 +424,14 @@ Tjek venligst loggen for flere detaljer."</string>
     <string name="statusLocationPermissionsCoarseForeground">Omtrentlig</string>
     <string name="statusLocationPermissionsCoarseBackground">Omtrentlig (tilgængelig i baggrunden)</string>
     <string name="statusLocationPermissionsFineBackground">Præcis (tilgængelig i baggrunden)</string>
-    <string name="statusLocationPermissionsPromptText">Hvis du vil spore positioner automatisk i baggrunden, kan du slå tilladelse til position i baggrunden til ved at give OwnTracks adgang til din position \"hele tiden\".</string>
+    <string name="statusLocationPermissionsPromptText">Hvis du vil spore positioner automatisk i baggrunden, kan du slå tilladelse til position i baggrunden til ved at give Trailkeep adgang til din position \"hele tiden\".</string>
     <string name="welcome_background_location_permission_request">Anmod om baggrundstilladelse</string>
     <string name="welcome_location_permission_title">Positionstilladelser</string>
-    <string name="welcome_location_permission_description">For at få din aktuelle position og sende den til din OwnTracks-server skal OwnTracks have tilladelse til at bruge enhedens position.\n\nDu kan se denne tilladelse på siden Status.\n\nTilladelse til position i baggrunden kan gøre positionsdata hyppigere og mere pålidelige, afhængigt af din enhed og konfiguration.</string>
+    <string name="welcome_location_permission_description">For at få din aktuelle position og sende den til din Trailkeep-server skal Trailkeep have tilladelse til at bruge enhedens position.\n\nDu kan se denne tilladelse på siden Status.\n\nTilladelse til position i baggrunden kan gøre positionsdata hyppigere og mere pålidelige, afhængigt af din enhed og konfiguration.</string>
     <string name="welcome_location_permission_granted">Positionstilladelser givet</string>
     <string name="welcome_location_permission_request">Anmod om tilladelse</string>
     <string name="welcome_notification_permission_title">Notifikationstilladelser</string>
-    <string name="welcome_notification_permission_description">For at fungere fuldt ud skal OwnTracks have tilladelse til at vise nogle notifikationer.\n\nEn permanent notifikation holder positionssporingen og forbindelsen i gang, og du kan også slå notifikationer til, når kontakter bevæger sig mellem rutepunkter.</string>
+    <string name="welcome_notification_permission_description">For at fungere fuldt ud skal Trailkeep have tilladelse til at vise nogle notifikationer.\n\nEn permanent notifikation holder positionssporingen og forbindelsen i gang, og du kan også slå notifikationer til, når kontakter bevæger sig mellem rutepunkter.</string>
     <string name="welcome_notification_permission_granted">Notifikationstilladelser givet</string>
     <string name="welcome_notification_permission_request">Anmod om tilladelse</string>
     <string name="waypointMigrationErrorNotificationTitle">Fejl ved migrering af rutepunkter</string>

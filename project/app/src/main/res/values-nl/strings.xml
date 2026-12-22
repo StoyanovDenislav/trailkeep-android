@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="aboutFeedbackCategoryTitle">"Feedback"</string>
-    <string name="aboutIssuesSummary">"Open de OwnTracks issue tracker op GitHub om fouten te melden of nieuwe functies aan te vragen"</string>
+    <string name="aboutIssuesSummary">"Open de Trailkeep issue tracker op GitHub om fouten te melden of nieuwe functies aan te vragen"</string>
     <string name="aboutIssuesTitle">"Meld problemen"</string>
     <string name="aboutLicense">"Licentie"</string>
-    <string name="aboutSourceCodeSummary">"Bekijk de broncode van OwnTracks op GitHub"</string>
+    <string name="aboutSourceCodeSummary">"Bekijk de broncode van Trailkeep op GitHub"</string>
     <string name="aboutTranslations">"Help deze app te vertalen"</string>
     <plurals name="aboutTranslationsSummary">
         <item quantity="one">"Momenteel beschikbaar in %1$d taal!"</item>
@@ -13,16 +13,16 @@
     <string name="accept">"Toestaan"</string>
     <string name="addWaypoint">"Voeg routepunt toe"</string>
     <string name="aLocation">"een locatie"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationPermissionRequestDialogText">"Als u wilt dat OwnTracks ook locatiedata verzamelt terwijl het op de achtergrond draait, dan is een extra machtiging vereist om OwnTracks toe te staan om \"altijd\" locatie-informatie te ontvangen."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">"Als u wilt dat Trailkeep ook locatiedata verzamelt terwijl het op de achtergrond draait, dan is een extra machtiging vereist om Trailkeep toe te staan om \"altijd\" locatie-informatie te ontvangen."</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">"Machtiging voor achtergrondlocatie"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"Deze versie van Android beperkt de ontvangst van locaties door OwnTracks wanneer deze op de achtergrond wordt gestart, totdat de app wordt geopend. Klik op deze melding om de app te openen en het registreren van locaties te starten."</string>
+    <string name="backgroundLocationRestrictionNotificationText">"Deze versie van Android beperkt de ontvangst van locaties door Trailkeep wanneer deze op de achtergrond wordt gestart, totdat de app wordt geopend. Klik op deze melding om de app te openen en het registreren van locaties te starten."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Locatieregistratie gepauzeerd"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Instellingen voor batterij-optimalisatie"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"Voor betrouwbare achtergrondwerking moet OwnTracks vrijgesteld zijn van batterij optimalisaties."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Voor betrouwbare achtergrondwerking moet Trailkeep vrijgesteld zijn van batterij optimalisaties."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Batterij-optimalisatie"</string>
     <string name="cancel">"Annuleren"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks gebruikt nu TLS-certificaten uit het certificaatarchief van het apparaat.\n\nAls u een aangepast CA of TLS-clientcertificaat gebruikte, voegt u deze toe aan het certificaatarchief van het apparaat."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep gebruikt nu TLS-certificaten uit het certificaatarchief van het apparaat.\n\nAls u een aangepast CA of TLS-clientcertificaat gebruikte, voegt u deze toe aan het certificaatarchief van het apparaat."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"Certificaatmigratie vereist"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Open instellingen"</string>
     <string name="clear_log">"Wissen"</string>
@@ -54,7 +54,7 @@
     <string name="deleteWaypointConfirmationText">"Wil je dit routepunt verwijderen?"</string>
     <string name="deleteWaypointTitle">"Verwijder routepunt"</string>
     <string name="description">"Omschrijving"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Locatievoorzieningen zijn momenteel uitgeschakeld op dit apparaat, waardoor OwnTracks uw huidige locatie niet kan volgen.
+    <string name="deviceLocationDisabledDialogMessage">"Locatievoorzieningen zijn momenteel uitgeschakeld op dit apparaat, waardoor Trailkeep uw huidige locatie niet kan volgen.
 
 Om dit mogelijk te maken, schakelt u Locatie in de apparaatinstellingen in."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Locatie-instellingen"</string>
@@ -62,14 +62,14 @@ Om dit mogelijk te maken, schakelt u Locatie in de apparaatinstellingen in."</st
     <string name="DISCONNECTED">"Verbinding verbroken"</string>
     <string name="divider">"Scheidingslijn"</string>
     <string name="done_heading">"Klaar"</string>
-    <string name="enjoy_description">"Kies voorkeuren in het menu (of gebruik de koppeling hieronder) en configureer vóór gebruik OwnTracks voor je server"</string>
+    <string name="enjoy_description">"Kies voorkeuren in het menu (of gebruik de koppeling hieronder) en configureer vóór gebruik Trailkeep voor je server"</string>
     <string name="ERROR">"Fout"</string>
     <string name="ERROR_CONFIGURATION">"Incomplete configuratie"</string>
     <string name="errorPreferencesImportFailed">"Import mislukt: %s"</string>
     <string name="events">"Gebeurtenis"</string>
     <string name="exportConfiguration">"Export"</string>
     <string name="exportLogFilePrompt">"Exporteer logboekbestand"</string>
-    <string name="exportLogFileSubject">"OwnTracks logboekbestand"</string>
+    <string name="exportLogFileSubject">"Trailkeep logboekbestand"</string>
     <string name="exportWaypointsToEndpoint">"Publiceer tussenpunten"</string>
     <string name="fixProblemLabel">"Fix"</string>
     <string name="geocoderDisabled">"Geocoder-dienst is uitgeschakeld"</string>
@@ -80,7 +80,7 @@ Om dit mogelijk te maken, schakelt u Locatie in de apparaatinstellingen in."</st
     <string name="geocoderRateLimited">"Geocoder-dienst is beperkt in aantal. Niet opnieuw proberen tot %s"</string>
     <string name="geocoderUnavailable">"Geocoderdienst is tijdelijk niet beschikbaar"</string>
     <string name="icon_description_done">"Klaar"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Waarschuwing"</string>
     <string name="IDLE">"Vrij"</string>
     <string name="importConfig">"Importeren"</string>
@@ -91,7 +91,7 @@ Om dit mogelijk te maken, schakelt u Locatie in de apparaatinstellingen in."</st
     <string name="loadActivityNoFileExplorerFound">"Geen bestandsverkenner-app gevonden"</string>
     <string name="loadActivitySelectAFile">"Selecteer een bestand"</string>
     <string name="locationPermissionNotGrantedNotification">"Locatietoestemming niet verleend"</string>
-    <string name="locationPermissionRequestDialogMessage">"Om uw huidige huidige locatie te traceren, moet u OwnTracks locatiepermissies verlenen."</string>
+    <string name="locationPermissionRequestDialogMessage">"Om uw huidige huidige locatie te traceren, moet u Trailkeep locatiepermissies verlenen."</string>
     <string name="locationPermissionRequestDialogTitle">"Verzoek om locatietoestemming"</string>
     <string name="logViewerActivityTitle">"Logboeken"</string>
     <string name="longitude">"Lengtegraad"</string>
@@ -138,11 +138,11 @@ Om dit mogelijk te maken, schakelt u Locatie in de apparaatinstellingen in."</st
     <string name="play_services_now_available">"Google Play Services zijn nu beschikbaar"</string>
     <string name="play_services_update_required">"Google Play Services update vereist"</string>
     <string name="preferencesAdvanced">"Geavanceerd"</string>
-    <string name="preferencesAdvancedAutostartWarning">"Deze versie van Android beperkt OwnTracks in het ontvangen van locaties wanneer het automatisch wordt gestart bij het opstarten van het apparaat, totdat de app wordt geopend."</string>
+    <string name="preferencesAdvancedAutostartWarning">"Deze versie van Android beperkt Trailkeep in het ontvangen van locaties wanneer het automatisch wordt gestart bij het opstarten van het apparaat, totdat de app wordt geopend."</string>
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;OpenCage Privacybeleid&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Accepteren"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Annuleren"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"Om de OpenCage-geocoder te gebruiken, stuurt OwnTracks elke verwerkte locatie naar OpenCage via een TLS-gecodeerde verbinding.
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"Om de OpenCage-geocoder te gebruiken, stuurt Trailkeep elke verwerkte locatie naar OpenCage via een TLS-gecodeerde verbinding.
 
 Het privacybeleid van OpenCage is te vinden op &lt;a href=\"https://opencagedata.com/api#privacy\"&gt;hun website&lt;/a&gt;."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"OpenCage Privacybeleid"</string>
@@ -297,7 +297,7 @@ Het privacybeleid van OpenCage is te vinden op &lt;a href=\"https://opencagedata
     <string name="statusLocationPermissionsPromptPositiveButton">"Doorgaan"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"OwnTracks heeft permanent toegang tot uw locatie nodig om naar behoren te werken."</string>
+    <string name="statusLocationPermissionsPromptText">"Trailkeep heeft permanent toegang tot uw locatie nodig om naar behoren te werken."</string>
     <string name="statusLocationPermissionsPromptTitle">"Achtergrondlocatie"</string>
     <string name="statusLocationPermissionsUnknown">"Onbekend"</string>
     <string name="title_activity_about">"Over"</string>
@@ -330,12 +330,12 @@ Nadat je deze welkomstsectie hebt voltooid, moet je de applicatie configureren m
 Raadpleeg de OwnTracks-Booklet voor meer informatie."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Open Booklet"</string>
     <string name="welcome_connection_setup_title">"Een verbinding instellen"</string>
-    <string name="welcome_description">"De volgende stappen helpen je met OwnTracks te beginnen"</string>
+    <string name="welcome_description">"De volgende stappen helpen je met Trailkeep te beginnen"</string>
     <string name="welcome_finish_open_preferences_button_label">"Open voorkeuren"</string>
     <string name="welcome_heading">"Welkom"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"Om uw huidige locatie te ontvangen en naar uw OwnTracks-eindpunt te sturen, heeft OwnTracks uw toestemming nodig om toegang te krijgen tot de locatie van uw apparaat.
+    <string name="welcome_location_permission_description">"Om uw huidige locatie te ontvangen en naar uw Trailkeep-eindpunt te sturen, heeft Trailkeep uw toestemming nodig om toegang te krijgen tot de locatie van uw apparaat.
 
 U kunt deze toestemming bekijken en aanvullende (achtergrond)locatietoestemmingen instellen op de statuspagina.
 
@@ -345,16 +345,16 @@ Achtergrondlocatietoestemming kan de frequentie en betrouwbaarheid van locatiege
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"Verzoek"</string>
     <string name="welcome_location_permission_title">"Locatietoestemming"</string>
-    <string name="welcome_notification_permission_description">"Om volledig te kunnen functioneren, heeft OwnTracks uw toestemming nodig om bepaalde meldingen weer te geven.
+    <string name="welcome_notification_permission_description">"Om volledig te kunnen functioneren, heeft Trailkeep uw toestemming nodig om bepaalde meldingen weer te geven.
 
 Er wordt een permanente melding weergegeven om de locatiebepaling en verbinding actief te houden. U kunt er ook voor kiezen om meldingen in te schakelen voor contacten die tussen waypoints wisselen."</string>
     <string name="welcome_notification_permission_granted">"Machtiging voor notificaties verleend"</string>
     <string name="welcome_notification_permission_request">"Machtiging aanvragen"</string>
     <string name="welcome_notification_permission_title">"Machtiging voor notificaties"</string>
-    <string name="welcome_play_description">"OwnTracks vereist Google Play Services"</string>
+    <string name="welcome_play_description">"Trailkeep vereist Google Play Services"</string>
     <string name="welcome_play_heading">"Google Play Services"</string>
     <string name="welcomeFixIssue">"Fix"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Sommige onderdelen zijn niet goed geïnitialiseerd, waardoor OwnTracks mogelijk niet goed werkt. Het kan nodig zijn om de applicatie opnieuw te installeren of de gebruikersgegevens te wissen.
+    <string name="workmanagerInitializationErrorDialogMessage">"Sommige onderdelen zijn niet goed geïnitialiseerd, waardoor Trailkeep mogelijk niet goed werkt. Het kan nodig zijn om de applicatie opnieuw te installeren of de gebruikersgegevens te wissen.
 
 Controleer de logboeken voor meer details."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Open instellingen van app"</string>

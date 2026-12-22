@@ -15,18 +15,18 @@
     <string name="accept">Prano</string>
     <string name="addWaypoint">Shto pikë</string>
     <string name="aLocation">një zonë</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Nëse dëshiron që OwnTracks të mbledhë të dhëna vendndodhjeje edhe kur punon në sfond, nevojitet një leje shtesë që OwnTracks të marrë vendndodhjen „Gjithmonë“.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Nëse dëshiron që Trailkeep të mbledhë të dhëna vendndodhjeje edhe kur punon në sfond, nevojitet një leje shtesë që Trailkeep të marrë vendndodhjen „Gjithmonë“.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Leje për vendndodhjen në sfond</string>
-    <string name="backgroundLocationRestrictionNotificationText">Ky version i Android nuk e lejon OwnTracks të marrë vendndodhje kur niset në sfond, derisa të hapet aplikacioni. Trokit këtë njoftim për të hapur aplikacionin dhe për të nisur gjurmimin e vendndodhjes.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Ky version i Android nuk e lejon Trailkeep të marrë vendndodhje kur niset në sfond, derisa të hapet aplikacioni. Trokit këtë njoftim për të hapur aplikacionin dhe për të nisur gjurmimin e vendndodhjes.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Gjurmimi i vendndodhjes u ndal përkohësisht</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Cilësimet e optimizimit të baterisë</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Përjashtimi i OwnTracks nga optimizimi i baterisë mund ta ndihmojë të gjurmojë vendndodhjen më me besueshmëri dhe të ruajë lidhjen me serverin.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Përjashtimi i Trailkeep nga optimizimi i baterisë mund ta ndihmojë të gjurmojë vendndodhjen më me besueshmëri dhe të ruajë lidhjen me serverin.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Optimizimi i baterisë</string>
     <string name="cancel">Anulo</string>
     <string name="navigateUp">Kthehu lart</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Hap cilësimet</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks tani përdor certifikatat TLS nga ruajtja e certifikatave të pajisjes.\n\nNëse përdorje një CA tënden ose certifikata klienti TLS, shtoji ato në ruajtjen e certifikatave të pajisjes.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep tani përdor certifikatat TLS nga ruajtja e certifikatave të pajisjes.\n\nNëse përdorje një CA tënden ose certifikata klienti TLS, shtoji ato në ruajtjen e certifikatave të pajisjes.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Kërkohet zhvendosja e certifikatave</string>
     <string name="clear_log">Pastro</string>
     <string name="logViewerClearMessage">Kjo i heq ato edhe nga regjistrat që ndan më pas.</string>
@@ -70,20 +70,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Fshi</string>
     <string name="deleteWaypointTitle">Fshi pikën</string>
     <string name="description">Përshkrimi</string>
-    <string name="deviceLocationDisabledDialogMessage">Shërbimet e vendndodhjes në këtë pajisje janë çaktivizuar, prandaj OwnTracks nuk mund të gjurmojë vendndodhjen tënde aktuale.\n\nPër ta lejuar, aktivizo Vendndodhjen te cilësimet e pajisjes.</string>
+    <string name="deviceLocationDisabledDialogMessage">Shërbimet e vendndodhjes në këtë pajisje janë çaktivizuar, prandaj Trailkeep nuk mund të gjurmojë vendndodhjen tënde aktuale.\n\nPër ta lejuar, aktivizo Vendndodhjen te cilësimet e pajisjes.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Cilësimet e vendndodhjes</string>
     <string name="deviceLocationDisabledDialogTitle">Vendndodhja e pajisjes është çaktivizuar</string>
     <string name="DISCONNECTED">I shkëputur</string>
     <string name="divider">Ndarës</string>
     <string name="done_heading">U krye</string>
-    <string name="enjoy_description">Zgjidh Preferencat nga menyja (ose përdor lidhjen më poshtë) dhe konfiguro OwnTracks për serverin tënd para se ta përdorësh</string>
+    <string name="enjoy_description">Zgjidh Preferencat nga menyja (ose përdor lidhjen më poshtë) dhe konfiguro Trailkeep për serverin tënd para se ta përdorësh</string>
     <string name="ERROR">Gabim</string>
     <string name="ERROR_CONFIGURATION">Konfigurim i paplotë</string>
     <string name="errorPreferencesImportFailed">Importimi dështoi: %s</string>
     <string name="events">Ngjarjet</string>
     <string name="exportConfiguration">Eksporto</string>
     <string name="exportLogFilePrompt">Eksporto skedarin e regjistrit</string>
-    <string name="exportLogFileSubject">Skedari i regjistrit të OwnTracks</string>
+    <string name="exportLogFileSubject">Skedari i regjistrit të Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Publiko pikat</string>
     <string name="fixProblemLabel">Rregullo</string>
     <string name="geocoderDisabled">Shërbimi i gjeokodimit është çaktivizuar</string>
@@ -94,7 +94,7 @@
     <string name="geocoderRateLimited">Shërbimi i gjeokodimit arriti kufirin e kërkesave. Nuk do të provohet sërish deri në %s</string>
     <string name="geocoderUnavailable">Shërbimi i gjeokodimit nuk është i disponueshëm përkohësisht</string>
     <string name="icon_description_done">U krye</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Paralajmërim</string>
     <string name="IDLE">Joaktiv</string>
     <string name="importConfig">Importo</string>
@@ -117,7 +117,7 @@
         <item quantity="other">%d cilësime të pandryshuara</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Leja e vendndodhjes nuk është dhënë</string>
-    <string name="locationPermissionRequestDialogMessage">Për të gjurmuar vendndodhjen tënde aktuale, jepi OwnTracks lejen e vendndodhjes.</string>
+    <string name="locationPermissionRequestDialogMessage">Për të gjurmuar vendndodhjen tënde aktuale, jepi Trailkeep lejen e vendndodhjes.</string>
     <string name="locationPermissionRequestDialogTitle">Kërkesë për lejen e vendndodhjes</string>
     <string name="logViewerActivityTitle">Regjistrat</string>
     <string name="longitude">Gjatësia gjeografike</string>
@@ -165,9 +165,9 @@
     <string name="play_services_now_available">Shërbimet e Google Play tani janë të disponueshme</string>
     <string name="play_services_update_required">Kërkohet përditësimi i shërbimeve të Google Play</string>
     <string name="preferencesAdvanced">Të avancuara</string>
-    <string name="preferencesAdvancedAutostartWarning">Ky version i Android nuk e lejon OwnTracks të marrë vendndodhje kur niset automatikisht me ndezjen e pajisjes, derisa të hapet aplikacioni.</string>
+    <string name="preferencesAdvancedAutostartWarning">Ky version i Android nuk e lejon Trailkeep të marrë vendndodhje kur niset automatikisht me ndezjen e pajisjes, derisa të hapet aplikacioni.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Politika e privatësisë së OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Për të përdorur gjeokodimin e OpenCage, OwnTracks do t\'i dërgojë OpenCage çdo vendndodhje që përpunon, përmes një lidhjeje të enkriptuar me TLS.\n\nPolitikën e privatësisë së OpenCage mund ta gjesh <a href="https://opencagedata.com/api#privacy">në faqen e tyre</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Për të përdorur gjeokodimin e OpenCage, Trailkeep do t\'i dërgojë OpenCage çdo vendndodhje që përpunon, përmes një lidhjeje të enkriptuar me TLS.\n\nPolitikën e privatësisë së OpenCage mund ta gjesh <a href="https://opencagedata.com/api#privacy">në faqen e tyre</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Politika e privatësisë së OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Prano</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Anulo</string>
@@ -352,7 +352,7 @@
     <string name="statusLocationPermissionsFineBackground">E saktë (e disponueshme në sfond)</string>
     <string name="statusLocationPermissionsUnknown">E panjohur</string>
     <string name="statusLocationPermissionsPromptTitle">Vendndodhja në sfond</string>
-    <string name="statusLocationPermissionsPromptText">Nëse do të gjurmosh automatikisht vendndodhjen në sfond, mund të aktivizosh lejen e vendndodhjes në sfond duke i dhënë OwnTracks qasje në vendndodhjen tënde „Gjithmonë“.</string>
+    <string name="statusLocationPermissionsPromptText">Nëse do të gjurmosh automatikisht vendndodhjen në sfond, mund të aktivizosh lejen e vendndodhjes në sfond duke i dhënë Trailkeep qasje në vendndodhjen tënde „Gjithmonë“.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Cilësimet e aplikacionit</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Anulo</string>
     <string name="title_activity_about">Rreth</string>
@@ -376,24 +376,24 @@
     <string name="welcome_connection_setup_description">OwnTracks funksionon duke dërguar të dhënat e vendndodhjes tënde te një server që e zotëron ti (ose dikush që i beson), që të mbetesh ti në kontroll të të dhënave të tua.\n\nSigurohu që di detajet e lidhjes me serverin tënd, nëse aksesohet me HTTPS apo MQTT, si dhe kredencialet e hyrjes.\n\nPasi ta mbarosh këtë pjesë mirëseardhjeje, do të duhet të konfigurosh aplikacionin me detajet e serverit, te Preferencat→Lidhja.\n\nPër më shumë detaje, shiko udhëzuesin e OwnTracks.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Hap udhëzuesin</string>
     <string name="welcome_connection_setup_title">Krijo një lidhje</string>
-    <string name="welcome_description">Hapat e mëposhtëm do të të ndihmojnë të fillosh me OwnTracks</string>
+    <string name="welcome_description">Hapat e mëposhtëm do të të ndihmojnë të fillosh me Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Hap preferencat</string>
     <string name="welcome_heading">Mirë se erdhe</string>
     <string name="welcome_background_location_permission_request">Kërko lejen për sfondin</string>
     <string name="welcome_location_permission_title">Lejet e vendndodhjes</string>
-    <string name="welcome_location_permission_description">Për të marrë vendndodhjen tënde aktuale dhe për ta dërguar te pika fundore e OwnTracks, OwnTracks ka nevojë për lejen tënde për të pasur qasje në vendndodhjen e pajisjes.\n\nKëtë leje mund ta shikosh nga faqja Statusi.\n\nLeja e vendndodhjes në sfond mund të përmirësojë shpeshtësinë dhe besueshmërinë e të dhënave të vendndodhjes, në varësi të pajisjes dhe konfigurimit tënd.</string>
+    <string name="welcome_location_permission_description">Për të marrë vendndodhjen tënde aktuale dhe për ta dërguar te pika fundore e Trailkeep, Trailkeep ka nevojë për lejen tënde për të pasur qasje në vendndodhjen e pajisjes.\n\nKëtë leje mund ta shikosh nga faqja Statusi.\n\nLeja e vendndodhjes në sfond mund të përmirësojë shpeshtësinë dhe besueshmërinë e të dhënave të vendndodhjes, në varësi të pajisjes dhe konfigurimit tënd.</string>
     <string name="welcome_location_permission_granted">Lejet e vendndodhjes u dhanë</string>
     <string name="welcome_location_permission_request">Kërko lejen</string>
     <string name="welcome_notification_permission_title">Lejet e njoftimeve</string>
-    <string name="welcome_notification_permission_description">Për të funksionuar plotësisht, OwnTracks ka nevojë për lejen tënde për të shfaqur disa njoftime.\n\nDo të shfaqet një njoftim i përhershëm për të mbajtur aktivë gjurmimin e vendndodhjes dhe lidhjen. Mund të aktivizosh gjithashtu njoftime kur kontaktet kalojnë mes pikave.</string>
+    <string name="welcome_notification_permission_description">Për të funksionuar plotësisht, Trailkeep ka nevojë për lejen tënde për të shfaqur disa njoftime.\n\nDo të shfaqet një njoftim i përhershëm për të mbajtur aktivë gjurmimin e vendndodhjes dhe lidhjen. Mund të aktivizosh gjithashtu njoftime kur kontaktet kalojnë mes pikave.</string>
     <string name="welcome_notification_permission_granted">Lejet e njoftimeve u dhanë</string>
     <string name="welcome_notification_permission_request">Kërko lejen</string>
-    <string name="welcome_play_description">OwnTracks kërkon shërbimet e Google Play</string>
+    <string name="welcome_play_description">Trailkeep kërkon shërbimet e Google Play</string>
     <string name="welcome_play_heading">Shërbimet e Google Play</string>
     <string name="waypointMigrationErrorNotificationTitle">Gabim gjatë zhvendosjes së pikave</string>
     <string name="waypointMigrationErrorNotificationText">Ndodhi një gabim gjatë zhvendosjes së pikave. Disa mund të mos jenë zhvendosur, prandaj shiko regjistrat dhe shtoji sërish.</string>
     <string name="welcomeFixIssue">Rregullo</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Disa përbërës nuk u nisën siç duhet, prandaj OwnTracks mund të mos funksionojë mirë. Mund të duhet ta instalosh sërish aplikacionin ose të pastrosh të dhënat e përdoruesit.\n\nShiko regjistrat për më shumë detaje.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Disa përbërës nuk u nisën siç duhet, prandaj Trailkeep mund të mos funksionojë mirë. Mund të duhet ta instalosh sërish aplikacionin ose të pastrosh të dhënat e përdoruesit.\n\nShiko regjistrat për më shumë detaje.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Hap cilësimet e aplikacionit</string>
     <string name="workmanagerInitializationErrorDialogTitle">Gabim gjatë nisjes</string>
     <string name="navigation_drawer_open">Hap sirtarin e navigimit</string>

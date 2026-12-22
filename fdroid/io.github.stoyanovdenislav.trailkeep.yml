@@ -1,0 +1,38 @@
+# Draft recipe for F-Droid (fdroiddata/metadata/io.github.stoyanovdenislav.trailkeep.yml).
+# Submit it as a merge request to https://gitlab.com/fdroid/fdroiddata once tag v0.1.0 exists.
+# Modelled on F-Droid's recipe for OwnTracks (org.owntracks.android), which this app is a fork of.
+Categories:
+  - Location Tracker & Sharer
+License: EPL-1.0
+AuthorName: Denislav Stoyanov
+WebSite: https://github.com/StoyanovDenislav/trailkeep-server
+SourceCode: https://github.com/StoyanovDenislav/trailkeep-android
+IssueTracker: https://github.com/StoyanovDenislav/trailkeep-android/issues
+Changelog: https://github.com/StoyanovDenislav/trailkeep-android/releases
+
+AutoName: Trailkeep
+
+RepoType: git
+Repo: https://github.com/StoyanovDenislav/trailkeep-android.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 400100000
+    commit: v0.1.0
+    subdir: project/app
+    sudo:
+      - apt-get update
+      - apt-get install -y npm
+    gradle:
+      - oss
+    prebuild:
+      - sed -i -e 's/storage.*"/jitpack.io"/' ../build.gradle.kts
+      - sed -i -e '/versionCode/s/packageVersionCode/$$VERCODE$$/' build.gradle.kts
+      - sed -i -e '/foojay/d' ../settings.gradle.kts
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: HTTP
+UpdateCheckData: 'https://raw.githubusercontent.com/StoyanovDenislav/trailkeep-android/master/latest-version.yaml|versionCode:
+  (\d+)|.|versionName: (\d+.\d+.\d+)'
+CurrentVersion: 0.1.0
+CurrentVersionCode: 400100000

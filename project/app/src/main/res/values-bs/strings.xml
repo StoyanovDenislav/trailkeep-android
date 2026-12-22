@@ -16,18 +16,18 @@
     <string name="accept">Prihvati</string>
     <string name="addWaypoint">Dodaj putnu tačku</string>
     <string name="aLocation">područje</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Ako želiš da OwnTracks prikuplja podatke o lokaciji i kad radi u pozadini, potrebna je dodatna dozvola kojom OwnTracks smije primati lokaciju „cijelo vrijeme“.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Ako želiš da Trailkeep prikuplja podatke o lokaciji i kad radi u pozadini, potrebna je dodatna dozvola kojom Trailkeep smije primati lokaciju „cijelo vrijeme“.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Dozvola za lokaciju u pozadini</string>
-    <string name="backgroundLocationRestrictionNotificationText">Ova verzija Androida ne dozvoljava aplikaciji OwnTracks primanje lokacije kad je pokrenuta u pozadini dok se aplikacija ne otvori. Dodirni ovo obavještenje da otvoriš aplikaciju i pokreneš praćenje lokacije.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Ova verzija Androida ne dozvoljava aplikaciji Trailkeep primanje lokacije kad je pokrenuta u pozadini dok se aplikacija ne otvori. Dodirni ovo obavještenje da otvoriš aplikaciju i pokreneš praćenje lokacije.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Praćenje lokacije je pauzirano</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Postavke optimizacije baterije</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Ako izuzmeš OwnTracks iz optimizacije baterije, aplikacija može pouzdanije pratiti lokaciju i održavati vezu s serverom.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Ako izuzmeš Trailkeep iz optimizacije baterije, aplikacija može pouzdanije pratiti lokaciju i održavati vezu s serverom.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Optimizacija baterije</string>
     <string name="cancel">Odustani</string>
     <string name="navigateUp">Nazad</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Otvori postavke</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks sada koristi TLS certifikate iz skladišta certifikata uređaja.\n\nAko koristiš vlastiti CA ili TLS klijentske certifikate, dodaj ih u skladište certifikata uređaja.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep sada koristi TLS certifikate iz skladišta certifikata uređaja.\n\nAko koristiš vlastiti CA ili TLS klijentske certifikate, dodaj ih u skladište certifikata uređaja.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Potrebna je migracija certifikata</string>
     <string name="clear_log">Očisti</string>
     <string name="logViewerClearMessage">Time se uklanjaju i iz zapisnika koje kasnije podijeliš.</string>
@@ -71,20 +71,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Izbriši</string>
     <string name="deleteWaypointTitle">Izbriši putnu tačku</string>
     <string name="description">Opis</string>
-    <string name="deviceLocationDisabledDialogMessage">Usluge lokacije na ovom uređaju trenutno su isključene, pa OwnTracks ne može pratiti tvoju trenutnu lokaciju.\n\nDa to omogućiš, uključi Lokaciju u postavkama uređaja.</string>
+    <string name="deviceLocationDisabledDialogMessage">Usluge lokacije na ovom uređaju trenutno su isključene, pa Trailkeep ne može pratiti tvoju trenutnu lokaciju.\n\nDa to omogućiš, uključi Lokaciju u postavkama uređaja.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Postavke lokacije</string>
     <string name="deviceLocationDisabledDialogTitle">Lokacija uređaja je isključena</string>
     <string name="DISCONNECTED">Nije povezano</string>
     <string name="divider">Razdjelnik</string>
     <string name="done_heading">Gotovo</string>
-    <string name="enjoy_description">Prije korištenja otvori postavke u meniju (ili putem linka ispod) i podesi OwnTracks za svoj server</string>
+    <string name="enjoy_description">Prije korištenja otvori postavke u meniju (ili putem linka ispod) i podesi Trailkeep za svoj server</string>
     <string name="ERROR">Greška</string>
     <string name="ERROR_CONFIGURATION">Konfiguracija nije potpuna</string>
     <string name="errorPreferencesImportFailed">Uvoz nije uspio: %s</string>
     <string name="events">Događaji</string>
     <string name="exportConfiguration">Izvoz</string>
     <string name="exportLogFilePrompt">Izvezi datoteku zapisnika</string>
-    <string name="exportLogFileSubject">OwnTracks datoteka zapisnika</string>
+    <string name="exportLogFileSubject">Trailkeep datoteka zapisnika</string>
     <string name="exportWaypointsToEndpoint">Objavi putne tačke</string>
     <string name="fixProblemLabel">Popravi</string>
     <string name="geocoderDisabled">Usluga geokodiranja je isključena</string>
@@ -95,7 +95,7 @@
     <string name="geocoderRateLimited">Usluga geokodiranja je ograničena. Novi pokušaj tek u %s</string>
     <string name="geocoderUnavailable">Usluga geokodiranja privremeno nije dostupna</string>
     <string name="icon_description_done">Gotovo</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Upozorenje</string>
     <string name="IDLE">Neaktivno</string>
     <string name="importConfig">Uvoz</string>
@@ -119,7 +119,7 @@
         <item quantity="other">%d postavki nije promijenjeno</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Dozvola za lokaciju nije data</string>
-    <string name="locationPermissionRequestDialogMessage">Da bi pratio tvoju trenutnu lokaciju, OwnTracks treba dozvolu za lokaciju.</string>
+    <string name="locationPermissionRequestDialogMessage">Da bi pratio tvoju trenutnu lokaciju, Trailkeep treba dozvolu za lokaciju.</string>
     <string name="locationPermissionRequestDialogTitle">Zahtjev za dozvolu za lokaciju</string>
     <string name="logViewerActivityTitle">Zapisnici</string>
     <string name="longitude">Geografska dužina</string>
@@ -168,9 +168,9 @@
     <string name="play_services_now_available">Google Play usluge sada su dostupne</string>
     <string name="play_services_update_required">Potrebno je ažurirati Google Play usluge</string>
     <string name="preferencesAdvanced">Napredno</string>
-    <string name="preferencesAdvancedAutostartWarning">Ova verzija Androida ne dozvoljava aplikaciji OwnTracks primanje lokacije kad se automatski pokrene pri uključivanju uređaja dok se aplikacija ne otvori.</string>
+    <string name="preferencesAdvancedAutostartWarning">Ova verzija Androida ne dozvoljava aplikaciji Trailkeep primanje lokacije kad se automatski pokrene pri uključivanju uređaja dok se aplikacija ne otvori.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Pravila privatnosti OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Za korištenje geokodera OpenCage, OwnTracks će svaku lokaciju koju obradi slati usluzi OpenCage putem veze šifrirane TLS-om.\n\nPravila privatnosti OpenCage možeš pronaći <a href="https://opencagedata.com/api#privacy">na njihovoj web stranici</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Za korištenje geokodera OpenCage, Trailkeep će svaku lokaciju koju obradi slati usluzi OpenCage putem veze šifrirane TLS-om.\n\nPravila privatnosti OpenCage možeš pronaći <a href="https://opencagedata.com/api#privacy">na njihovoj web stranici</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Pravila privatnosti OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Prihvati</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Odustani</string>
@@ -355,7 +355,7 @@
     <string name="statusLocationPermissionsFineBackground">Precizna (dostupna u pozadini)</string>
     <string name="statusLocationPermissionsUnknown">Nepoznato</string>
     <string name="statusLocationPermissionsPromptTitle">Lokacija u pozadini</string>
-    <string name="statusLocationPermissionsPromptText">Ako želiš automatski pratiti lokaciju u pozadini, možeš uključiti dozvolu za lokaciju u pozadini tako da aplikaciji OwnTracks dozvoliš pristup lokaciji „cijelo vrijeme“.</string>
+    <string name="statusLocationPermissionsPromptText">Ako želiš automatski pratiti lokaciju u pozadini, možeš uključiti dozvolu za lokaciju u pozadini tako da aplikaciji Trailkeep dozvoliš pristup lokaciji „cijelo vrijeme“.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Postavke aplikacije</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Odustani</string>
     <string name="title_activity_about">O aplikaciji</string>
@@ -379,24 +379,24 @@
     <string name="welcome_connection_setup_description">OwnTracks šalje podatke o tvojoj lokaciji na server koji posjeduješ ti (ili neko kome vjeruješ), tako da podaci ostaju pod tvojom kontrolom.\n\nProvjeri znaš li podatke za povezivanje sa svojim serverom, je li dostupan putem HTTPS-a ili MQTT-a te pristupne podatke za prijavu.\n\nKad završiš ovaj uvodni dio, trebat ćeš u aplikaciju unijeti podatke o serveru, u Postavke→Veza.\n\nViše pojedinosti potraži u OwnTracks priručniku.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Otvori priručnik</string>
     <string name="welcome_connection_setup_title">Postavi vezu</string>
-    <string name="welcome_description">Sljedeći koraci pomoći će ti da počneš koristiti OwnTracks</string>
+    <string name="welcome_description">Sljedeći koraci pomoći će ti da počneš koristiti Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Otvori postavke</string>
     <string name="welcome_heading">Dobro došli</string>
     <string name="welcome_background_location_permission_request">Zatraži dozvolu za pozadinu</string>
     <string name="welcome_location_permission_title">Dozvole za lokaciju</string>
-    <string name="welcome_location_permission_description">Da bi primao tvoju trenutnu lokaciju i slao je na tvoju OwnTracks krajnju tačku, OwnTracks treba dozvolu za pristup lokaciji uređaja.\n\nOvu dozvolu možeš provjeriti na stranici Status.\n\nDozvola za lokaciju u pozadini može poboljšati učestalost i pouzdanost podataka o lokaciji, zavisno od uređaja i konfiguracije.</string>
+    <string name="welcome_location_permission_description">Da bi primao tvoju trenutnu lokaciju i slao je na tvoju Trailkeep krajnju tačku, Trailkeep treba dozvolu za pristup lokaciji uređaja.\n\nOvu dozvolu možeš provjeriti na stranici Status.\n\nDozvola za lokaciju u pozadini može poboljšati učestalost i pouzdanost podataka o lokaciji, zavisno od uređaja i konfiguracije.</string>
     <string name="welcome_location_permission_granted">Dozvole za lokaciju su date</string>
     <string name="welcome_location_permission_request">Zatraži dozvolu</string>
     <string name="welcome_notification_permission_title">Dozvole za obavještenja</string>
-    <string name="welcome_notification_permission_description">Da bi potpuno radio, OwnTracks treba dozvolu za prikaz nekih obavještenja.\n\nPrikazivat će se trajno obavještenje kako bi praćenje lokacije i veza ostali aktivni, a možeš uključiti i obavještenja kad kontakti ulaze u putne tačke ili izlaze iz njih.</string>
+    <string name="welcome_notification_permission_description">Da bi potpuno radio, Trailkeep treba dozvolu za prikaz nekih obavještenja.\n\nPrikazivat će se trajno obavještenje kako bi praćenje lokacije i veza ostali aktivni, a možeš uključiti i obavještenja kad kontakti ulaze u putne tačke ili izlaze iz njih.</string>
     <string name="welcome_notification_permission_granted">Dozvole za obavještenja su date</string>
     <string name="welcome_notification_permission_request">Zatraži dozvolu</string>
-    <string name="welcome_play_description">OwnTracks zahtijeva Google Play usluge</string>
+    <string name="welcome_play_description">Trailkeep zahtijeva Google Play usluge</string>
     <string name="welcome_play_heading">Google Play usluge</string>
     <string name="waypointMigrationErrorNotificationTitle">Greška pri migraciji putnih točaka</string>
     <string name="waypointMigrationErrorNotificationText">Došlo je do greške pri migraciji putnih točaka. Neke možda nisu prenesene, pa provjeri zapisnike i dodaj ih ponovo.</string>
     <string name="welcomeFixIssue">Popravi</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Neke komponente nisu se ispravno pokrenule, pa OwnTracks možda neće raditi kako treba. Možda će biti potrebno ponovo instalirati aplikaciju ili izbrisati korisničke podatke.\n\nViše pojedinosti potraži u zapisnicima.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Neke komponente nisu se ispravno pokrenule, pa Trailkeep možda neće raditi kako treba. Možda će biti potrebno ponovo instalirati aplikaciju ili izbrisati korisničke podatke.\n\nViše pojedinosti potraži u zapisnicima.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Otvori postavke aplikacije</string>
     <string name="workmanagerInitializationErrorDialogTitle">Greška pri pokretanju</string>
     <string name="navigation_drawer_open">Otvori navigacijski meni</string>

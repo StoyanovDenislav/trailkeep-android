@@ -15,18 +15,18 @@
     <string name="accept">Elfogadás</string>
     <string name="addWaypoint">Útpont hozzáadása</string>
     <string name="aLocation">egy terület</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Ha szeretnéd, hogy az OwnTracks a háttérben futva is gyűjtsön helyadatokat, egy további engedélyre van szükség, amely lehetővé teszi, hogy az OwnTracks „mindig” megkapja a helyadatokat.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Ha szeretnéd, hogy az Trailkeep a háttérben futva is gyűjtsön helyadatokat, egy további engedélyre van szükség, amely lehetővé teszi, hogy az Trailkeep „mindig” megkapja a helyadatokat.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Háttérbeli helyengedély</string>
-    <string name="backgroundLocationRestrictionNotificationText">Az Android ezen verziója nem engedi, hogy az OwnTracks helyadatokat kapjon, ha a háttérben indult, amíg meg nem nyitod az alkalmazást. Koppints erre az értesítésre az alkalmazás megnyitásához és a helykövetés elindításához.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Az Android ezen verziója nem engedi, hogy az Trailkeep helyadatokat kapjon, ha a háttérben indult, amíg meg nem nyitod az alkalmazást. Koppints erre az értesítésre az alkalmazás megnyitásához és a helykövetés elindításához.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">A helykövetés szünetel</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Akkumulátor-optimalizálási beállítások</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Ha kiveszed az OwnTracks-et az akkumulátor-optimalizálás alól, megbízhatóbban tudja követni a helyet és tartani a kapcsolatot a szerverrel.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Ha kiveszed az Trailkeep-et az akkumulátor-optimalizálás alól, megbízhatóbban tudja követni a helyet és tartani a kapcsolatot a szerverrel.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Akkumulátor-optimalizálás</string>
     <string name="cancel">Mégse</string>
     <string name="navigateUp">Navigálás felfelé</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Beállítások megnyitása</string>
-    <string name="certificateMigrationRequiredNotificationText">Az OwnTracks mostantól az eszköz tanúsítványtárában lévő TLS-tanúsítványokat használja.\n\nHa egyéni CA-t vagy TLS-ügyféltanúsítványt használtál, add hozzá őket az eszköz tanúsítványtárához.</string>
+    <string name="certificateMigrationRequiredNotificationText">Az Trailkeep mostantól az eszköz tanúsítványtárában lévő TLS-tanúsítványokat használja.\n\nHa egyéni CA-t vagy TLS-ügyféltanúsítványt használtál, add hozzá őket az eszköz tanúsítványtárához.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Tanúsítványok áttelepítése szükséges</string>
     <string name="clear_log">Törlés</string>
     <string name="logViewerClearMessage">Így a később megosztott naplókból is kimaradnak.</string>
@@ -70,20 +70,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Törlés</string>
     <string name="deleteWaypointTitle">Útpont törlése</string>
     <string name="description">Leírás</string>
-    <string name="deviceLocationDisabledDialogMessage">Az eszköz helymeghatározási szolgáltatásai ki vannak kapcsolva, ezért az OwnTracks nem tudja követni a jelenlegi helyedet.\n\nEhhez kapcsold be a Helymeghatározást az eszköz beállításaiban.</string>
+    <string name="deviceLocationDisabledDialogMessage">Az eszköz helymeghatározási szolgáltatásai ki vannak kapcsolva, ezért az Trailkeep nem tudja követni a jelenlegi helyedet.\n\nEhhez kapcsold be a Helymeghatározást az eszköz beállításaiban.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Helybeállítások</string>
     <string name="deviceLocationDisabledDialogTitle">Az eszköz helymeghatározása ki van kapcsolva</string>
     <string name="DISCONNECTED">Nincs kapcsolat</string>
     <string name="divider">Elválasztó</string>
     <string name="done_heading">Kész</string>
-    <string name="enjoy_description">Használat előtt válaszd a Beállítások pontot a menüben (vagy használd a lenti linket), és állítsd be az OwnTracks-et a szerveredhez</string>
+    <string name="enjoy_description">Használat előtt válaszd a Beállítások pontot a menüben (vagy használd a lenti linket), és állítsd be az Trailkeep-et a szerveredhez</string>
     <string name="ERROR">Hiba</string>
     <string name="ERROR_CONFIGURATION">Hiányos konfiguráció</string>
     <string name="errorPreferencesImportFailed">Sikertelen importálás: %s</string>
     <string name="events">Események</string>
     <string name="exportConfiguration">Exportálás</string>
     <string name="exportLogFilePrompt">Naplófájl exportálása</string>
-    <string name="exportLogFileSubject">OwnTracks naplófájl</string>
+    <string name="exportLogFileSubject">Trailkeep naplófájl</string>
     <string name="exportWaypointsToEndpoint">Útpontok közzététele</string>
     <string name="fixProblemLabel">Javítás</string>
     <string name="geocoderDisabled">A geokódoló szolgáltatás ki van kapcsolva</string>
@@ -94,7 +94,7 @@
     <string name="geocoderRateLimited">A geokódoló szolgáltatás korlátozta a kéréseket. Nincs újrapróbálás eddig: %s</string>
     <string name="geocoderUnavailable">A geokódoló szolgáltatás átmenetileg nem érhető el</string>
     <string name="icon_description_done">Kész</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Figyelmeztetés</string>
     <string name="IDLE">Tétlen</string>
     <string name="importConfig">Importálás</string>
@@ -117,7 +117,7 @@
         <item quantity="other">%d beállítás nem változott</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">A helyengedély nincs megadva</string>
-    <string name="locationPermissionRequestDialogMessage">A jelenlegi helyed követéséhez adj helyengedélyt az OwnTracks-nek.</string>
+    <string name="locationPermissionRequestDialogMessage">A jelenlegi helyed követéséhez adj helyengedélyt az Trailkeep-nek.</string>
     <string name="locationPermissionRequestDialogTitle">Helyengedély kérése</string>
     <string name="logViewerActivityTitle">Naplók</string>
     <string name="longitude">Hosszúság</string>
@@ -165,9 +165,9 @@
     <string name="play_services_now_available">A Google Play-szolgáltatások mostantól elérhetők</string>
     <string name="play_services_update_required">A Google Play-szolgáltatásokat frissíteni kell</string>
     <string name="preferencesAdvanced">Speciális</string>
-    <string name="preferencesAdvancedAutostartWarning">Az Android ezen verziója nem engedi, hogy az OwnTracks helyadatokat kapjon, ha az eszköz indításakor automatikusan indult, amíg meg nem nyitod az alkalmazást.</string>
+    <string name="preferencesAdvancedAutostartWarning">Az Android ezen verziója nem engedi, hogy az Trailkeep helyadatokat kapjon, ha az eszköz indításakor automatikusan indult, amíg meg nem nyitod az alkalmazást.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCage adatvédelmi irányelvek</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Az OpenCage geokódoló használatához az OwnTracks minden általa feldolgozott helyet elküld az OpenCage-nek, TLS-sel titkosított kapcsolaton keresztül.\n\nAz OpenCage adatvédelmi irányelvei <a href="https://opencagedata.com/api#privacy">a weboldalukon</a> olvashatók.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Az OpenCage geokódoló használatához az Trailkeep minden általa feldolgozott helyet elküld az OpenCage-nek, TLS-sel titkosított kapcsolaton keresztül.\n\nAz OpenCage adatvédelmi irányelvei <a href="https://opencagedata.com/api#privacy">a weboldalukon</a> olvashatók.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCage adatvédelmi irányelvek</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Elfogadás</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Mégse</string>
@@ -352,7 +352,7 @@
     <string name="statusLocationPermissionsFineBackground">Pontos (háttérben is elérhető)</string>
     <string name="statusLocationPermissionsUnknown">Ismeretlen</string>
     <string name="statusLocationPermissionsPromptTitle">Háttérbeli helymeghatározás</string>
-    <string name="statusLocationPermissionsPromptText">Ha szeretnéd, hogy a hely a háttérben is automatikusan követve legyen, bekapcsolhatod a háttérbeli helyengedélyt, ha „mindig” hozzáférést adsz az OwnTracks-nek a helyedhez.</string>
+    <string name="statusLocationPermissionsPromptText">Ha szeretnéd, hogy a hely a háttérben is automatikusan követve legyen, bekapcsolhatod a háttérbeli helyengedélyt, ha „mindig” hozzáférést adsz az Trailkeep-nek a helyedhez.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Alkalmazásbeállítások</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Mégse</string>
     <string name="title_activity_about">Névjegy</string>
@@ -376,24 +376,24 @@
     <string name="welcome_connection_setup_description">Az OwnTracks úgy működik, hogy a helyadataidat egy olyan szerverre küldi, amely a tiéd (vagy valakié, akiben megbízol), így az adataid felett te rendelkezel.\n\nTudnod kell a szervered kapcsolódási adatait: hogy HTTPS-en vagy MQTT-n érhető-e el, és milyen bejelentkezési adatok kellenek hozzá.\n\nHa végeztél ezzel az üdvözlő résszel, be kell állítanod az alkalmazásban a szerver adatait itt: Beállítások→Kapcsolat.\n\nTovábbi részletekért olvasd el az OwnTracks kézikönyvet.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Kézikönyv megnyitása</string>
     <string name="welcome_connection_setup_title">Kapcsolat beállítása</string>
-    <string name="welcome_description">A következő lépések segítenek elkezdeni az OwnTracks használatát</string>
+    <string name="welcome_description">A következő lépések segítenek elkezdeni az Trailkeep használatát</string>
     <string name="welcome_finish_open_preferences_button_label">Beállítások megnyitása</string>
     <string name="welcome_heading">Üdvözlünk</string>
     <string name="welcome_background_location_permission_request">Háttérengedély kérése</string>
     <string name="welcome_location_permission_title">Helyengedélyek</string>
-    <string name="welcome_location_permission_description">Ahhoz, hogy megkapja a jelenlegi helyedet és elküldje az OwnTracks-végpontodra, az OwnTracks-nek engedélyre van szüksége az eszköz helyadataihoz.\n\nEzt az engedélyt az Állapot oldalon ellenőrizheted.\n\nA háttérbeli helyengedély az eszköztől és a beállításoktól függően javíthatja a helyadatok gyakoriságát és megbízhatóságát.</string>
+    <string name="welcome_location_permission_description">Ahhoz, hogy megkapja a jelenlegi helyedet és elküldje az Trailkeep-végpontodra, az Trailkeep-nek engedélyre van szüksége az eszköz helyadataihoz.\n\nEzt az engedélyt az Állapot oldalon ellenőrizheted.\n\nA háttérbeli helyengedély az eszköztől és a beállításoktól függően javíthatja a helyadatok gyakoriságát és megbízhatóságát.</string>
     <string name="welcome_location_permission_granted">Helyengedélyek megadva</string>
     <string name="welcome_location_permission_request">Engedély kérése</string>
     <string name="welcome_notification_permission_title">Értesítési engedélyek</string>
-    <string name="welcome_notification_permission_description">A teljes működéshez az OwnTracks-nek engedélyre van szüksége bizonyos értesítések megjelenítéséhez.\n\nEgy állandó értesítés jelenik meg, hogy a helykövetés és a kapcsolat aktív maradjon, és bekapcsolhatsz értesítéseket arról is, amikor a névjegyeid útpontokat lépnek át.</string>
+    <string name="welcome_notification_permission_description">A teljes működéshez az Trailkeep-nek engedélyre van szüksége bizonyos értesítések megjelenítéséhez.\n\nEgy állandó értesítés jelenik meg, hogy a helykövetés és a kapcsolat aktív maradjon, és bekapcsolhatsz értesítéseket arról is, amikor a névjegyeid útpontokat lépnek át.</string>
     <string name="welcome_notification_permission_granted">Értesítési engedélyek megadva</string>
     <string name="welcome_notification_permission_request">Engedély kérése</string>
-    <string name="welcome_play_description">Az OwnTracks működéséhez Google Play-szolgáltatások szükségesek</string>
+    <string name="welcome_play_description">Az Trailkeep működéséhez Google Play-szolgáltatások szükségesek</string>
     <string name="welcome_play_heading">Google Play-szolgáltatások</string>
     <string name="waypointMigrationErrorNotificationTitle">Hiba az útpontok áttelepítésekor</string>
     <string name="waypointMigrationErrorNotificationText">Hiba történt az útpontok áttelepítése közben. Előfordulhat, hogy némelyik nem került át, ezért nézd meg a naplókat, és add hozzá őket újra.</string>
     <string name="welcomeFixIssue">Javítás</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Egyes összetevők inicializálása nem sikerült, ezért előfordulhat, hogy az OwnTracks nem működik megfelelően. Szükség lehet az alkalmazás újratelepítésére vagy a felhasználói adatok törlésére.\n\nA részletekért nézd meg a naplókat.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Egyes összetevők inicializálása nem sikerült, ezért előfordulhat, hogy az Trailkeep nem működik megfelelően. Szükség lehet az alkalmazás újratelepítésére vagy a felhasználói adatok törlésére.\n\nA részletekért nézd meg a naplókat.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Alkalmazásbeállítások megnyitása</string>
     <string name="workmanagerInitializationErrorDialogTitle">Inicializálási hiba</string>
     <string name="navigation_drawer_open">Navigációs menü megnyitása</string>

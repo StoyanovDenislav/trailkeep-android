@@ -15,18 +15,18 @@
     <string name="accept">Godkänn</string>
     <string name="addWaypoint">Lägg till platsmarkering</string>
     <string name="aLocation">ett område</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Om du vill att OwnTracks ska samla in platsdata även när appen körs i bakgrunden behövs ytterligare en behörighet som låter OwnTracks ta emot platser \"hela tiden\".</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Om du vill att Trailkeep ska samla in platsdata även när appen körs i bakgrunden behövs ytterligare en behörighet som låter Trailkeep ta emot platser \"hela tiden\".</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Behörighet för plats i bakgrunden</string>
-    <string name="backgroundLocationRestrictionNotificationText">Den här Android-versionen hindrar OwnTracks från att ta emot platser när appen startas i bakgrunden, tills appen öppnas. Tryck på den här aviseringen för att öppna appen och börja spåra platsen.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Den här Android-versionen hindrar Trailkeep från att ta emot platser när appen startas i bakgrunden, tills appen öppnas. Tryck på den här aviseringen för att öppna appen och börja spåra platsen.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Platsspårning pausad</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Inställningar för batterioptimering</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Om du undantar OwnTracks från batterioptimering kan appen spåra platser mer pålitligt och hålla kontakten med servern.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Om du undantar Trailkeep från batterioptimering kan appen spåra platser mer pålitligt och hålla kontakten med servern.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Batterioptimering</string>
     <string name="cancel">Avbryt</string>
     <string name="navigateUp">Navigera uppåt</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Öppna inställningar</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks använder nu TLS-certifikat från enhetens certifikatlager.\n\nOm du använde en egen CA eller TLS-klientcertifikat, lägg till dem i enhetens certifikatlager.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep använder nu TLS-certifikat från enhetens certifikatlager.\n\nOm du använde en egen CA eller TLS-klientcertifikat, lägg till dem i enhetens certifikatlager.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Certifikatmigrering krävs</string>
     <string name="clear_log">Rensa</string>
     <string name="logViewerClearMessage">Det tar också bort dem från loggar som du delar efteråt.</string>
@@ -70,20 +70,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Ta bort</string>
     <string name="deleteWaypointTitle">Ta bort platsmarkering</string>
     <string name="description">Beskrivning</string>
-    <string name="deviceLocationDisabledDialogMessage">Platstjänster är avstängda på den här enheten, så OwnTracks kan inte spåra din nuvarande plats.\n\nFör att tillåta det, slå på Plats i enhetens inställningar.</string>
+    <string name="deviceLocationDisabledDialogMessage">Platstjänster är avstängda på den här enheten, så Trailkeep kan inte spåra din nuvarande plats.\n\nFör att tillåta det, slå på Plats i enhetens inställningar.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Platsinställningar</string>
     <string name="deviceLocationDisabledDialogTitle">Enhetens plats är avstängd</string>
     <string name="DISCONNECTED">Frånkopplad</string>
     <string name="divider">Avdelare</string>
     <string name="done_heading">Klart</string>
-    <string name="enjoy_description">Välj Inställningar i menyn (eller använd länken nedan) och konfigurera OwnTracks för din server innan du använder appen</string>
+    <string name="enjoy_description">Välj Inställningar i menyn (eller använd länken nedan) och konfigurera Trailkeep för din server innan du använder appen</string>
     <string name="ERROR">Fel</string>
     <string name="ERROR_CONFIGURATION">Konfigurationen är ofullständig</string>
     <string name="errorPreferencesImportFailed">Importen misslyckades: %s</string>
     <string name="events">Händelser</string>
     <string name="exportConfiguration">Exportera</string>
     <string name="exportLogFilePrompt">Exportera loggfil</string>
-    <string name="exportLogFileSubject">OwnTracks-loggfil</string>
+    <string name="exportLogFileSubject">Trailkeep-loggfil</string>
     <string name="exportWaypointsToEndpoint">Publicera platsmarkeringar</string>
     <string name="fixProblemLabel">Åtgärda</string>
     <string name="geocoderDisabled">Geokodningstjänsten är avstängd</string>
@@ -94,7 +94,7 @@
     <string name="geocoderRateLimited">Geokodningstjänsten har begränsat antalet förfrågningar. Inga nya försök före %s</string>
     <string name="geocoderUnavailable">Geokodningstjänsten är tillfälligt otillgänglig</string>
     <string name="icon_description_done">Klart</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Varning</string>
     <string name="IDLE">Inaktiv</string>
     <string name="importConfig">Importera</string>
@@ -117,7 +117,7 @@
         <item quantity="other">%d inställningar oförändrade</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Platsbehörighet har inte beviljats</string>
-    <string name="locationPermissionRequestDialogMessage">För att spåra din nuvarande plats behöver du ge OwnTracks platsbehörighet.</string>
+    <string name="locationPermissionRequestDialogMessage">För att spåra din nuvarande plats behöver du ge Trailkeep platsbehörighet.</string>
     <string name="locationPermissionRequestDialogTitle">Begäran om platsbehörighet</string>
     <string name="logViewerActivityTitle">Loggar</string>
     <string name="longitude">Longitud</string>
@@ -165,9 +165,9 @@
     <string name="play_services_now_available">Google Play-tjänster är nu tillgängliga</string>
     <string name="play_services_update_required">Google Play-tjänster behöver uppdateras</string>
     <string name="preferencesAdvanced">Avancerat</string>
-    <string name="preferencesAdvancedAutostartWarning">Den här Android-versionen hindrar OwnTracks från att ta emot platser när appen startas automatiskt vid enhetsstart, tills appen öppnas.</string>
+    <string name="preferencesAdvancedAutostartWarning">Den här Android-versionen hindrar Trailkeep från att ta emot platser när appen startas automatiskt vid enhetsstart, tills appen öppnas.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCages integritetspolicy</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">För att använda OpenCage-geokodning skickar OwnTracks varje plats som appen behandlar till OpenCage över en TLS-krypterad anslutning.\n\nOpenCages integritetspolicy finns <a href="https://opencagedata.com/api#privacy">på deras webbplats</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">För att använda OpenCage-geokodning skickar Trailkeep varje plats som appen behandlar till OpenCage över en TLS-krypterad anslutning.\n\nOpenCages integritetspolicy finns <a href="https://opencagedata.com/api#privacy">på deras webbplats</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCages integritetspolicy</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Godkänn</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Avbryt</string>
@@ -352,7 +352,7 @@
     <string name="statusLocationPermissionsFineBackground">Exakt (tillgänglig i bakgrunden)</string>
     <string name="statusLocationPermissionsUnknown">Okänd</string>
     <string name="statusLocationPermissionsPromptTitle">Plats i bakgrunden</string>
-    <string name="statusLocationPermissionsPromptText">Om du vill spåra platser automatiskt i bakgrunden kan du slå på platsbehörighet i bakgrunden genom att ge OwnTracks åtkomst till din plats \"hela tiden\".</string>
+    <string name="statusLocationPermissionsPromptText">Om du vill spåra platser automatiskt i bakgrunden kan du slå på platsbehörighet i bakgrunden genom att ge Trailkeep åtkomst till din plats \"hela tiden\".</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Appinställningar</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Avbryt</string>
     <string name="title_activity_about">Om</string>
@@ -376,24 +376,24 @@
     <string name="welcome_connection_setup_description">OwnTracks skickar dina platsdata till en server som du (eller någon du litar på) äger, så att du behåller kontrollen över dina data.\n\nSe till att du känner till serverns anslutningsuppgifter, om den nås via HTTPS eller MQTT, och eventuella inloggningsuppgifter.\n\nNär du är klar med den här introduktionen behöver du konfigurera appen med serverns uppgifter under Inställningar→Anslutning.\n\nMer information finns i OwnTracks-handboken.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Öppna handboken</string>
     <string name="welcome_connection_setup_title">Konfigurera en anslutning</string>
-    <string name="welcome_description">Följande steg hjälper dig att komma igång med OwnTracks</string>
+    <string name="welcome_description">Följande steg hjälper dig att komma igång med Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Öppna inställningar</string>
     <string name="welcome_heading">Välkommen</string>
     <string name="welcome_background_location_permission_request">Begär bakgrundsbehörighet</string>
     <string name="welcome_location_permission_title">Platsbehörigheter</string>
-    <string name="welcome_location_permission_description">För att kunna skicka din nuvarande plats till din OwnTracks-slutpunkt behöver OwnTracks din tillåtelse att komma åt enhetens plats.\n\nDu kan se över behörigheten på sidan Status.\n\nPlatsbehörighet i bakgrunden kan förbättra hur ofta och hur pålitligt platsdata tas emot, beroende på enhet och konfiguration.</string>
+    <string name="welcome_location_permission_description">För att kunna skicka din nuvarande plats till din Trailkeep-slutpunkt behöver Trailkeep din tillåtelse att komma åt enhetens plats.\n\nDu kan se över behörigheten på sidan Status.\n\nPlatsbehörighet i bakgrunden kan förbättra hur ofta och hur pålitligt platsdata tas emot, beroende på enhet och konfiguration.</string>
     <string name="welcome_location_permission_granted">Platsbehörigheter beviljade</string>
     <string name="welcome_location_permission_request">Begär behörighet</string>
     <string name="welcome_notification_permission_title">Aviseringsbehörigheter</string>
-    <string name="welcome_notification_permission_description">För att fungera fullt ut behöver OwnTracks din tillåtelse att visa vissa aviseringar.\n\nEn permanent avisering visas för att hålla platsspårningen och anslutningen igång, och du kan också välja att slå på aviseringar när kontakter passerar platsmarkeringar.</string>
+    <string name="welcome_notification_permission_description">För att fungera fullt ut behöver Trailkeep din tillåtelse att visa vissa aviseringar.\n\nEn permanent avisering visas för att hålla platsspårningen och anslutningen igång, och du kan också välja att slå på aviseringar när kontakter passerar platsmarkeringar.</string>
     <string name="welcome_notification_permission_granted">Aviseringsbehörigheter beviljade</string>
     <string name="welcome_notification_permission_request">Begär behörighet</string>
-    <string name="welcome_play_description">OwnTracks kräver Google Play-tjänster</string>
+    <string name="welcome_play_description">Trailkeep kräver Google Play-tjänster</string>
     <string name="welcome_play_heading">Google Play-tjänster</string>
     <string name="waypointMigrationErrorNotificationTitle">Fel vid migrering av platsmarkeringar</string>
     <string name="waypointMigrationErrorNotificationText">Ett fel uppstod vid migrering av platsmarkeringar. Vissa kanske inte har migrerats, så kontrollera loggarna och lägg till dem igen.</string>
     <string name="welcomeFixIssue">Åtgärda</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Vissa komponenter kunde inte initieras korrekt, så OwnTracks kanske inte fungerar som det ska. Du kan behöva installera om appen eller rensa användardata.\n\nSe loggarna för mer information.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Vissa komponenter kunde inte initieras korrekt, så Trailkeep kanske inte fungerar som det ska. Du kan behöva installera om appen eller rensa användardata.\n\nSe loggarna för mer information.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Öppna appinställningar</string>
     <string name="workmanagerInitializationErrorDialogTitle">Initieringsfel</string>
     <string name="navigation_drawer_open">Öppna navigeringsmenyn</string>

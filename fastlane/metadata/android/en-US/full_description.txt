@@ -1,3 +1,24 @@
-OwnTracks allows you to keep track of your own location. You can build your private location diary or share it with your family and friends. OwnTracks is open-source and uses open protocols for communication so you can be sure your data stays secure and private.
+Trailkeep lets family and friends see where each other are, in the style of Life360, without Google services and without handing your location to a company. You run the server yourself (or someone you trust does), and the app talks only to it.
 
-For more information see our documentation (http://owntracks.org/booklet)
+<b>What you get</b>
+<ul>
+<li>A map with your people and what they're doing: "Driving at 54 km/h", "Walking", "At Home"</li>
+<li>Groups (Family, Climbing…), invites by QR code, and a built-in QR scanner</li>
+<li>Auto tracking that sleeps when you're still and tracks closely when you move, plus Manual and Battery saver modes</li>
+<li>SOS from a big button, a Quick Settings tile or the app icon: a 10-second countdown, silent by default, with an optional loud siren and torch strobe</li>
+<li>Crash and fall detection while driving, cycling or running, and fall detection at home</li>
+<li>History: a person's trail, a heatmap and every point, for a day, 7 or 30 days (in the web app)</li>
+<li>39 languages</li>
+</ul>
+
+<b>Privacy</b>
+No Google services, no ads, no tracking. Locations go only to your own Trailkeep server, which stores them encrypted. Maps come from OpenStreetMap.
+
+<b>You need a server</b>
+Trailkeep is self-hosted: we don't host any servers. Setting one up takes a few minutes with Docker; see the project page. The app also works with a standard OwnTracks recorder over HTTP, without the Trailkeep extras.
+
+<b>Built on OwnTracks</b>
+Trailkeep is a fork of the OwnTracks app. Most of the foundation is the work of the OwnTracks project. Trailkeep is not affiliated with or endorsed by OwnTracks.
+
+<b>Safety warning</b>
+SOS, crash detection and fall detection have not been thoroughly tested and should not be relied on in an emergency. Trailkeep is provided as is, without warranty, and is not medically or otherwise certified. Exercise caution always and call your emergency services if you can.

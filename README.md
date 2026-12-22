@@ -25,6 +25,12 @@ The full list, the security changes and the server are described in the `trailke
 Trailkeep is provided as is, without warranty of any kind. It is not medically or otherwise certified, and it is not a medical device or an emergency service: treat it as such. To the fullest extent the law allows, its author accepts no liability for any harm, loss or damage arising from using it or relying on it. SOS, crash detection and fall detection have not been thoroughly tested and should not be relied on in an emergency. Exercise caution always and call your emergency services if you can.
 
 
+## Installing
+
+- **App ID:** `io.github.stoyanovdenislav.trailkeep`. It installs next to OwnTracks; the two don't share data.
+- **Releases:** signed APKs on GitHub Releases, which can be followed with Obtainium. IzzyOnDroid and F-Droid listings are being prepared.
+- **Making a release:** see [fdroid/RELEASING.md](fdroid/RELEASING.md).
+
 ## Hosting and name
 
 **We do not host any Trailkeep instances.** Trailkeep is self-hosted: you run your own server. Anyone offering you a Trailkeep server or account is not us. If that ever changes, we will announce it in the `trailkeep-server` README first. Trailkeep™ is this project's name: please give modified versions their own name.

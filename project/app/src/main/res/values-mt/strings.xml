@@ -18,18 +18,18 @@
     <string name="accept">Aċċetta</string>
     <string name="addWaypoint">Żid waypoint</string>
     <string name="aLocation">reġjun</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Jekk trid li OwnTracks jiġbor data tal-lokazzjoni anke meta jkun qed jaħdem fl-isfond, hemm bżonn permess addizzjonali biex OwnTracks jirċievi l-lokazzjoni \"il-ħin kollu\".</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Jekk trid li Trailkeep jiġbor data tal-lokazzjoni anke meta jkun qed jaħdem fl-isfond, hemm bżonn permess addizzjonali biex Trailkeep jirċievi l-lokazzjoni \"il-ħin kollu\".</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Permess tal-lokazzjoni fl-isfond</string>
-    <string name="backgroundLocationRestrictionNotificationText">Din il-verżjoni ta\' Android ma tħallix lil OwnTracks jirċievi l-lokazzjoni meta jinbeda fl-isfond sakemm l-app tinfetaħ. Agħfas din in-notifika biex tiftaħ l-app u tibda l-intraċċar tal-lokazzjoni.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Din il-verżjoni ta\' Android ma tħallix lil Trailkeep jirċievi l-lokazzjoni meta jinbeda fl-isfond sakemm l-app tinfetaħ. Agħfas din in-notifika biex tiftaħ l-app u tibda l-intraċċar tal-lokazzjoni.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">L-intraċċar tal-lokazzjoni fil-pawża</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Issettjar tal-ottimizzazzjoni tal-batterija</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Jekk teżenta lil OwnTracks mill-ottimizzazzjoni tal-batterija, jista\' jintraċċa l-lokazzjoni b\'mod aktar affidabbli u jibqa\' f\'kuntatt mas-server.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Jekk teżenta lil Trailkeep mill-ottimizzazzjoni tal-batterija, jista\' jintraċċa l-lokazzjoni b\'mod aktar affidabbli u jibqa\' f\'kuntatt mas-server.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Ottimizzazzjoni tal-batterija</string>
     <string name="cancel">Ikkanċella</string>
     <string name="navigateUp">Mur lura</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Iftaħ l-issettjar</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks issa juża ċ-ċertifikati TLS mill-maħżen taċ-ċertifikati tal-apparat.\n\nJekk kont qed tuża CA personalizzat jew ċertifikati TLS tal-klijent, jekk jogħġbok żidhom mal-maħżen taċ-ċertifikati tal-apparat.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep issa juża ċ-ċertifikati TLS mill-maħżen taċ-ċertifikati tal-apparat.\n\nJekk kont qed tuża CA personalizzat jew ċertifikati TLS tal-klijent, jekk jogħġbok żidhom mal-maħżen taċ-ċertifikati tal-apparat.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Hemm bżonn migrazzjoni taċ-ċertifikati</string>
     <string name="clear_log">Ħassar</string>
     <string name="logViewerClearMessage">Dan ineħħihom ukoll minn kwalunkwe reġistru li taqsam wara.</string>
@@ -73,20 +73,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Ħassar</string>
     <string name="deleteWaypointTitle">Ħassar il-waypoint</string>
     <string name="description">Deskrizzjoni</string>
-    <string name="deviceLocationDisabledDialogMessage">Is-servizzi tal-lokazzjoni f\'dan l-apparat bħalissa mitfija, għalhekk OwnTracks ma jistax jintraċċa l-lokazzjoni attwali tiegħek.\n\nBiex tippermetti dan, jekk jogħġbok ixgħel il-Lokazzjoni fl-issettjar tal-apparat.</string>
+    <string name="deviceLocationDisabledDialogMessage">Is-servizzi tal-lokazzjoni f\'dan l-apparat bħalissa mitfija, għalhekk Trailkeep ma jistax jintraċċa l-lokazzjoni attwali tiegħek.\n\nBiex tippermetti dan, jekk jogħġbok ixgħel il-Lokazzjoni fl-issettjar tal-apparat.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Issettjar tal-lokazzjoni</string>
     <string name="deviceLocationDisabledDialogTitle">Il-lokazzjoni tal-apparat mitfija</string>
     <string name="DISCONNECTED">Skonness</string>
     <string name="divider">Diviżur</string>
     <string name="done_heading">Lest</string>
-    <string name="enjoy_description">Agħżel il-preferenzi mill-menu (jew uża l-link hawn taħt) u kkonfigura OwnTracks għas-server tiegħek qabel ma tużah</string>
+    <string name="enjoy_description">Agħżel il-preferenzi mill-menu (jew uża l-link hawn taħt) u kkonfigura Trailkeep għas-server tiegħek qabel ma tużah</string>
     <string name="ERROR">Żball</string>
     <string name="ERROR_CONFIGURATION">Konfigurazzjoni mhux kompluta</string>
     <string name="errorPreferencesImportFailed">L-importazzjoni falliet: %s</string>
     <string name="events">Avvenimenti</string>
     <string name="exportConfiguration">Esporta</string>
     <string name="exportLogFilePrompt">Esporta l-fajl tar-reġistru</string>
-    <string name="exportLogFileSubject">Fajl tar-reġistru ta\' OwnTracks</string>
+    <string name="exportLogFileSubject">Fajl tar-reġistru ta\' Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Ippubblika l-waypoints</string>
     <string name="fixProblemLabel">Irranġa</string>
     <string name="geocoderDisabled">Is-servizz tal-geocoder mitfi</string>
@@ -97,7 +97,7 @@
     <string name="geocoderRateLimited">Is-servizz tal-geocoder laħaq il-limitu tar-rata. Mhux se jerġa\' jipprova sa %s</string>
     <string name="geocoderUnavailable">Is-servizz tal-geocoder temporanjament mhux disponibbli</string>
     <string name="icon_description_done">Lest</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Twissija</string>
     <string name="IDLE">Inattiv</string>
     <string name="importConfig">Importa</string>
@@ -123,7 +123,7 @@
         <item quantity="other">%d għażla ma nbidlux</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Il-permess tal-lokazzjoni ma ngħatax</string>
-    <string name="locationPermissionRequestDialogMessage">Biex jintraċċa l-lokazzjoni attwali tiegħek, jekk jogħġbok agħti lil OwnTracks il-permessi tal-lokazzjoni.</string>
+    <string name="locationPermissionRequestDialogMessage">Biex jintraċċa l-lokazzjoni attwali tiegħek, jekk jogħġbok agħti lil Trailkeep il-permessi tal-lokazzjoni.</string>
     <string name="locationPermissionRequestDialogTitle">Talba għall-permess tal-lokazzjoni</string>
     <string name="logViewerActivityTitle">Reġistri</string>
     <string name="longitude">Lonġitudni</string>
@@ -174,9 +174,9 @@
     <string name="play_services_now_available">Google Play Services issa disponibbli</string>
     <string name="play_services_update_required">Google Play Services jeħtieġu aġġornament</string>
     <string name="preferencesAdvanced">Avvanzat</string>
-    <string name="preferencesAdvancedAutostartWarning">Din il-verżjoni ta\' Android ma tħallix lil OwnTracks jirċievi l-lokazzjoni meta jinbeda awtomatikament mal-ixgħel tal-apparat, sakemm l-app tinfetaħ.</string>
+    <string name="preferencesAdvancedAutostartWarning">Din il-verżjoni ta\' Android ma tħallix lil Trailkeep jirċievi l-lokazzjoni meta jinbeda awtomatikament mal-ixgħel tal-apparat, sakemm l-app tinfetaħ.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Politika tal-privatezza ta\' OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Biex juża l-geocoder ta\' OpenCage, OwnTracks jibgħat kull lokazzjoni li jipproċessa lil OpenCage fuq konnessjoni kriptata b\'TLS.\n\nIl-politika tal-privatezza ta\' OpenCage tinsab <a href="https://opencagedata.com/api#privacy">fuq is-sit web tagħhom</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Biex juża l-geocoder ta\' OpenCage, Trailkeep jibgħat kull lokazzjoni li jipproċessa lil OpenCage fuq konnessjoni kriptata b\'TLS.\n\nIl-politika tal-privatezza ta\' OpenCage tinsab <a href="https://opencagedata.com/api#privacy">fuq is-sit web tagħhom</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Politika tal-privatezza ta\' OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Aċċetta</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Ikkanċella</string>
@@ -361,7 +361,7 @@
     <string name="statusLocationPermissionsFineBackground">Preċiża (disponibbli fl-isfond)</string>
     <string name="statusLocationPermissionsUnknown">Mhux magħruf</string>
     <string name="statusLocationPermissionsPromptTitle">Lokazzjoni fl-isfond</string>
-    <string name="statusLocationPermissionsPromptText">Jekk trid tintraċċa l-lokazzjoni awtomatikament fl-isfond, tista\' tixgħel il-permessi tal-lokazzjoni fl-isfond billi tagħti lil OwnTracks aċċess għal-lokazzjoni tiegħek \"il-ħin kollu\".</string>
+    <string name="statusLocationPermissionsPromptText">Jekk trid tintraċċa l-lokazzjoni awtomatikament fl-isfond, tista\' tixgħel il-permessi tal-lokazzjoni fl-isfond billi tagħti lil Trailkeep aċċess għal-lokazzjoni tiegħek \"il-ħin kollu\".</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Issettjar tal-app</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Ikkanċella</string>
     <string name="title_activity_about">Dwar</string>
@@ -385,24 +385,24 @@
     <string name="welcome_connection_setup_description">OwnTracks jaħdem billi jibgħat id-data tal-lokazzjoni tiegħek lil server li huwa tiegħek (jew ta\' xi ħadd li tafdah), biex tibqa\' inti fil-kontroll tad-data tiegħek.\n\nKun żgur li taf id-dettalji tal-konnessjoni tas-server tiegħek, jekk huwiex aċċessibbli fuq HTTPS jew MQTT, u kwalunkwe kredenzjali tad-dħul.\n\nMeta tlesti din it-taqsima ta\' merħba, ikollok tikkonfigura l-app bid-dettalji tas-server, f\'Preferenzi→Konnessjoni.\n\nGħal aktar dettalji, ara l-OwnTracks Booklet.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Iftaħ il-Booklet</string>
     <string name="welcome_connection_setup_title">Issettja konnessjoni</string>
-    <string name="welcome_description">Il-passi li ġejjin jgħinuk tibda tuża OwnTracks</string>
+    <string name="welcome_description">Il-passi li ġejjin jgħinuk tibda tuża Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Iftaħ il-Preferenzi</string>
     <string name="welcome_heading">Merħba</string>
     <string name="welcome_background_location_permission_request">Itlob il-permess fl-isfond</string>
     <string name="welcome_location_permission_title">Permessi tal-lokazzjoni</string>
-    <string name="welcome_location_permission_description">Biex jirċievi l-lokazzjoni attwali tiegħek u jibgħatha lill-endpoint ta\' OwnTracks tiegħek, OwnTracks jeħtieġ il-permess tiegħek biex jaċċessa l-lokazzjoni tal-apparat tiegħek.\n\nTista\' terġa\' tara dan il-permess mill-paġna tal-Status.\n\nIl-permess tal-lokazzjoni fl-isfond jista\' jtejjeb il-frekwenza u l-affidabbiltà tad-data tal-lokazzjoni, skont l-apparat u l-konfigurazzjoni tiegħek.</string>
+    <string name="welcome_location_permission_description">Biex jirċievi l-lokazzjoni attwali tiegħek u jibgħatha lill-endpoint ta\' Trailkeep tiegħek, Trailkeep jeħtieġ il-permess tiegħek biex jaċċessa l-lokazzjoni tal-apparat tiegħek.\n\nTista\' terġa\' tara dan il-permess mill-paġna tal-Status.\n\nIl-permess tal-lokazzjoni fl-isfond jista\' jtejjeb il-frekwenza u l-affidabbiltà tad-data tal-lokazzjoni, skont l-apparat u l-konfigurazzjoni tiegħek.</string>
     <string name="welcome_location_permission_granted">Permessi tal-lokazzjoni mogħtija</string>
     <string name="welcome_location_permission_request">Itlob il-permess</string>
     <string name="welcome_notification_permission_title">Permessi tan-notifiki</string>
-    <string name="welcome_notification_permission_description">Biex jaħdem bis-sħiħ, OwnTracks jeħtieġ il-permess tiegħek biex juri xi notifiki.\n\nTintwera notifika permanenti biex l-intraċċar tal-lokazzjoni u l-konnessjoni jibqgħu attivi, u tista\' wkoll tagħżel li tixgħel notifiki meta kuntatti jidħlu jew joħorġu minn waypoints.</string>
+    <string name="welcome_notification_permission_description">Biex jaħdem bis-sħiħ, Trailkeep jeħtieġ il-permess tiegħek biex juri xi notifiki.\n\nTintwera notifika permanenti biex l-intraċċar tal-lokazzjoni u l-konnessjoni jibqgħu attivi, u tista\' wkoll tagħżel li tixgħel notifiki meta kuntatti jidħlu jew joħorġu minn waypoints.</string>
     <string name="welcome_notification_permission_granted">Permessi tan-notifiki mogħtija</string>
     <string name="welcome_notification_permission_request">Itlob il-permess</string>
-    <string name="welcome_play_description">OwnTracks jeħtieġ Google Play Services</string>
+    <string name="welcome_play_description">Trailkeep jeħtieġ Google Play Services</string>
     <string name="welcome_play_heading">Google Play Services</string>
     <string name="waypointMigrationErrorNotificationTitle">Żball fil-migrazzjoni tal-waypoints</string>
     <string name="waypointMigrationErrorNotificationText">Seħħ żball waqt il-migrazzjoni tal-waypoints. Xi wħud jistgħu ma ġewx migrati, għalhekk iċċekkja r-reġistri u erġa\' żidhom.</string>
     <string name="welcomeFixIssue">Irranġa</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Xi komponenti ma nbdewx sew, għalhekk OwnTracks jista\' ma jaħdimx sew. Jista\' jkun meħtieġ li terġa\' tinstalla l-app jew tħassar id-data tal-utent.\n\nJekk jogħġbok iċċekkja r-reġistri għal aktar dettalji.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Xi komponenti ma nbdewx sew, għalhekk Trailkeep jista\' ma jaħdimx sew. Jista\' jkun meħtieġ li terġa\' tinstalla l-app jew tħassar id-data tal-utent.\n\nJekk jogħġbok iċċekkja r-reġistri għal aktar dettalji.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Iftaħ l-issettjar tal-app</string>
     <string name="workmanagerInitializationErrorDialogTitle">Żball fl-inizjalizzazzjoni</string>
     <string name="navigation_drawer_open">Iftaħ il-menu tan-navigazzjoni</string>

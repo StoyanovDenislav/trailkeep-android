@@ -13,16 +13,16 @@
     <string name="accept">"Accept"</string>
     <string name="addWaypoint">"Add waypoint"</string>
     <string name="aLocation">"a region"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationPermissionRequestDialogText">"If you'd like OwnTracks to collect location data even when it's running in the background, an additional permission is needed to allow OwnTracks to receive locations \"all the time\"."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">"If you'd like Trailkeep to collect location data even when it's running in the background, an additional permission is needed to allow Trailkeep to receive locations \"all the time\"."</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">"Background Location Permission"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"This version of Android restricts OwnTracks from receiving locations when started in the background until the app is opened. Click this notification to open the app and start tracking location."</string>
+    <string name="backgroundLocationRestrictionNotificationText">"This version of Android restricts Trailkeep from receiving locations when started in the background until the app is opened. Click this notification to open the app and start tracking location."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Location Tracking Paused"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Battery optimisation settings"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"Whitelisting OwnTracks from battery optimisation may help it more reliably track locations and maintain contact with the server."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Whitelisting Trailkeep from battery optimisation may help it more reliably track locations and maintain contact with the server."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Battery Optimisation"</string>
     <string name="cancel">"Cancel"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks now uses TLS certificates from the device certificate store.\n\nIf you were using either a custom CA or TLS client certificates, please add these to the device certificate store."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep now uses TLS certificates from the device certificate store.\n\nIf you were using either a custom CA or TLS client certificates, please add these to the device certificate store."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"Certificate Migration Required"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Open Settings"</string>
     <string name="clear_log">"Clear"</string>
@@ -57,7 +57,7 @@
     <string name="deleteWaypointConfirmationText">"Do you want to delete this waypoint?"</string>
     <string name="deleteWaypointTitle">"Delete Waypoint"</string>
     <string name="description">"Description"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Location services on this device are currently disabled, so OwnTracks is unable to track your current location.
+    <string name="deviceLocationDisabledDialogMessage">"Location services on this device are currently disabled, so Trailkeep is unable to track your current location.
 
 To allow this, please enable Location in the device settings."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Location Settings"</string>
@@ -66,14 +66,14 @@ To allow this, please enable Location in the device settings."</string>
     <string name="divider">"Divider"</string>
     <string name="done_heading">"Done"</string>
     <string name="enable">"Enable"</string>
-    <string name="enjoy_description">"Select preferences from the menu (or use the link below) and configure OwnTracks for your server before using it"</string>
+    <string name="enjoy_description">"Select preferences from the menu (or use the link below) and configure Trailkeep for your server before using it"</string>
     <string name="ERROR">"Error"</string>
     <string name="ERROR_CONFIGURATION">"Configuration incomplete"</string>
     <string name="errorPreferencesImportFailed">"Import failed: %s"</string>
     <string name="events">"Events"</string>
     <string name="exportConfiguration">"Export"</string>
     <string name="exportLogFilePrompt">"Export log file"</string>
-    <string name="exportLogFileSubject">"OwnTracks Log File"</string>
+    <string name="exportLogFileSubject">"Trailkeep Log File"</string>
     <string name="exportWaypointsToEndpoint">"Publish Waypoints"</string>
     <string name="fixProblemLabel">"Fix"</string>
     <string name="geocoderDisabled">"Geocoder service is disabled"</string>
@@ -84,7 +84,7 @@ To allow this, please enable Location in the device settings."</string>
     <string name="geocoderRateLimited">"Geocoder service has been rate limited. Not retrying until %s"</string>
     <string name="geocoderUnavailable">"Geocoder service is temporarily unavailable"</string>
     <string name="icon_description_done">"Done"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Warning"</string>
     <string name="IDLE">"Idle"</string>
     <string name="importConfig">"Import"</string>
@@ -108,7 +108,7 @@ To allow this, please enable Location in the device settings."</string>
         <item quantity="other">"%d settings unchanged"</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">"Location permission not granted"</string>
-    <string name="locationPermissionRequestDialogMessage">"To track your current location, please grant OwnTracks location permissions."</string>
+    <string name="locationPermissionRequestDialogMessage">"To track your current location, please grant Trailkeep location permissions."</string>
     <string name="locationPermissionRequestDialogTitle">"Location permission request"</string>
     <string name="logViewerActivityTitle">"Logs"</string>
     <string name="longitude">"Longitude"</string>
@@ -158,11 +158,11 @@ To allow this, please enable Location in the device settings."</string>
     <string name="play_services_now_available">"Google Play Services are now available"</string>
     <string name="play_services_update_required">"Google Play Services update is required"</string>
     <string name="preferencesAdvanced">"Advanced"</string>
-    <string name="preferencesAdvancedAutostartWarning">"This version of Android restricts OwnTracks from receiving locations when automatically started on device boot until the app is opened."</string>
+    <string name="preferencesAdvancedAutostartWarning">"This version of Android restricts Trailkeep from receiving locations when automatically started on device boot until the app is opened."</string>
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;OpenCage Privacy Policy&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Accept"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Cancel"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"To use the OpenCage geocoder, OwnTracks will send every location it processes to OpenCage over a TLS-encrypted connection.
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"To use the OpenCage geocoder, Trailkeep will send every location it processes to OpenCage over a TLS-encrypted connection.
 
 The OpenCage privacy policy can be found &lt;a href=\"https://opencagedata.com/api#privacy\"&gt;on their website&lt;/a&gt;."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"OpenCage Privacy Policy"</string>
@@ -350,7 +350,7 @@ The OpenCage privacy policy can be found &lt;a href=\"https://opencagedata.com/a
     <string name="statusLocationPermissionsPromptPositiveButton">"Application Settings"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"If you want to automatically track locations on device restart, you can enable background location permissions by granting OwnTracks access to your location \"all the time\"."</string>
+    <string name="statusLocationPermissionsPromptText">"If you want to automatically track locations on device restart, you can enable background location permissions by granting Trailkeep access to your location \"all the time\"."</string>
     <string name="statusLocationPermissionsPromptTitle">"Background location"</string>
     <string name="statusLocationPermissionsUnknown">"Unknown"</string>
     <string name="title_activity_about">"About"</string>
@@ -383,12 +383,12 @@ Once you've completed this welcome section, you'll need to configure the applica
 For more details, take a look at the OwnTracks Booklet."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Open Booklet"</string>
     <string name="welcome_connection_setup_title">"Set up a connection"</string>
-    <string name="welcome_description">"The following steps will help you to get started with OwnTracks"</string>
+    <string name="welcome_description">"The following steps will help you to get started with Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Open Preferences"</string>
     <string name="welcome_heading">"Welcome"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"In order to receive your current location to send to your OwnTracks endpoint, OwnTracks needs your permission in order to access your device's location.
+    <string name="welcome_location_permission_description">"In order to receive your current location to send to your Trailkeep endpoint, Trailkeep needs your permission in order to access your device's location.
 
 You can review this permission and request additional (background) location permissions from the Status page.
 
@@ -398,16 +398,16 @@ Background location permission may improve the frequency and reliability of loca
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"Request"</string>
     <string name="welcome_location_permission_title">"Location permissions"</string>
-    <string name="welcome_notification_permission_description">"To function fully, OwnTracks needs your permission in order to display some notifications.
+    <string name="welcome_notification_permission_description">"To function fully, Trailkeep needs your permission in order to display some notifications.
 
 A permanent notification will be displayed in order to keep the location tracking and connection alive, and you can also choose to enable notifications for contacts transitioning between waypoints."</string>
     <string name="welcome_notification_permission_granted">"Notification permissions granted"</string>
     <string name="welcome_notification_permission_request">"Request Permission"</string>
     <string name="welcome_notification_permission_title">"Notification permissions"</string>
-    <string name="welcome_play_description">"OwnTracks requires Google Play Services"</string>
+    <string name="welcome_play_description">"Trailkeep requires Google Play Services"</string>
     <string name="welcome_play_heading">"Google Play Services"</string>
     <string name="welcomeFixIssue">"Fix"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Some components failed to initialise properly, so OwnTracks may not work properly. It may be necessary to re-install the application or clear the user data.
+    <string name="workmanagerInitializationErrorDialogMessage">"Some components failed to initialise properly, so Trailkeep may not work properly. It may be necessary to re-install the application or clear the user data.
 
 Please check the logs for more details."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Open Application Settings"</string>

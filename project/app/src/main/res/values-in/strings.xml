@@ -12,14 +12,14 @@
     <string name="accept">"Terima"</string>
     <string name="addWaypoint">"Tambahkan titik jalan"</string>
     <string name="aLocation">"sebuah wilayah"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"Versi Android ini membatasi OwnTracks untuk menerima lokasi ketika dimulai di latar belakang hingga aplikasi dibuka. Klik pemberitahuan ini untuk membuka aplikasi dan mulai melacak lokasi."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationRestrictionNotificationText">"Versi Android ini membatasi Trailkeep untuk menerima lokasi ketika dimulai di latar belakang hingga aplikasi dibuka. Klik pemberitahuan ini untuk membuka aplikasi dan mulai melacak lokasi."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Pelacakan Lokasi Dihentikan"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Pengaturan"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"Menambahkan OwnTracks di daftar putih dari optimalisasi baterai dapat membantunya melacak lokasi dengan lebih andal dan mempertahankan hubungan dengan server."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Menambahkan Trailkeep di daftar putih dari optimalisasi baterai dapat membantunya melacak lokasi dengan lebih andal dan mempertahankan hubungan dengan server."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Optimalisasi Baterai"</string>
     <string name="cancel">"Batal"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks sekarang menggunakan sertifikat TLS dari penyimpanan sertifikat perangkat.\n\nJika Anda menggunakan sertifikat CA atau klien TLS, silakan tambahkan ke penyimpanan perangkat."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep sekarang menggunakan sertifikat TLS dari penyimpanan sertifikat perangkat.\n\nJika Anda menggunakan sertifikat CA atau klien TLS, silakan tambahkan ke penyimpanan perangkat."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"Migrasi Sertifikat Diperlukan"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Buka Pengaturan"</string>
     <string name="clear_log">"Hapus"</string>
@@ -53,7 +53,7 @@
     <string name="deleteWaypointConfirmationText">"Apakah Anda ingin menghapus titik jalan ini?"</string>
     <string name="deleteWaypointTitle">"Hapus Titik Jalan"</string>
     <string name="description">"Deskripsi"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Layanan lokasi di perangkat ini saat ini dinonaktifkan, sehingga OwnTracks tidak dapat melacak lokasi Anda saat ini.
+    <string name="deviceLocationDisabledDialogMessage">"Layanan lokasi di perangkat ini saat ini dinonaktifkan, sehingga Trailkeep tidak dapat melacak lokasi Anda saat ini.
 
 Untuk memperbolehkannya, silakan aktifkan Lokasi dalam pengaturan perangkat."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Pengaturan lokasi"</string>
@@ -61,14 +61,14 @@ Untuk memperbolehkannya, silakan aktifkan Lokasi dalam pengaturan perangkat."</s
     <string name="DISCONNECTED">"Terputus"</string>
     <string name="divider">"Pemisah"</string>
     <string name="done_heading">"Selesai"</string>
-    <string name="enjoy_description">"Pilih preferensi dari menu (atau gunakan tautan di bawah) dan atur OwnTracks untuk server Anda sebelum menggunakannya"</string>
+    <string name="enjoy_description">"Pilih preferensi dari menu (atau gunakan tautan di bawah) dan atur Trailkeep untuk server Anda sebelum menggunakannya"</string>
     <string name="ERROR">"Eror"</string>
     <string name="ERROR_CONFIGURATION">"Konfigurasi tidak lengkap"</string>
     <string name="errorPreferencesImportFailed">"Pengimporan gagal: %s"</string>
     <string name="events">"Peristiwa"</string>
     <string name="exportConfiguration">"Ekspor"</string>
     <string name="exportLogFilePrompt">"Ekspor berkas catatan"</string>
-    <string name="exportLogFileSubject">"Berkas Catatan OwnTracks"</string>
+    <string name="exportLogFileSubject">"Berkas Catatan Trailkeep"</string>
     <string name="exportWaypointsToEndpoint">"Terbitkan titik jalan"</string>
     <string name="fixProblemLabel">"Perbaiki"</string>
     <string name="geocoderDisabled">"Layanan geocoder dinonaktifkan"</string>
@@ -79,7 +79,7 @@ Untuk memperbolehkannya, silakan aktifkan Lokasi dalam pengaturan perangkat."</s
     <string name="geocoderRateLimited">"Layanan geocoder telah dibatasi. Akan mencoba lagi pada %s"</string>
     <string name="geocoderUnavailable">"Layanan geocoder saat ini tidak tersedia"</string>
     <string name="icon_description_done">"Selesai"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Peringatan"</string>
     <string name="IDLE">"Idle"</string>
     <string name="importConfig">"Impor"</string>
@@ -88,7 +88,7 @@ Untuk memperbolehkannya, silakan aktifkan Lokasi dalam pengaturan perangkat."</s
     <string name="loadActivityNoFileExplorerFound">"Tidak ada aplikasi penjelajah berkas yang ditemukan"</string>
     <string name="loadActivitySelectAFile">"Pilih berkas"</string>
     <string name="locationPermissionNotGrantedNotification">"Izin lokasi tidak diberikan"</string>
-    <string name="locationPermissionRequestDialogMessage">"Untuk melacak lokasi Anda saat ini, silakan berikan izin lokasi untuk OwnTracks."</string>
+    <string name="locationPermissionRequestDialogMessage">"Untuk melacak lokasi Anda saat ini, silakan berikan izin lokasi untuk Trailkeep."</string>
     <string name="locationPermissionRequestDialogTitle">"Permintaan izin lokasi"</string>
     <string name="logViewerActivityTitle">"Catatan"</string>
     <string name="longitude">"Bujur"</string>
@@ -133,11 +133,11 @@ Untuk memperbolehkannya, silakan aktifkan Lokasi dalam pengaturan perangkat."</s
     <string name="play_services_now_available">"Layanan Google Play sekarang sudah tersedia"</string>
     <string name="play_services_update_required">"Pembaruan Layanan Google Play diperlukan"</string>
     <string name="preferencesAdvanced">"Tingkat Lanjut"</string>
-    <string name="preferencesAdvancedAutostartWarning">"Versi Android ini membatasi OwnTracks untuk menerima lokasi ketika secara otomatis dimulai saat perangkat dinyalakan hingga aplikasi dibuka."</string>
+    <string name="preferencesAdvancedAutostartWarning">"Versi Android ini membatasi Trailkeep untuk menerima lokasi ketika secara otomatis dimulai saat perangkat dinyalakan hingga aplikasi dibuka."</string>
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;Kebijakan Privasi OpenCage&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Terima"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Batal"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"Untuk menggunakan pengodean geografis OpenCage, OwnTracks akan mengirim setiap lokasi yang diproses ke OpenCage melalui koneksi terenkripsi dengan TLS.
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"Untuk menggunakan pengodean geografis OpenCage, Trailkeep akan mengirim setiap lokasi yang diproses ke OpenCage melalui koneksi terenkripsi dengan TLS.
 
 Kebijakan privasi OpenCage dapat ditemukan &lt;a href=\"https://opencagedata.com/api#privacy\"&gt;di situs web mereka&lt;/a&gt;."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"Kebijakan Privasi OpenCage"</string>
@@ -287,7 +287,7 @@ Kebijakan privasi OpenCage dapat ditemukan &lt;a href=\"https://opencagedata.com
     <string name="statusLocationPermissionsPromptPositiveButton">"Pengaturan Aplikasi"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"Jika Anda ingin melacak lokasi secara otomatis setelah perangkst dimulai ulang, Anda dapat mengaktifkan perizinan lokasi latar belakang dengan memberikan akses OwnTracks ke lokasi Anda \"sepanjang waktu\"."</string>
+    <string name="statusLocationPermissionsPromptText">"Jika Anda ingin melacak lokasi secara otomatis setelah perangkst dimulai ulang, Anda dapat mengaktifkan perizinan lokasi latar belakang dengan memberikan akses Trailkeep ke lokasi Anda \"sepanjang waktu\"."</string>
     <string name="statusLocationPermissionsPromptTitle">"Lokasi latar belakang"</string>
     <string name="statusLocationPermissionsUnknown">"Tidak diketahui"</string>
     <string name="title_activity_about">"Tentang"</string>
@@ -319,12 +319,12 @@ Setelah Anda menyelesaikan bagian selamat datang ini, Anda perlu mengatur aplika
 Untuk detail lebih lanjut, lihat Buklet OwnTracks."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Buka Buklet"</string>
     <string name="welcome_connection_setup_title">"Siapkan koneksi"</string>
-    <string name="welcome_description">"Langkah-langkah berikut akan membantu Anda memulai dengan OwnTracks"</string>
+    <string name="welcome_description">"Langkah-langkah berikut akan membantu Anda memulai dengan Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Buka Preferensi"</string>
     <string name="welcome_heading">"Selamat datang"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"Untuk menerima lokasi Anda saat ini untuk dikirim ke titik akhir, OwnTracks memerlukan izin Anda untuk mengakses lokasi perangkat Anda.
+    <string name="welcome_location_permission_description">"Untuk menerima lokasi Anda saat ini untuk dikirim ke titik akhir, Trailkeep memerlukan izin Anda untuk mengakses lokasi perangkat Anda.
 
 Anda dapat meninjau izin ini dan meminta izin lokasi tambahan (latar belakang) jika perlu dari halaman Status."</string>
     <string name="welcome_location_permission_granted">"Izin lokasi diberikan"</string>
@@ -332,15 +332,15 @@ Anda dapat meninjau izin ini dan meminta izin lokasi tambahan (latar belakang) j
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"Minta"</string>
     <string name="welcome_location_permission_title">"Izin lokasi"</string>
-    <string name="welcome_notification_permission_description">"Supaya berfungsi sepenuhnya, OwnTracks memerlukan izin Anda untuk menampilkan beberapa pemberitahuan.
+    <string name="welcome_notification_permission_description">"Supaya berfungsi sepenuhnya, Trailkeep memerlukan izin Anda untuk menampilkan beberapa pemberitahuan.
 
 Pemberitahuan permanen akan ditampilkan agar pelacakan lokasi dan koneksi tetap aktif, dan Anda juga dapat memilih untuk mengaktifkan pemberitahuan untuk kontak yang berpindah di antara titik jalan."</string>
     <string name="welcome_notification_permission_granted">"Izin pemberitahuan diberikan"</string>
     <string name="welcome_notification_permission_title">"Izin pemberitahuan"</string>
-    <string name="welcome_play_description">"OwnTracks memerlukan Layanan Google Play"</string>
+    <string name="welcome_play_description">"Trailkeep memerlukan Layanan Google Play"</string>
     <string name="welcome_play_heading">"Layanan Google Play"</string>
     <string name="welcomeFixIssue">"Perbaiki"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Beberapa komponen gagal untuk dimulai dengan benar, sehingga OwnTracks mungkin tidak dapat bekerja dengan benar. Pemasangan ulang aplikasi atau penghapusan data pengguna mungkin diperlukan.
+    <string name="workmanagerInitializationErrorDialogMessage">"Beberapa komponen gagal untuk dimulai dengan benar, sehingga Trailkeep mungkin tidak dapat bekerja dengan benar. Pemasangan ulang aplikasi atau penghapusan data pengguna mungkin diperlukan.
 
 Silakan periksa catatan untuk detail lebih lanjut."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Buka Pengaturan Aplikasi"</string>

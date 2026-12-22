@@ -12,14 +12,14 @@
     <string name="accept">"接受"</string>
     <string name="addWaypoint">"添加航点"</string>
     <string name="aLocation">"一个区域"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"此版本的 Android 限制 OwnTracks 在后台启动时接收位置信息，直到应用被打开。点击此通知打开应用并开始追踪位置。"</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationRestrictionNotificationText">"此版本的 Android 限制 Trailkeep 在后台启动时接收位置信息，直到应用被打开。点击此通知打开应用并开始追踪位置。"</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"位置追踪已暂停"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"电池优化设置"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"将 OwnTracks 从电池优化中排除可以帮助它更可靠地跟踪位置并保持与服务器的连接。"</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"将 Trailkeep 从电池优化中排除可以帮助它更可靠地跟踪位置并保持与服务器的连接。"</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"电池优化"</string>
     <string name="cancel">"取消"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks 现在使用设备证书存储中的 TLS 证书。
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep 现在使用设备证书存储中的 TLS 证书。
 
 如果您之前使用了自定义 CA 或 TLS 客户端证书，请将它们添加到设备证书存储中。"</string>
     <string name="certificateMigrationRequiredNotificationTitle">"需要迁移证书"</string>
@@ -55,7 +55,7 @@
     <string name="deleteWaypointConfirmationText">"您要删除此路点吗？"</string>
     <string name="deleteWaypointTitle">"删除路点"</string>
     <string name="description">"描述"</string>
-    <string name="deviceLocationDisabledDialogMessage">"此设备上的位置服务目前已禁用，因此 OwnTracks 无法跟踪您的当前位置。
+    <string name="deviceLocationDisabledDialogMessage">"此设备上的位置服务目前已禁用，因此 Trailkeep 无法跟踪您的当前位置。
 
 要允许此功能，请在设备设置中启用位置服务。"</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"位置设置"</string>
@@ -65,7 +65,7 @@
     <string name="done_heading">"完成"</string>
 
     <!-- Fuzzy -->
-    <string name="enjoy_description">"在使用 OwnTracks 之前，请从菜单中选择首选项，并配置您的服务器"</string>
+    <string name="enjoy_description">"在使用 Trailkeep 之前，请从菜单中选择首选项，并配置您的服务器"</string>
     <string name="ERROR">"错误"</string>
     <string name="ERROR_CONFIGURATION">"配置未完成"</string>
 
@@ -74,7 +74,7 @@
     <string name="events">"事件"</string>
     <string name="exportConfiguration">"导出"</string>
     <string name="exportLogFilePrompt">"导出日志文件"</string>
-    <string name="exportLogFileSubject">"OwnTracks 日志文件"</string>
+    <string name="exportLogFileSubject">"Trailkeep 日志文件"</string>
     <string name="exportWaypointsToEndpoint">"发布航点"</string>
     <string name="fixProblemLabel">"修复"</string>
     <string name="geocoderDisabled">"未开启地理编码服务"</string>
@@ -98,7 +98,7 @@
     <string name="loadActivityNoFileExplorerFound">"未找到文件浏览器应用"</string>
     <string name="loadActivitySelectAFile">"选择文件"</string>
     <string name="locationPermissionNotGrantedNotification">"未授予位置权限"</string>
-    <string name="locationPermissionRequestDialogMessage">"要跟踪您的当前位置，请授予 OwnTracks 位置权限。"</string>
+    <string name="locationPermissionRequestDialogMessage">"要跟踪您的当前位置，请授予 Trailkeep 位置权限。"</string>
     <string name="locationPermissionRequestDialogTitle">"位置权限请求"</string>
     <string name="logViewerActivityTitle">"日志"</string>
     <string name="longitude">"经度"</string>
@@ -143,11 +143,11 @@
     <string name="play_services_now_available">"Google Play 服务可以使用"</string>
     <string name="play_services_update_required">"需要先更新 Google Play 服务"</string>
     <string name="preferencesAdvanced">"高级"</string>
-    <string name="preferencesAdvancedAutostartWarning">"此版本的 Android 限制 OwnTracks 在设备启动时自动接收位置信息，直到应用被打开。"</string>
+    <string name="preferencesAdvancedAutostartWarning">"此版本的 Android 限制 Trailkeep 在设备启动时自动接收位置信息，直到应用被打开。"</string>
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;OpenCage 隐私政策&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"接受"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"取消"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"要使用 OpenCage 地理编码器，OwnTracks 将通过 TLS 加密连接将每个处理的位置发送给 OpenCage。
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"要使用 OpenCage 地理编码器，Trailkeep 将通过 TLS 加密连接将每个处理的位置发送给 OpenCage。
 
 OpenCage 隐私政策可以在&lt;a href=\"https://opencagedata.com/api#privacy\"&gt;他们的网站&lt;/a&gt;上找到。"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"OpenCage 隐私政策"</string>
@@ -299,7 +299,7 @@ OpenCage 隐私政策可以在&lt;a href=\"https://opencagedata.com/api#privacy\
     <string name="statusLocationPermissionsPromptPositiveButton">"应用设置"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"如果您想在设备重启时自动跟踪位置，可以通过授予 OwnTracks「始终」访问您的位置来启用后台位置权限。"</string>
+    <string name="statusLocationPermissionsPromptText">"如果您想在设备重启时自动跟踪位置，可以通过授予 Trailkeep「始终」访问您的位置来启用后台位置权限。"</string>
     <string name="statusLocationPermissionsPromptTitle">"后台位置"</string>
     <string name="statusLocationPermissionsUnknown">"未知"</string>
     <string name="title_activity_about">"关于"</string>
@@ -350,7 +350,7 @@ OpenCage 隐私政策可以在&lt;a href=\"https://opencagedata.com/api#privacy\
     <string name="welcome_heading">"欢迎"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"为了接收您的当前位置并发送到 OwnTracks 终端，OwnTracks 需要获取您的设备位置权限。
+    <string name="welcome_location_permission_description">"为了接收您的当前位置并发送到 Trailkeep 终端，Trailkeep 需要获取您的设备位置权限。
 
 您可以在状态页面查看此权限并请求额外的（后台）位置权限。
 
@@ -360,7 +360,7 @@ OpenCage 隐私政策可以在&lt;a href=\"https://opencagedata.com/api#privacy\
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"请求权限"</string>
     <string name="welcome_location_permission_title">"位置权限"</string>
-    <string name="welcome_notification_permission_description">"为了完整运行，OwnTracks 需要获取显示某些通知的权限。
+    <string name="welcome_notification_permission_description">"为了完整运行，Trailkeep 需要获取显示某些通知的权限。
 
 将显示一个常驻通知以保持位置追踪和连接活跃，您还可以选择启用联系人在航点之间转换时的通知。"</string>
     <string name="welcome_notification_permission_granted">"已授予通知权限"</string>
@@ -370,14 +370,14 @@ OpenCage 隐私政策可以在&lt;a href=\"https://opencagedata.com/api#privacy\
     <string name="welcome_play_description">"Owntracks 依赖 Google Play 服务"</string>
     <string name="welcome_play_heading">"Google Play 服务"</string>
     <string name="welcomeFixIssue">"修复"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"某些组件未能正确初始化，OwnTracks 可能无法正常工作。可能需要重新安装应用或清除用户数据。
+    <string name="workmanagerInitializationErrorDialogMessage">"某些组件未能正确初始化，Trailkeep 可能无法正常工作。可能需要重新安装应用或清除用户数据。
 
 请查看日志以了解详细信息。"</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"打开应用设置"</string>
     <string name="workmanagerInitializationErrorDialogTitle">"初始化错误"</string>
     <string name="aboutCommit">提交</string>
     <string name="aboutCommitCopied">已将提交复制到剪贴板</string>
-    <string name="backgroundLocationPermissionRequestDialogText">如果你希望 OwnTracks 在后台运行时也能收集位置数据，需要授予额外权限，允许 OwnTracks“始终”获取位置。</string>
+    <string name="backgroundLocationPermissionRequestDialogText">如果你希望 Trailkeep 在后台运行时也能收集位置数据，需要授予额外权限，允许 Trailkeep“始终”获取位置。</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">后台位置权限</string>
     <string name="navigateUp">向上导航</string>
     <string name="logViewerClearMessage">这也会将它们从你之后分享的日志中移除。</string>

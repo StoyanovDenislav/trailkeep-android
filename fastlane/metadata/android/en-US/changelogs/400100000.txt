@@ -1,0 +1,5 @@
+First Trailkeep release, based on OwnTracks 2.6.0.
+- Life360-style map with groups, invites and a QR scanner
+- Activity detection and simpler tracking modes
+- SOS with countdown, siren and torch strobe; crash and fall detection
+- 39 languages

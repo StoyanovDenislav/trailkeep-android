@@ -1,1 +1,23 @@
-<p><i>OwnTracks</i> ermöglicht es Ihnen, den Überblick über Ihre eigene Position zu halten. Sie können über Ihren persönlichen Standort Tagebuch führen oder ihn mit Ihrer Familie und Freunden teilen. <i>OwnTracks</i> ist Open-Source und nutzt offene Protokolle für die Kommunikation, so dass Sie sicher sein können, dass Ihre Daten immer sicher und privat sind.</p><p>Weitere Informationen finden sich in <a href='https://owntracks.org/booklet' target='_blank' rel='nofollow'>unserer Dokumentation</a>.</p>
+Mit Trailkeep sehen Familie und Freunde, wo die anderen gerade sind, ähnlich wie bei Life360, aber ohne Google-Dienste und ohne deinen Standort einer Firma zu überlassen. Du betreibst den Server selbst (oder jemand, dem du vertraust), und die App spricht nur mit ihm.
+
+<b>Was du bekommst</b>
+<ul>
+<li>Eine Karte mit deinen Leuten und was sie gerade tun: „Fährt mit 54 km/h“, „Geht zu Fuß“, „Zu Hause“</li>
+<li>Gruppen (Familie, Klettern …), Einladungen per QR-Code und ein eingebauter QR-Scanner</li>
+<li>Automatische Ortung, die ruht, wenn du still bist, und genau ortet, wenn du dich bewegst, dazu Manuell und Akkusparmodus</li>
+<li>SOS über einen großen Knopf, eine Schnelleinstellungs-Kachel oder das App-Symbol: 10 Sekunden Countdown, standardmäßig lautlos, wahlweise mit lauter Sirene und Taschenlampen-Blinken</li>
+<li>Unfall- und Sturzerkennung beim Fahren, Radfahren oder Laufen sowie Sturzerkennung zu Hause</li>
+<li>39 Sprachen</li>
+</ul>
+
+<b>Datenschutz</b>
+Keine Google-Dienste, keine Werbung, kein Tracking. Standorte gehen nur an deinen eigenen Trailkeep-Server, der sie verschlüsselt speichert. Karten kommen von OpenStreetMap.
+
+<b>Du brauchst einen Server</b>
+Trailkeep wird selbst gehostet: Wir betreiben keine Server. Mit Docker ist einer in wenigen Minuten eingerichtet, siehe Projektseite.
+
+<b>Basiert auf OwnTracks</b>
+Trailkeep ist ein Fork der OwnTracks-App. Das meiste Fundament stammt vom OwnTracks-Projekt. Trailkeep ist nicht mit OwnTracks verbunden oder von OwnTracks unterstützt.
+
+<b>Sicherheitshinweis</b>
+SOS, Unfall- und Sturzerkennung sind nicht gründlich getestet und sollten im Notfall nicht als verlässlich gelten. Trailkeep wird ohne Gewährleistung bereitgestellt und ist weder medizinisch noch anderweitig zertifiziert. Sei immer vorsichtig und ruf den Notruf, wenn du kannst.

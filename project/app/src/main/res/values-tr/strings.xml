@@ -13,13 +13,13 @@
     <string name="accept">"Kabul et"</string>
     <string name="addWaypoint">"Add waypoint"</string>
     <string name="aLocation">"bölge"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"This version of Android restricts OwnTracks from receiving locations when started in the background until the app is opened. Click this notification to open the app and start tracking location."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationRestrictionNotificationText">"This version of Android restricts Trailkeep from receiving locations when started in the background until the app is opened. Click this notification to open the app and start tracking location."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Location Tracking Paused"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Battery optimization settings"</string>
 
     <!-- Fuzzy -->
-    <string name="batteryOptimizationWhitelistDialogMessage">"Whitelisting OwnTracks from battery optimization may help it more reliably track locations and maintain contact with the server."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Whitelisting Trailkeep from battery optimization may help it more reliably track locations and maintain contact with the server."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Battery Optimization"</string>
     <string name="cancel">"İptal"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Ayarları Aç"</string>
@@ -51,7 +51,7 @@
     <string name="currentLocationButtonLabel">"Current location"</string>
     <string name="deleteWaypointConfirmationButtonLabel">"Sil"</string>
     <string name="description">"Tanım"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Location services on this device are currently disabled, so OwnTracks is unable to track your current location.
+    <string name="deviceLocationDisabledDialogMessage">"Location services on this device are currently disabled, so Trailkeep is unable to track your current location.
 
 To allow this, please enable Location in the device settings."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Konum Ayarları"</string>
@@ -59,7 +59,7 @@ To allow this, please enable Location in the device settings."</string>
     <string name="DISCONNECTED">"Bağlantısız"</string>
     <string name="divider">"Divider"</string>
     <string name="done_heading">"Tamamlandı"</string>
-    <string name="enjoy_description">"Select preferences from the menu (or use the link below) and configure OwnTracks for your server before using it"</string>
+    <string name="enjoy_description">"Select preferences from the menu (or use the link below) and configure Trailkeep for your server before using it"</string>
     <string name="ERROR">"Hata"</string>
     <string name="ERROR_CONFIGURATION">"Configuration incomplete"</string>
 
@@ -68,7 +68,7 @@ To allow this, please enable Location in the device settings."</string>
     <string name="events">"Etkinlikler"</string>
     <string name="exportConfiguration">"Dışa aktar"</string>
     <string name="exportLogFilePrompt">"Günlük dosyasını dışa aktar"</string>
-    <string name="exportLogFileSubject">"OwnTracks Kayıt Dosyası"</string>
+    <string name="exportLogFileSubject">"Trailkeep Kayıt Dosyası"</string>
     <string name="exportWaypointsToEndpoint">"Publish Waypoints"</string>
     <string name="fixProblemLabel">"Düzelt"</string>
     <string name="geocoderDisabled">"Geocoder service is disabled"</string>
@@ -77,14 +77,14 @@ To allow this, please enable Location in the device settings."</string>
     <string name="geocoderProblemNotificationTitle">"Geocoder Problem"</string>
     <string name="geocoderRateLimited">"Geocoder service has been rate limited. Not retrying until %s"</string>
     <string name="icon_description_done">"Tamamlandı"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Uyarı"</string>
     <string name="IDLE">"Boşta"</string>
     <string name="importConfig">"İçe aktar"</string>
     <string name="INITIAL">"Başlatılıyor"</string>
     <string name="latitude">"Enlem"</string>
     <string name="locationPermissionNotGrantedNotification">"Location permission not granted"</string>
-    <string name="locationPermissionRequestDialogMessage">"To track your current location, please grant OwnTracks location permissions."</string>
+    <string name="locationPermissionRequestDialogMessage">"To track your current location, please grant Trailkeep location permissions."</string>
     <string name="locationPermissionRequestDialogTitle">"Location permission request"</string>
     <string name="logViewerActivityTitle">"Günlük"</string>
     <string name="longitude">"Boylam"</string>
@@ -132,7 +132,7 @@ To allow this, please enable Location in the device settings."</string>
     <string name="play_services_now_available">"Google Play hizmetleri artık mevcut"</string>
     <string name="play_services_update_required">"Google Play hizmetleri güncellenmeli"</string>
     <string name="preferencesAdvanced">"Advanced"</string>
-    <string name="preferencesAdvancedAutostartWarning">"This version of Android restricts OwnTracks from receiving locations when automatically started on device boot until the app is opened."</string>
+    <string name="preferencesAdvancedAutostartWarning">"This version of Android restricts Trailkeep from receiving locations when automatically started on device boot until the app is opened."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Onayla"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"İptal"</string>
     <string name="preferencesAutostart">"Autostart"</string>
@@ -281,26 +281,26 @@ Once you've completed this welcome section, you'll need to configure the applica
 For more details, take a look at the OwnTracks Booklet."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Open Booklet"</string>
     <string name="welcome_connection_setup_title">"Set up a connection"</string>
-    <string name="welcome_description">"The following steps will help you to get started with OwnTracks"</string>
+    <string name="welcome_description">"The following steps will help you to get started with Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Tercihleri Aç"</string>
     <string name="welcome_heading">"Hoş geldin"</string>
     <string name="welcome_location_permission_granted">"Konum izinleri verildi"</string>
     <string name="welcome_location_permission_title">"Konum izinleri"</string>
     <string name="welcome_notification_permission_title">"Bildirim izinleri"</string>
-    <string name="welcome_play_description">"OwnTracks requires Google Play Services"</string>
+    <string name="welcome_play_description">"Trailkeep requires Google Play Services"</string>
     <string name="welcome_play_heading">"Google Play Services"</string>
     <string name="welcomeFixIssue">"Fix"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Some components failed to initialize properly, so OwnTracks may not work properly. It may be necessary to re-install the application or clear the user data.
+    <string name="workmanagerInitializationErrorDialogMessage">"Some components failed to initialize properly, so Trailkeep may not work properly. It may be necessary to re-install the application or clear the user data.
 
 Please check the logs for more details."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Uygulama Ayarlarını Aç"</string>
     <string name="workmanagerInitializationErrorDialogTitle">"Initialization Error"</string>
     <string name="aboutCommit">Commit</string>
     <string name="aboutCommitCopied">Commit panoya kopyalandı</string>
-    <string name="backgroundLocationPermissionRequestDialogText">OwnTracks\'in arka planda çalışırken de konum verisi toplamasını istiyorsanız, OwnTracks\'in konumu \"her zaman\" alabilmesi için ek bir izin gerekir.</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Trailkeep\'in arka planda çalışırken de konum verisi toplamasını istiyorsanız, Trailkeep\'in konumu \"her zaman\" alabilmesi için ek bir izin gerekir.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Arka planda konum izni</string>
     <string name="navigateUp">Yukarı git</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks artık cihazın sertifika deposundaki TLS sertifikalarını kullanıyor.\n\nÖzel bir CA veya TLS istemci sertifikaları kullanıyorduysanız, lütfen bunları cihazın sertifika deposuna ekleyin.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep artık cihazın sertifika deposundaki TLS sertifikalarını kullanıyor.\n\nÖzel bir CA veya TLS istemci sertifikaları kullanıyorduysanız, lütfen bunları cihazın sertifika deposuna ekleyin.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Sertifika taşıma gerekli</string>
     <string name="logViewerClearMessage">Bu, onları daha sonra paylaşacağınız kayıtlardan da kaldırır.</string>
     <string name="logViewerClearTitle">Tüm kayıtlar temizlensin mi?</string>
@@ -341,7 +341,7 @@ Please check the logs for more details."</string>
     <string name="notificationEndpointStateConnected">%1$s: %2$s</string>
     <string name="openInAnotherApp">Başka bir uygulamada aç</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCage gizlilik politikası</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">OpenCage coğrafi kodlayıcısını kullanmak için OwnTracks, işlediği her konumu TLS ile şifrelenmiş bir bağlantı üzerinden OpenCage\'e gönderir.\n\nOpenCage gizlilik politikasını <a href="https://opencagedata.com/api#privacy">web sitelerinde</a> bulabilirsiniz.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">OpenCage coğrafi kodlayıcısını kullanmak için Trailkeep, işlediği her konumu TLS ile şifrelenmiş bir bağlantı üzerinden OpenCage\'e gönderir.\n\nOpenCage gizlilik politikasını <a href="https://opencagedata.com/api#privacy">web sitelerinde</a> bulabilirsiniz.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCage gizlilik politikası</string>
     <string name="preferencesAllowIntentControl">Intent ile kontrole izin ver</string>
     <string name="preferencesAllowIntentControlSummary">Diğer uygulamaların (ör. Tasker) intent ile konum gönderimini tetiklemesine ve izleme modunu değiştirmesine izin verir. Intent ek verilerinde intent yetkilendirme anahtarını (aşağıda) gönderdiğinizden emin olun.</string>
@@ -437,9 +437,9 @@ Please check the logs for more details."</string>
     <string name="statusLocationPermissionsUnknown">Bilinmiyor</string>
     <string name="waypointsImport">Yol noktalarını içe aktar</string>
     <string name="welcome_background_location_permission_request">Arka plan izni iste</string>
-    <string name="welcome_location_permission_description">Mevcut konumunuzu alıp OwnTracks sunucunuza gönderebilmek için OwnTracks\'in cihazınızın konumuna erişme izni olması gerekir.\n\nBu izni Durum sayfasından kontrol edebilirsiniz.\n\nArka planda konum izni, cihazınıza ve yapılandırmanıza bağlı olarak konum verisinin sıklığını ve güvenilirliğini artırabilir.</string>
+    <string name="welcome_location_permission_description">Mevcut konumunuzu alıp Trailkeep sunucunuza gönderebilmek için Trailkeep\'in cihazınızın konumuna erişme izni olması gerekir.\n\nBu izni Durum sayfasından kontrol edebilirsiniz.\n\nArka planda konum izni, cihazınıza ve yapılandırmanıza bağlı olarak konum verisinin sıklığını ve güvenilirliğini artırabilir.</string>
     <string name="welcome_location_permission_request">İzin iste</string>
-    <string name="welcome_notification_permission_description">OwnTracks\'in tam olarak çalışabilmesi için bazı bildirimleri gösterme izni gerekir.\n\nKonum takibini ve bağlantıyı açık tutmak için kalıcı bir bildirim gösterilir. Kişiler yol noktaları arasında geçiş yaptığında bildirim almayı da açabilirsiniz.</string>
+    <string name="welcome_notification_permission_description">Trailkeep\'in tam olarak çalışabilmesi için bazı bildirimleri gösterme izni gerekir.\n\nKonum takibini ve bağlantıyı açık tutmak için kalıcı bir bildirim gösterilir. Kişiler yol noktaları arasında geçiş yaptığında bildirim almayı da açabilirsiniz.</string>
     <string name="welcome_notification_permission_granted">Bildirim izinleri verildi</string>
     <string name="welcome_notification_permission_request">İzin iste</string>
     <string name="waypointMigrationErrorNotificationTitle">Yol noktaları taşınırken hata</string>

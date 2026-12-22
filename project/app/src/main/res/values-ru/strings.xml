@@ -15,16 +15,16 @@
     <string name="accept">"Сохранить"</string>
     <string name="addWaypoint">"Добавить место"</string>
     <string name="aLocation">"место"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationPermissionRequestDialogText">"Если вы хотите, чтобы OwnTracks обрабатывал данные о местоположении даже в фоне, необходимо дополнительное разрешение, позволяющее OwnTracks получать данные о местоположении \"в любом режиме\"."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">"Если вы хотите, чтобы Trailkeep обрабатывал данные о местоположении даже в фоне, необходимо дополнительное разрешение, позволяющее Trailkeep получать данные о местоположении \"в любом режиме\"."</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">"Разрешение на фоновое определение"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"Ваша версия Android ограничивает возможность определения местоположения при автоматическом запуске приложения до его открытия. Нажмите на это уведомление, чтобы открыть OwnTracks и начать отслеживание местоположения."</string>
+    <string name="backgroundLocationRestrictionNotificationText">"Ваша версия Android ограничивает возможность определения местоположения при автоматическом запуске приложения до его открытия. Нажмите на это уведомление, чтобы открыть Trailkeep и начать отслеживание местоположения."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Отслеживание местоположения приостановлено"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Настройки"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"Добавление OwnTracks в исключения сервиса оптимизации энергопотребления может помочь надежно отслеживать ваши местоположения и обеспечит бесперебойную связь с сервером."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Добавление Trailkeep в исключения сервиса оптимизации энергопотребления может помочь надежно отслеживать ваши местоположения и обеспечит бесперебойную связь с сервером."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Оптимизация энергопотребления"</string>
     <string name="cancel">"Отмена"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks теперь использует сертификаты TLS из хранилища сертификатов устройства.\n\nЕсли ранее вы использовали клиентские или корневые сертификаты, добавьте их в хранилище сертификатов устройства."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep теперь использует сертификаты TLS из хранилища сертификатов устройства.\n\nЕсли ранее вы использовали клиентские или корневые сертификаты, добавьте их в хранилище сертификатов устройства."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"Требуется перенос сертификата"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Настройки"</string>
     <string name="clear_log">"Очистить"</string>
@@ -56,7 +56,7 @@
     <string name="deleteWaypointConfirmationText">"Вы хотите удалить это место?"</string>
     <string name="deleteWaypointTitle">"Удалить место"</string>
     <string name="description">"Описание"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Сервисы определения местоположения на этом устройстве отключены, поэтому OwnTracks не может отслеживать ваше местоположение.
+    <string name="deviceLocationDisabledDialogMessage">"Сервисы определения местоположения на этом устройстве отключены, поэтому Trailkeep не может отслеживать ваше местоположение.
 
 Пожалуйста, включите «Местоположение» в настройках устройства."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Настройки"</string>
@@ -64,14 +64,14 @@
     <string name="DISCONNECTED">"Отключен"</string>
     <string name="divider">"Разделитель"</string>
     <string name="done_heading">"Готово"</string>
-    <string name="enjoy_description">"Воспользуйтесь меню настроек и настройте OwnTracks для работы с вашим сервером"</string>
+    <string name="enjoy_description">"Воспользуйтесь меню настроек и настройте Trailkeep для работы с вашим сервером"</string>
     <string name="ERROR">"Ошибка"</string>
     <string name="ERROR_CONFIGURATION">"Не настроено"</string>
     <string name="errorPreferencesImportFailed">"Не удалось импортировать настройки: %s"</string>
     <string name="events">"События"</string>
     <string name="exportConfiguration">"Экспорт"</string>
     <string name="exportLogFilePrompt">"Экспорт файла журнала"</string>
-    <string name="exportLogFileSubject">"Файл журнала OwnTracks"</string>
+    <string name="exportLogFileSubject">"Файл журнала Trailkeep"</string>
     <string name="exportWaypointsToEndpoint">"Опубликовать"</string>
     <string name="fixProblemLabel">"Исправить"</string>
     <string name="geocoderDisabled">"Сервис геокодирования отключен"</string>
@@ -82,7 +82,7 @@
     <string name="geocoderRateLimited">"Сервис геокодирования ограничивает запросы до %s"</string>
     <string name="geocoderUnavailable">"Сервис геокодирования временно недоступен"</string>
     <string name="icon_description_done">"Готово"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Предупреждение"</string>
     <string name="IDLE">"Простой"</string>
     <string name="importConfig">"Импорт"</string>
@@ -96,7 +96,7 @@
     <string name="loadActivityNoFileExplorerFound">"Менеджер файлов не обнаружен"</string>
     <string name="loadActivitySelectAFile">"Выберите файл"</string>
     <string name="locationPermissionNotGrantedNotification">"Нет доступа к местоположению"</string>
-    <string name="locationPermissionRequestDialogMessage">"Для отслеживания вашего местоположения, пожалуйста, предоставьте OwnTracks соответствующие разрешения."</string>
+    <string name="locationPermissionRequestDialogMessage">"Для отслеживания вашего местоположения, пожалуйста, предоставьте Trailkeep соответствующие разрешения."</string>
     <string name="locationPermissionRequestDialogTitle">"Запрос доступа к местоположению"</string>
     <string name="logViewerActivityTitle">"Журнал"</string>
     <string name="longitude">"Долгота"</string>
@@ -149,7 +149,7 @@
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;Политика конфиденциальности OpenCage&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Принимаю"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Отмена"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"При использовании геокодера OpenCage, OwnTracks будет отправлять каждое  местоположение в OpenCage по зашифрованному TLS-соединению.
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"При использовании геокодера OpenCage, Trailkeep будет отправлять каждое  местоположение в OpenCage по зашифрованному TLS-соединению.
 
 С политикой конфиденциальности OpenCage можно ознакомиться &lt;a href=\"https://opencagedata.com/api#privacy\"&gt;на их веб-сайте.&lt;/a&gt;."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"Политика конфиденциальности OpenCage"</string>
@@ -332,12 +332,12 @@
 Для получения более подробной информации ознакомьтесь с документацией к OwnTracks."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Документация"</string>
     <string name="welcome_connection_setup_title">"Настройте подключение"</string>
-    <string name="welcome_description">"Следующие шаги помогут вам начать работу с OwnTracks"</string>
+    <string name="welcome_description">"Следующие шаги помогут вам начать работу с Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Настройки"</string>
     <string name="welcome_heading">"Добро пожаловать!"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"Для отслеживания вашего местоположения и последующей отправки его на сервер, OwnTracks необходимо разрешение на доступ к сервисам определения местоположения вашего устройства.
+    <string name="welcome_location_permission_description">"Для отслеживания вашего местоположения и последующей отправки его на сервер, Trailkeep необходимо разрешение на доступ к сервисам определения местоположения вашего устройства.
 
 Вы можете проверить это разрешение и предоставить дополнительное разрешение на доступ к фоновому определению местоположения позднее в разделе «Статус».
 
@@ -347,16 +347,16 @@
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"Разрешить доступ"</string>
     <string name="welcome_location_permission_title">"Доступ к местоположению"</string>
-    <string name="welcome_notification_permission_description">"Для полноценной работы OwnTracks необходимо разрешение на отображение уведомлений.
+    <string name="welcome_notification_permission_description">"Для полноценной работы Trailkeep необходимо разрешение на отображение уведомлений.
 
 Будет отображаться постоянное уведомление для поддержания  соединения с сервером и отслеживания вашего местоположения, а также вы можете включить уведомления о перемещениях друзей между между местами."</string>
     <string name="welcome_notification_permission_granted">"Доступ предоставлен"</string>
     <string name="welcome_notification_permission_request">"Запросить разрешение"</string>
     <string name="welcome_notification_permission_title">"Доступ к уведомлениям"</string>
-    <string name="welcome_play_description">"Для работы OwnTracks необходимы сервисы Google Play"</string>
+    <string name="welcome_play_description">"Для работы Trailkeep необходимы сервисы Google Play"</string>
     <string name="welcome_play_heading">"Сервисы Google Play"</string>
     <string name="welcomeFixIssue">"Исправить"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Некоторые компоненты не были корректно инициализированы, поэтому OwnTracks может работать не в полной мере. Может потребоваться переустановка приложения или очистка данных приложения.
+    <string name="workmanagerInitializationErrorDialogMessage">"Некоторые компоненты не были корректно инициализированы, поэтому Trailkeep может работать не в полной мере. Может потребоваться переустановка приложения или очистка данных приложения.
 
 Пожалуйста, проверьте журнал для получения более подробной информации."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Перейти к настройкам"</string>

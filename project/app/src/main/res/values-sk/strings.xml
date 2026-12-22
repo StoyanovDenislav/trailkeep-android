@@ -17,18 +17,18 @@
     <string name="accept">Prijať</string>
     <string name="addWaypoint">Pridať miesto</string>
     <string name="aLocation">oblasť</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Ak chcete, aby OwnTracks zbieral údaje o polohe aj vtedy, keď beží na pozadí, je potrebné ďalšie povolenie, ktoré OwnTracks umožní prijímať polohu „stále“.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Ak chcete, aby Trailkeep zbieral údaje o polohe aj vtedy, keď beží na pozadí, je potrebné ďalšie povolenie, ktoré Trailkeep umožní prijímať polohu „stále“.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Povolenie polohy na pozadí</string>
-    <string name="backgroundLocationRestrictionNotificationText">Táto verzia Androidu bráni OwnTracks prijímať polohu po spustení na pozadí, kým sa aplikácia neotvorí. Kliknutím na toto upozornenie otvoríte aplikáciu a spustíte sledovanie polohy.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Táto verzia Androidu bráni Trailkeep prijímať polohu po spustení na pozadí, kým sa aplikácia neotvorí. Kliknutím na toto upozornenie otvoríte aplikáciu a spustíte sledovanie polohy.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Sledovanie polohy pozastavené</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Nastavenia optimalizácie batérie</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Vyňatie OwnTracks z optimalizácie batérie môže pomôcť spoľahlivejšie sledovať polohu a udržiavať spojenie so serverom.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Vyňatie Trailkeep z optimalizácie batérie môže pomôcť spoľahlivejšie sledovať polohu a udržiavať spojenie so serverom.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Optimalizácia batérie</string>
     <string name="cancel">Zrušiť</string>
     <string name="navigateUp">Prejsť nahor</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Otvoriť nastavenia</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks teraz používa certifikáty TLS z úložiska certifikátov zariadenia.\n\nAk ste používali vlastnú CA alebo klientske certifikáty TLS, pridajte ich do úložiska certifikátov zariadenia.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep teraz používa certifikáty TLS z úložiska certifikátov zariadenia.\n\nAk ste používali vlastnú CA alebo klientske certifikáty TLS, pridajte ich do úložiska certifikátov zariadenia.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Je potrebná migrácia certifikátov</string>
     <string name="clear_log">Vymazať</string>
     <string name="logViewerClearMessage">Tým sa odstránia aj zo všetkých záznamov, ktoré potom zdieľate.</string>
@@ -72,20 +72,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Odstrániť</string>
     <string name="deleteWaypointTitle">Odstrániť miesto</string>
     <string name="description">Popis</string>
-    <string name="deviceLocationDisabledDialogMessage">Služby určovania polohy sú v tomto zariadení vypnuté, takže OwnTracks nemôže sledovať vašu aktuálnu polohu.\n\nAk to chcete povoliť, zapnite Polohu v nastaveniach zariadenia.</string>
+    <string name="deviceLocationDisabledDialogMessage">Služby určovania polohy sú v tomto zariadení vypnuté, takže Trailkeep nemôže sledovať vašu aktuálnu polohu.\n\nAk to chcete povoliť, zapnite Polohu v nastaveniach zariadenia.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Nastavenia polohy</string>
     <string name="deviceLocationDisabledDialogTitle">Poloha zariadenia je vypnutá</string>
     <string name="DISCONNECTED">Odpojené</string>
     <string name="divider">Oddeľovač</string>
     <string name="done_heading">Hotovo</string>
-    <string name="enjoy_description">Pred použitím otvorte v menu Nastavenia (alebo použite odkaz nižšie) a nastavte OwnTracks pre svoj server</string>
+    <string name="enjoy_description">Pred použitím otvorte v menu Nastavenia (alebo použite odkaz nižšie) a nastavte Trailkeep pre svoj server</string>
     <string name="ERROR">Chyba</string>
     <string name="ERROR_CONFIGURATION">Neúplná konfigurácia</string>
     <string name="errorPreferencesImportFailed">Import zlyhal: %s</string>
     <string name="events">Udalosti</string>
     <string name="exportConfiguration">Exportovať</string>
     <string name="exportLogFilePrompt">Exportovať súbor záznamov</string>
-    <string name="exportLogFileSubject">Súbor záznamov OwnTracks</string>
+    <string name="exportLogFileSubject">Súbor záznamov Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Odoslať miesta</string>
     <string name="fixProblemLabel">Opraviť</string>
     <string name="geocoderDisabled">Služba geokódovania je vypnutá</string>
@@ -96,7 +96,7 @@
     <string name="geocoderRateLimited">Služba geokódovania obmedzila počet požiadaviek. Ďalší pokus až po %s</string>
     <string name="geocoderUnavailable">Služba geokódovania je dočasne nedostupná</string>
     <string name="icon_description_done">Hotovo</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Upozornenie</string>
     <string name="IDLE">Nečinné</string>
     <string name="importConfig">Importovať</string>
@@ -121,7 +121,7 @@
         <item quantity="other">%d nastavení bez zmeny</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Povolenie polohy nebolo udelené</string>
-    <string name="locationPermissionRequestDialogMessage">Ak chcete sledovať svoju aktuálnu polohu, udeľte OwnTracks povolenie na prístup k polohe.</string>
+    <string name="locationPermissionRequestDialogMessage">Ak chcete sledovať svoju aktuálnu polohu, udeľte Trailkeep povolenie na prístup k polohe.</string>
     <string name="locationPermissionRequestDialogTitle">Žiadosť o povolenie polohy</string>
     <string name="logViewerActivityTitle">Záznamy</string>
     <string name="longitude">Zemepisná dĺžka</string>
@@ -171,9 +171,9 @@
     <string name="play_services_now_available">Služby Google Play sú teraz k dispozícii</string>
     <string name="play_services_update_required">Vyžaduje sa aktualizácia služieb Google Play</string>
     <string name="preferencesAdvanced">Rozšírené</string>
-    <string name="preferencesAdvancedAutostartWarning">Táto verzia Androidu bráni OwnTracks prijímať polohu po automatickom spustení pri zapnutí zariadenia, kým sa aplikácia neotvorí.</string>
+    <string name="preferencesAdvancedAutostartWarning">Táto verzia Androidu bráni Trailkeep prijímať polohu po automatickom spustení pri zapnutí zariadenia, kým sa aplikácia neotvorí.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Zásady ochrany súkromia OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Na použitie geokódovania OpenCage bude OwnTracks posielať každú spracovanú polohu do OpenCage cez pripojenie šifrované pomocou TLS.\n\nZásady ochrany súkromia OpenCage nájdete <a href="https://opencagedata.com/api#privacy">na ich webe</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Na použitie geokódovania OpenCage bude Trailkeep posielať každú spracovanú polohu do OpenCage cez pripojenie šifrované pomocou TLS.\n\nZásady ochrany súkromia OpenCage nájdete <a href="https://opencagedata.com/api#privacy">na ich webe</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Zásady ochrany súkromia OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Prijať</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Zrušiť</string>
@@ -358,7 +358,7 @@
     <string name="statusLocationPermissionsFineBackground">Presná (dostupná na pozadí)</string>
     <string name="statusLocationPermissionsUnknown">Neznáme</string>
     <string name="statusLocationPermissionsPromptTitle">Poloha na pozadí</string>
-    <string name="statusLocationPermissionsPromptText">Ak chcete automaticky sledovať polohu na pozadí, môžete zapnúť povolenie polohy na pozadí tak, že OwnTracks udelíte prístup k polohe „stále“.</string>
+    <string name="statusLocationPermissionsPromptText">Ak chcete automaticky sledovať polohu na pozadí, môžete zapnúť povolenie polohy na pozadí tak, že Trailkeep udelíte prístup k polohe „stále“.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Nastavenia aplikácie</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Zrušiť</string>
     <string name="title_activity_about">O aplikácii</string>
@@ -382,24 +382,24 @@
     <string name="welcome_connection_setup_description">OwnTracks funguje tak, že posiela údaje o vašej polohe na server, ktorý vlastníte vy (alebo niekto, komu dôverujete), takže máte svoje údaje stále pod kontrolou.\n\nUistite sa, že poznáte údaje na pripojenie k serveru, či je dostupný cez HTTPS alebo MQTT, a prípadné prihlasovacie údaje.\n\nPo dokončení tejto úvodnej časti budete musieť aplikáciu nastaviť podľa údajov servera v časti Nastavenia→Pripojenie.\n\nViac informácií nájdete v príručke OwnTracks Booklet.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Otvoriť príručku</string>
     <string name="welcome_connection_setup_title">Nastavenie pripojenia</string>
-    <string name="welcome_description">Nasledujúce kroky vám pomôžu začať s OwnTracks</string>
+    <string name="welcome_description">Nasledujúce kroky vám pomôžu začať s Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Otvoriť nastavenia</string>
     <string name="welcome_heading">Vitajte</string>
     <string name="welcome_background_location_permission_request">Požiadať o povolenie na pozadí</string>
     <string name="welcome_location_permission_title">Povolenia polohy</string>
-    <string name="welcome_location_permission_description">Aby OwnTracks mohol získať vašu aktuálnu polohu a poslať ju na váš koncový bod OwnTracks, potrebuje vaše povolenie na prístup k polohe zariadenia.\n\nToto povolenie môžete skontrolovať na stránke Stav.\n\nPovolenie polohy na pozadí môže v závislosti od zariadenia a nastavení zlepšiť frekvenciu a spoľahlivosť údajov o polohe.</string>
+    <string name="welcome_location_permission_description">Aby Trailkeep mohol získať vašu aktuálnu polohu a poslať ju na váš koncový bod Trailkeep, potrebuje vaše povolenie na prístup k polohe zariadenia.\n\nToto povolenie môžete skontrolovať na stránke Stav.\n\nPovolenie polohy na pozadí môže v závislosti od zariadenia a nastavení zlepšiť frekvenciu a spoľahlivosť údajov o polohe.</string>
     <string name="welcome_location_permission_granted">Povolenia polohy udelené</string>
     <string name="welcome_location_permission_request">Požiadať o povolenie</string>
     <string name="welcome_notification_permission_title">Povolenia upozornení</string>
-    <string name="welcome_notification_permission_description">Na plné fungovanie potrebuje OwnTracks vaše povolenie na zobrazovanie niektorých upozornení.\n\nZobrazí sa trvalé upozornenie, ktoré udržiava sledovanie polohy a pripojenie aktívne. Môžete tiež zapnúť upozornenia, keď kontakty prechádzajú cez miesta.</string>
+    <string name="welcome_notification_permission_description">Na plné fungovanie potrebuje Trailkeep vaše povolenie na zobrazovanie niektorých upozornení.\n\nZobrazí sa trvalé upozornenie, ktoré udržiava sledovanie polohy a pripojenie aktívne. Môžete tiež zapnúť upozornenia, keď kontakty prechádzajú cez miesta.</string>
     <string name="welcome_notification_permission_granted">Povolenia upozornení udelené</string>
     <string name="welcome_notification_permission_request">Požiadať o povolenie</string>
-    <string name="welcome_play_description">OwnTracks vyžaduje služby Google Play</string>
+    <string name="welcome_play_description">Trailkeep vyžaduje služby Google Play</string>
     <string name="welcome_play_heading">Služby Google Play</string>
     <string name="waypointMigrationErrorNotificationTitle">Chyba pri migrácii miest</string>
     <string name="waypointMigrationErrorNotificationText">Pri migrácii miest sa vyskytla chyba. Niektoré sa nemuseli preniesť, preto skontrolujte záznamy a pridajte ich znova.</string>
     <string name="welcomeFixIssue">Opraviť</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Niektoré súčasti sa nepodarilo správne inicializovať, takže OwnTracks nemusí fungovať správne. Možno bude potrebné aplikáciu preinštalovať alebo vymazať jej údaje.\n\nPodrobnosti nájdete v záznamoch.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Niektoré súčasti sa nepodarilo správne inicializovať, takže Trailkeep nemusí fungovať správne. Možno bude potrebné aplikáciu preinštalovať alebo vymazať jej údaje.\n\nPodrobnosti nájdete v záznamoch.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Otvoriť nastavenia aplikácie</string>
     <string name="workmanagerInitializationErrorDialogTitle">Chyba inicializácie</string>
     <string name="navigation_drawer_open">Otvoriť navigačný panel</string>

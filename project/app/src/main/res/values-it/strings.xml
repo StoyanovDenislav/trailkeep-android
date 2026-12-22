@@ -13,14 +13,14 @@
     <string name="accept">"Accetta"</string>
     <string name="addWaypoint">"Aggiungi regione"</string>
     <string name="aLocation">"una regione"</string>
-    <string name="app_name">"OwnTracks"</string>
+    <string name="app_name">Trailkeep</string>
     <string name="backgroundLocationRestrictionNotificationText">"Questa versione di Android impedisce a Owntracks di ricevere le posizioni quando avviata in background, fino a quando viene aperta. Tocca questa notifica per aprire la app ed iniziare a tracciare le posizioni."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Tracciamento delle posizioni sospeso"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Apri ottimizzazione batteria"</string>
     <string name="batteryOptimizationWhitelistDialogMessage">"Disabilitando l\'ottimizzazione batteria per Owntracks potrebbe favorire l'affidabilità del tracciamento ed il mantenimento del contatto con il server."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Ottimizzazione batteria"</string>
     <string name="cancel">"Cancella"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks ora utilizza certificati TLS dall'archivio del dispositivo. Se utilizzavi un certificato CA personalizzato o uno TLS client, aggiungili all'\archivio del dispositivo."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep ora utilizza certificati TLS dall'archivio del dispositivo. Se utilizzavi un certificato CA personalizzato o uno TLS client, aggiungili all'\archivio del dispositivo."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"Migrazione certificati richiesta"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Apri le impostazioni"</string>
     <string name="clear_log">"Pulisci"</string>
@@ -52,7 +52,7 @@
     <string name="deleteWaypointConfirmationText">"Vuoi cancellare questa regione?"</string>
     <string name="deleteWaypointTitle">"Cancella"</string>
     <string name="description">"Descrizione"</string>
-    <string name="deviceLocationDisabledDialogMessage">"I servizi di posizionamento sul tuo dispositivo sono al momento disabilitati, quindi OwnTracks non è in grado di tracciare la tua attuale posizione.
+    <string name="deviceLocationDisabledDialogMessage">"I servizi di posizionamento sul tuo dispositivo sono al momento disabilitati, quindi Trailkeep non è in grado di tracciare la tua attuale posizione.
 
 Per permetterlo, abilita la geocolizzazione nelle impostazioni del dispositivo."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Impostazioni di posizionamento"</string>
@@ -60,14 +60,14 @@ Per permetterlo, abilita la geocolizzazione nelle impostazioni del dispositivo."
     <string name="DISCONNECTED">"Disconnesso"</string>
     <string name="divider">"Divisore"</string>
     <string name="done_heading">"Fatto"</string>
-    <string name="enjoy_description">"Seleziona le preferenze dal menu (o premi il pulsante in basso) e configura OwnTracks per il tuo server prima di utilizzarlo."</string>
+    <string name="enjoy_description">"Seleziona le preferenze dal menu (o premi il pulsante in basso) e configura Trailkeep per il tuo server prima di utilizzarlo."</string>
     <string name="ERROR">"Errore"</string>
     <string name="ERROR_CONFIGURATION">"Configuratione incompleta"</string>
     <string name="errorPreferencesImportFailed">"Importazione fallita: %s"</string>
     <string name="events">"Eventi"</string>
     <string name="exportConfiguration">"Esporta"</string>
     <string name="exportLogFilePrompt">"Esporta il file di log"</string>
-    <string name="exportLogFileSubject">"File di log OwnTracks"</string>
+    <string name="exportLogFileSubject">"File di log Trailkeep"</string>
     <string name="exportWaypointsToEndpoint">"Pubblica le regioni"</string>
     <string name="fixProblemLabel">"Correggi"</string>
     <string name="geocoderDisabled">"Il servizio Geocoder è disabilitato"</string>
@@ -78,7 +78,7 @@ Per permetterlo, abilita la geocolizzazione nelle impostazioni del dispositivo."
     <string name="geocoderRateLimited">"Il servizio geocoder è stato limitato nella quota. Non verrà ritentato fino a %s"</string>
     <string name="geocoderUnavailable">"Il servizio geocoder non è al momento disponibile"</string>
     <string name="icon_description_done">"Fatto"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Avvertimento"</string>
     <string name="IDLE">"Inattivo"</string>
     <string name="importConfig">"Importa"</string>
@@ -87,7 +87,7 @@ Per permetterlo, abilita la geocolizzazione nelle impostazioni del dispositivo."
     <string name="loadActivityNoFileExplorerFound">"Nessusa app di esplorazione file trovata"</string>
     <string name="loadActivitySelectAFile">"Seleziona un file"</string>
     <string name="locationPermissionNotGrantedNotification">"Permessi di posizione non concessi"</string>
-    <string name="locationPermissionRequestDialogMessage">"Per tracciare la tua posizione, concedi a OwnTracks i permessi di posizionamento."</string>
+    <string name="locationPermissionRequestDialogMessage">"Per tracciare la tua posizione, concedi a Trailkeep i permessi di posizionamento."</string>
     <string name="locationPermissionRequestDialogTitle">"Richiesta permessi di posizionamento"</string>
     <string name="logViewerActivityTitle">"Log"</string>
     <string name="longitude">"Longitudine"</string>
@@ -133,7 +133,7 @@ Per permetterlo, abilita la geocolizzazione nelle impostazioni del dispositivo."
     <string name="play_services_now_available">"Google Play Services ora disponibili"</string>
     <string name="play_services_update_required">"Necessario aggiornamento di Google Play Services"</string>
     <string name="preferencesAdvanced">"Avanzate"</string>
-    <string name="preferencesAdvancedAutostartWarning">"Questa versione di Android impedisce ad OwnTracks dal ricevere le posizioni all\'avviamento automatico all\'accensione del dispositivo, fin quando la app viene aperta."</string>
+    <string name="preferencesAdvancedAutostartWarning">"Questa versione di Android impedisce ad Trailkeep dal ricevere le posizioni all\'avviamento automatico all\'accensione del dispositivo, fin quando la app viene aperta."</string>
     <string name="preferencesAutostart">"Avvio automatico"</string>
     <string name="preferencesAutostartSummary">"Avvio automatico all\'avvio del dispositivo"</string>
     <string name="preferencesBrokerPassword">"Password"</string>
@@ -278,7 +278,7 @@ Per permetterlo, abilita la geocolizzazione nelle impostazioni del dispositivo."
     <string name="statusLocationPermissionsPromptPositiveButton">"Impostazioni dell\'applicazione"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"Se vuoi tracciare automaticamente le posizioni al riavvio del dispositivo, puoi abilitare i permessi di posizionamento in background concedendo a OwnTracks di accedere \"sempre\" alla tua posizione."</string>
+    <string name="statusLocationPermissionsPromptText">"Se vuoi tracciare automaticamente le posizioni al riavvio del dispositivo, puoi abilitare i permessi di posizionamento in background concedendo a Trailkeep di accedere \"sempre\" alla tua posizione."</string>
     <string name="statusLocationPermissionsPromptTitle">"Posizione in background"</string>
     <string name="statusLocationPermissionsUnknown">"Sconosciuto"</string>
     <string name="title_activity_about">"Informazioni"</string>
@@ -310,12 +310,12 @@ Una volta completata questa sezione di benvenuto , dovrai configurare l'applicaz
 Per maggiori dettagli, consulta il Manuale OwnTracks."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Apri il manuale"</string>
     <string name="welcome_connection_setup_title">"Imposta una connessione"</string>
-    <string name="welcome_description">"I prossimi passi ti aiuteranno ad impostare OwnTracks"</string>
+    <string name="welcome_description">"I prossimi passi ti aiuteranno ad impostare Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"Apri le Impostazioni"</string>
     <string name="welcome_heading">"Benvenuto"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"Affinché il tuo endpoint OwnTracks riceva la tua posizione corrente, OwnTracks ha bisogno dei tuoi permessi ad acceddere alla posizione del tuo dispositivo.
+    <string name="welcome_location_permission_description">"Affinché il tuo endpoint Trailkeep riceva la tua posizione corrente, Trailkeep ha bisogno dei tuoi permessi ad acceddere alla posizione del tuo dispositivo.
 
 Puoi controllare questo permesso e chiedere permessi per la posizione aggiutnivi (in background) dalla pagina di Stato.
 
@@ -325,22 +325,22 @@ Il permesso di posizionamento in background potrebbe migliorare la frequenza e l
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"Richiedi"</string>
     <string name="welcome_location_permission_title">"Permessi di localizzazione"</string>
-    <string name="welcome_notification_permission_description">"Per funzionare completamente, OwnTracks ha bisogno dei tuoi permessi a visualizzare alcune notifiche.
+    <string name="welcome_notification_permission_description">"Per funzionare completamente, Trailkeep ha bisogno dei tuoi permessi a visualizzare alcune notifiche.
 
 Una notifica permanente verrà visualizzata in modo da mantenere attivi il tracciamento e la connessione, e puoi anche scegliere di attivare le notifiche per i contatti al passaggio attraverso i luoghi prestabiliti."</string>
     <string name="welcome_notification_permission_granted">"Permessi per le notifiche concessi"</string>
     <string name="welcome_notification_permission_title">"Permessi per le notifiche"</string>
-    <string name="welcome_play_description">"OwnTracks richiede i Google Play Services"</string>
+    <string name="welcome_play_description">"Trailkeep richiede i Google Play Services"</string>
     <string name="welcome_play_heading">"Google Play Services"</string>
     <string name="welcomeFixIssue">"Correggi"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Alcuni componenti non si sono inizializzati correttamente, quindi OwnTracks potrebbe non funzionare correttamente. Potrebbe essere necessario reinstallare l\'app o cancellarne i dati.
+    <string name="workmanagerInitializationErrorDialogMessage">"Alcuni componenti non si sono inizializzati correttamente, quindi Trailkeep potrebbe non funzionare correttamente. Potrebbe essere necessario reinstallare l\'app o cancellarne i dati.
 
 Verifica i log per maggiori dettagli."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Apri le impostazioni dell\'applicazione"</string>
     <string name="workmanagerInitializationErrorDialogTitle">"Errore di inizializzazione"</string>
     <string name="aboutCommit">Commit</string>
     <string name="aboutCommitCopied">Commit copiato negli appunti</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Se vuoi che OwnTracks raccolga la posizione anche quando è in background, serve un permesso aggiuntivo che consenta a OwnTracks di ricevere la posizione \"sempre\".</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Se vuoi che Trailkeep raccolga la posizione anche quando è in background, serve un permesso aggiuntivo che consenta a Trailkeep di ricevere la posizione \"sempre\".</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Permesso di posizione in background</string>
     <string name="navigateUp">Torna indietro</string>
     <string name="logViewerClearMessage">Verranno rimossi anche da tutti i log che condividerai in seguito.</string>
@@ -374,7 +374,7 @@ Verifica i log per maggiori dettagli."</string>
     <string name="menuContactRequestLocation">Richiedi posizione</string>
     <string name="openInAnotherApp">Apri in un\'altra app</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Informativa sulla privacy di OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Per usare il geocoder OpenCage, OwnTracks invierà a OpenCage ogni posizione che elabora, tramite una connessione cifrata con TLS.\n\nL\'informativa sulla privacy di OpenCage è disponibile <a href="https://opencagedata.com/api#privacy">sul loro sito web</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Per usare il geocoder OpenCage, Trailkeep invierà a OpenCage ogni posizione che elabora, tramite una connessione cifrata con TLS.\n\nL\'informativa sulla privacy di OpenCage è disponibile <a href="https://opencagedata.com/api#privacy">sul loro sito web</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Informativa sulla privacy di OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Accetta</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Annulla</string>

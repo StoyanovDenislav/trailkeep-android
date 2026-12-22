@@ -14,8 +14,8 @@
     <string name="aLocation">"지역"</string>
 
     <!-- Fuzzy -->
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"이 Android 버전은 앱이 열릴 때까지 백그라운드에서 실행될 때 OwnTracks가 위치를 수신하지 못하도록 제한합니다. 앱을 열고 위치 추적을 시작하려면 이 알림을 클릭하세요."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationRestrictionNotificationText">"이 Android 버전은 앱이 열릴 때까지 백그라운드에서 실행될 때 Trailkeep가 위치를 수신하지 못하도록 제한합니다. 앱을 열고 위치 추적을 시작하려면 이 알림을 클릭하세요."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"위치 추적이 일시중지되었습니다"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"배터리 최적화 설정"</string>
 
@@ -56,7 +56,7 @@
     <string name="deviceLocationDisabledDialogTitle">"기기 위치 정보가 사용 중지되었습니다"</string>
     <string name="DISCONNECTED">"연결 해제됨"</string>
     <string name="done_heading">"완료"</string>
-    <string name="enjoy_description">"메뉴에서 기본 설정을 선택하고(또는 아래 링크 사용) 사용하기 전에 서버에 대해 OwnTracks를 구성하십시오"</string>
+    <string name="enjoy_description">"메뉴에서 기본 설정을 선택하고(또는 아래 링크 사용) 사용하기 전에 서버에 대해 Trailkeep를 구성하십시오"</string>
     <string name="ERROR">"오류"</string>
     <string name="ERROR_CONFIGURATION">"구성 설정이 완전하지 않습니다"</string>
 
@@ -65,7 +65,7 @@
     <string name="events">"이벤트"</string>
     <string name="exportConfiguration">"내보내기"</string>
     <string name="exportLogFilePrompt">"로그 파일 내보내기"</string>
-    <string name="exportLogFileSubject">"OwnTracks 로그 파일"</string>
+    <string name="exportLogFileSubject">"Trailkeep 로그 파일"</string>
     <string name="exportWaypointsToEndpoint">"웨이포인트 공개"</string>
     <string name="fixProblemLabel">"수정"</string>
     <string name="geocoderDisabled">"지오코더 서비스를 사용할 수 없습니다"</string>
@@ -78,7 +78,7 @@
     <string name="icon_description_done">"완료"</string>
 
     <!-- Fuzzy -->
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"경고"</string>
     <string name="IDLE">"Idle"</string>
     <string name="importConfig">"가져오기"</string>
@@ -128,7 +128,7 @@
     <string name="play_services_now_available">"Google Play 개발자 서비스 사용 가능"</string>
     <string name="play_services_update_required">"Google Play 개발자 서비스 업데이트 필요"</string>
     <string name="preferencesAdvanced">"고급 설정"</string>
-    <string name="preferencesAdvancedAutostartWarning">"이 Android 버전은 앱이 열릴 때까지 장치 부팅 시 자동으로 시작될 때 OwnTracks에서 위치를 수신하지 못하도록 제한합니다."</string>
+    <string name="preferencesAdvancedAutostartWarning">"이 Android 버전은 앱이 열릴 때까지 장치 부팅 시 자동으로 시작될 때 Trailkeep에서 위치를 수신하지 못하도록 제한합니다."</string>
     <string name="preferencesAutostart">"자동 시작"</string>
     <string name="preferencesAutostartSummary">"기기 시작 시 자동으로 시작"</string>
     <string name="preferencesBrokerPassword">"비밀번호"</string>
@@ -266,12 +266,12 @@ HTTPS 또는 MQTT 및 로그인 자격 증명을 통해 액세스할 수 있는�
     <string name="welcome_connection_setup_title">"연결 설정"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_description">"다음 단계는 OwnTracks를 시작하는 데 도움이 됩니다."</string>
+    <string name="welcome_description">"다음 단계는 Trailkeep를 시작하는 데 도움이 됩니다."</string>
     <string name="welcome_finish_open_preferences_button_label">"환경 설정 열기"</string>
     <string name="welcome_heading">"환영합니다"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_play_description">"OwnTracks은 Google Play 서비스가 필요합니다."</string>
+    <string name="welcome_play_description">"Trailkeep은 Google Play 서비스가 필요합니다."</string>
     <string name="welcome_play_heading">"Google Play 개발자 서비스"</string>
     <string name="welcomeFixIssue">"권한 설정"</string>
     <string name="workmanagerInitializationErrorDialogMessage">"일부 구성 요소가 제대로 초기화되지 않아 Owntracks가 제대로 작동하지 않을 수 있습니다. 앱을 다시 설치하거나 사용자 데이터를 삭제해야 할 수 있습니다.
@@ -281,11 +281,11 @@ HTTPS 또는 MQTT 및 로그인 자격 증명을 통해 액세스할 수 있는�
     <string name="workmanagerInitializationErrorDialogTitle">"초기화 오류"</string>
     <string name="aboutCommit">커밋</string>
     <string name="aboutCommitCopied">커밋을 클립보드에 복사했습니다</string>
-    <string name="backgroundLocationPermissionRequestDialogText">앱이 백그라운드에서 실행 중일 때도 OwnTracks가 위치 데이터를 수집하게 하려면, OwnTracks가 위치를 \"항상\" 받을 수 있도록 추가 권한이 필요합니다.</string>
+    <string name="backgroundLocationPermissionRequestDialogText">앱이 백그라운드에서 실행 중일 때도 Trailkeep가 위치 데이터를 수집하게 하려면, Trailkeep가 위치를 \"항상\" 받을 수 있도록 추가 권한이 필요합니다.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">백그라운드 위치 권한</string>
     <string name="navigateUp">위로 이동</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">설정 열기</string>
-    <string name="certificateMigrationRequiredNotificationText">이제 OwnTracks는 기기 인증서 저장소의 TLS 인증서를 사용합니다.\n\n사용자 지정 CA나 TLS 클라이언트 인증서를 사용하고 있었다면 기기 인증서 저장소에 추가해 주세요.</string>
+    <string name="certificateMigrationRequiredNotificationText">이제 Trailkeep는 기기 인증서 저장소의 TLS 인증서를 사용합니다.\n\n사용자 지정 CA나 TLS 클라이언트 인증서를 사용하고 있었다면 기기 인증서 저장소에 추가해 주세요.</string>
     <string name="certificateMigrationRequiredNotificationTitle">인증서 이전 필요</string>
     <string name="logViewerClearMessage">이후에 공유하는 로그에서도 삭제됩니다.</string>
     <string name="logViewerClearTitle">모든 로그를 지울까요?</string>
@@ -330,7 +330,7 @@ HTTPS 또는 MQTT 및 로그인 자격 증명을 통해 액세스할 수 있는�
     <string name="notificationEndpointStateConnected">%1$s (%2$s)</string>
     <string name="openInAnotherApp">다른 앱에서 열기</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCage 개인정보 처리방침</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">OpenCage 지오코더를 사용하려면 OwnTracks가 처리하는 모든 위치를 TLS로 암호화된 연결을 통해 OpenCage로 보냅니다.\n\nOpenCage 개인정보 처리방침은 <a href="https://opencagedata.com/api#privacy">웹사이트</a>에서 확인할 수 있습니다.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">OpenCage 지오코더를 사용하려면 Trailkeep가 처리하는 모든 위치를 TLS로 암호화된 연결을 통해 OpenCage로 보냅니다.\n\nOpenCage 개인정보 처리방침은 <a href="https://opencagedata.com/api#privacy">웹사이트</a>에서 확인할 수 있습니다.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCage 개인정보 처리방침</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">동의</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">취소</string>
@@ -426,7 +426,7 @@ HTTPS 또는 MQTT 및 로그인 자격 증명을 통해 액세스할 수 있는�
     <string name="statusLocationPermissionsFineBackground">정확(백그라운드에서 사용 가능)</string>
     <string name="statusLocationPermissionsUnknown">알 수 없음</string>
     <string name="statusLocationPermissionsPromptTitle">백그라운드 위치</string>
-    <string name="statusLocationPermissionsPromptText">백그라운드에서 위치를 자동으로 추적하려면 OwnTracks에 위치 접근을 \"항상\" 허용해 백그라운드 위치 권한을 켤 수 있습니다.</string>
+    <string name="statusLocationPermissionsPromptText">백그라운드에서 위치를 자동으로 추적하려면 Trailkeep에 위치 접근을 \"항상\" 허용해 백그라운드 위치 권한을 켤 수 있습니다.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">앱 설정</string>
     <string name="statusLocationPermissionsPromptNegativeButton">취소</string>
     <string name="transitionEntering">들어옴</string>
@@ -434,11 +434,11 @@ HTTPS 또는 MQTT 및 로그인 자격 증명을 통해 액세스할 수 있는�
     <string name="waypointsImport">웨이포인트 가져오기</string>
     <string name="welcome_background_location_permission_request">백그라운드 권한 요청</string>
     <string name="welcome_location_permission_title">위치 권한</string>
-    <string name="welcome_location_permission_description">현재 위치를 받아 OwnTracks 서버로 보내려면 OwnTracks에 기기 위치에 접근할 권한이 필요합니다.\n\n이 권한은 상태 페이지에서 확인할 수 있습니다.\n\n백그라운드 위치 권한이 있으면 기기와 구성에 따라 위치 데이터의 빈도와 안정성이 좋아질 수 있습니다.</string>
+    <string name="welcome_location_permission_description">현재 위치를 받아 Trailkeep 서버로 보내려면 Trailkeep에 기기 위치에 접근할 권한이 필요합니다.\n\n이 권한은 상태 페이지에서 확인할 수 있습니다.\n\n백그라운드 위치 권한이 있으면 기기와 구성에 따라 위치 데이터의 빈도와 안정성이 좋아질 수 있습니다.</string>
     <string name="welcome_location_permission_granted">위치 권한이 허용되었습니다</string>
     <string name="welcome_location_permission_request">권한 요청</string>
     <string name="welcome_notification_permission_title">알림 권한</string>
-    <string name="welcome_notification_permission_description">OwnTracks가 모든 기능을 사용하려면 일부 알림을 표시할 권한이 필요합니다.\n\n위치 추적과 연결을 유지하기 위해 상시 알림이 표시되며, 연락처가 웨이포인트 사이를 이동할 때 알림을 받도록 설정할 수도 있습니다.</string>
+    <string name="welcome_notification_permission_description">Trailkeep가 모든 기능을 사용하려면 일부 알림을 표시할 권한이 필요합니다.\n\n위치 추적과 연결을 유지하기 위해 상시 알림이 표시되며, 연락처가 웨이포인트 사이를 이동할 때 알림을 받도록 설정할 수도 있습니다.</string>
     <string name="welcome_notification_permission_granted">알림 권한이 허용되었습니다</string>
     <string name="welcome_notification_permission_request">권한 요청</string>
     <string name="waypointMigrationErrorNotificationTitle">웨이포인트 이전 오류</string>

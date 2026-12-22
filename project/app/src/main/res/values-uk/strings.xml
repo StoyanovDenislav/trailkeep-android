@@ -17,18 +17,18 @@
     <string name="accept">Прийняти</string>
     <string name="addWaypoint">Додати місце</string>
     <string name="aLocation">регіон</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Якщо ви хочете, щоб OwnTracks збирав дані про місцезнаходження навіть у фоновому режимі, потрібен додатковий дозвіл, щоб OwnTracks отримував місцезнаходження «завжди».</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Якщо ви хочете, щоб Trailkeep збирав дані про місцезнаходження навіть у фоновому режимі, потрібен додатковий дозвіл, щоб Trailkeep отримував місцезнаходження «завжди».</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Дозвіл на місцезнаходження у фоновому режимі</string>
-    <string name="backgroundLocationRestrictionNotificationText">Ця версія Android не дозволяє OwnTracks отримувати місцезнаходження після запуску у фоновому режимі, доки застосунок не буде відкрито. Торкніться цього сповіщення, щоб відкрити застосунок і почати відстеження.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Ця версія Android не дозволяє Trailkeep отримувати місцезнаходження після запуску у фоновому режимі, доки застосунок не буде відкрито. Торкніться цього сповіщення, щоб відкрити застосунок і почати відстеження.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Відстеження призупинено</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Налаштування оптимізації батареї</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Якщо вимкнути оптимізацію батареї для OwnTracks, він зможе надійніше відстежувати місцезнаходження й підтримувати зв\'язок із сервером.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Якщо вимкнути оптимізацію батареї для Trailkeep, він зможе надійніше відстежувати місцезнаходження й підтримувати зв\'язок із сервером.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Оптимізація батареї</string>
     <string name="cancel">Скасувати</string>
     <string name="navigateUp">Назад</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Відкрити налаштування</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks тепер використовує TLS-сертифікати зі сховища сертифікатів пристрою.\n\nЯкщо ви використовували власний CA або клієнтські TLS-сертифікати, додайте їх до сховища сертифікатів пристрою.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep тепер використовує TLS-сертифікати зі сховища сертифікатів пристрою.\n\nЯкщо ви використовували власний CA або клієнтські TLS-сертифікати, додайте їх до сховища сертифікатів пристрою.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Потрібно перенести сертифікати</string>
     <string name="clear_log">Очистити</string>
     <string name="logViewerClearMessage">Так вони зникнуть і з журналів, якими ви поділитеся згодом.</string>
@@ -72,20 +72,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Видалити</string>
     <string name="deleteWaypointTitle">Видалити місце</string>
     <string name="description">Опис</string>
-    <string name="deviceLocationDisabledDialogMessage">Служби геолокації на цьому пристрої вимкнено, тому OwnTracks не може відстежувати ваше поточне місцезнаходження.\n\nЩоб дозволити це, увімкніть «Місцезнаходження» в налаштуваннях пристрою.</string>
+    <string name="deviceLocationDisabledDialogMessage">Служби геолокації на цьому пристрої вимкнено, тому Trailkeep не може відстежувати ваше поточне місцезнаходження.\n\nЩоб дозволити це, увімкніть «Місцезнаходження» в налаштуваннях пристрою.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Налаштування геолокації</string>
     <string name="deviceLocationDisabledDialogTitle">Геолокацію пристрою вимкнено</string>
     <string name="DISCONNECTED">Відключено</string>
     <string name="divider">Розділювач</string>
     <string name="done_heading">Готово</string>
-    <string name="enjoy_description">Перш ніж користуватися OwnTracks, виберіть «Налаштування» в меню (або скористайтеся посиланням нижче) і налаштуйте його для свого сервера</string>
+    <string name="enjoy_description">Перш ніж користуватися Trailkeep, виберіть «Налаштування» в меню (або скористайтеся посиланням нижче) і налаштуйте його для свого сервера</string>
     <string name="ERROR">Помилка</string>
     <string name="ERROR_CONFIGURATION">Конфігурація неповна</string>
     <string name="errorPreferencesImportFailed">Не вдалося імпортувати: %s</string>
     <string name="events">Події</string>
     <string name="exportConfiguration">Експортувати</string>
     <string name="exportLogFilePrompt">Експортувати файл журналу</string>
-    <string name="exportLogFileSubject">Файл журналу OwnTracks</string>
+    <string name="exportLogFileSubject">Файл журналу Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Опублікувати місця</string>
     <string name="fixProblemLabel">Виправити</string>
     <string name="geocoderDisabled">Службу геокодування вимкнено</string>
@@ -96,7 +96,7 @@
     <string name="geocoderRateLimited">Служба геокодування обмежила кількість запитів. Нова спроба після %s</string>
     <string name="geocoderUnavailable">Служба геокодування тимчасово недоступна</string>
     <string name="icon_description_done">Готово</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Попередження</string>
     <string name="IDLE">Неактивно</string>
     <string name="importConfig">Імпортувати</string>
@@ -121,7 +121,7 @@
         <item quantity="other">%d налаштування без змін</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Дозвіл на місцезнаходження не надано</string>
-    <string name="locationPermissionRequestDialogMessage">Щоб відстежувати ваше поточне місцезнаходження, надайте OwnTracks дозвіл на доступ до місцезнаходження.</string>
+    <string name="locationPermissionRequestDialogMessage">Щоб відстежувати ваше поточне місцезнаходження, надайте Trailkeep дозвіл на доступ до місцезнаходження.</string>
     <string name="locationPermissionRequestDialogTitle">Запит дозволу на місцезнаходження</string>
     <string name="logViewerActivityTitle">Журнали</string>
     <string name="longitude">Довгота</string>
@@ -171,9 +171,9 @@
     <string name="play_services_now_available">Сервіси Google Play тепер доступні</string>
     <string name="play_services_update_required">Потрібно оновити сервіси Google Play</string>
     <string name="preferencesAdvanced">Додатково</string>
-    <string name="preferencesAdvancedAutostartWarning">Ця версія Android не дозволяє OwnTracks отримувати місцезнаходження після автоматичного запуску під час увімкнення пристрою, доки застосунок не буде відкрито.</string>
+    <string name="preferencesAdvancedAutostartWarning">Ця версія Android не дозволяє Trailkeep отримувати місцезнаходження після автоматичного запуску під час увімкнення пристрою, доки застосунок не буде відкрито.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Політика конфіденційності OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Щоб використовувати геокодування OpenCage, OwnTracks надсилатиме кожне оброблене місцезнаходження до OpenCage через з\'єднання, зашифроване TLS.\n\nПолітику конфіденційності OpenCage можна знайти <a href="https://opencagedata.com/api#privacy">на їхньому вебсайті</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Щоб використовувати геокодування OpenCage, Trailkeep надсилатиме кожне оброблене місцезнаходження до OpenCage через з\'єднання, зашифроване TLS.\n\nПолітику конфіденційності OpenCage можна знайти <a href="https://opencagedata.com/api#privacy">на їхньому вебсайті</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Політика конфіденційності OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Прийняти</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Скасувати</string>
@@ -358,7 +358,7 @@
     <string name="statusLocationPermissionsFineBackground">Точне (доступне у фоновому режимі)</string>
     <string name="statusLocationPermissionsUnknown">Невідомо</string>
     <string name="statusLocationPermissionsPromptTitle">Місцезнаходження у фоновому режимі</string>
-    <string name="statusLocationPermissionsPromptText">Якщо ви хочете автоматично відстежувати місцезнаходження у фоновому режимі, увімкніть дозвіл на місцезнаходження у фоновому режимі, надавши OwnTracks доступ до місцезнаходження «завжди».</string>
+    <string name="statusLocationPermissionsPromptText">Якщо ви хочете автоматично відстежувати місцезнаходження у фоновому режимі, увімкніть дозвіл на місцезнаходження у фоновому режимі, надавши Trailkeep доступ до місцезнаходження «завжди».</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Налаштування застосунку</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Скасувати</string>
     <string name="title_activity_about">Про застосунок</string>
@@ -382,24 +382,24 @@
     <string name="welcome_connection_setup_description">OwnTracks надсилає дані про ваше місцезнаходження на сервер, який належить вам (або комусь, кому ви довіряєте), тож ваші дані залишаються під вашим контролем.\n\nПереконайтеся, що знаєте дані для підключення до свого сервера, чи доступний він через HTTPS або MQTT, а також дані для входу.\n\nПісля завершення цього вступу потрібно буде ввести дані сервера в розділі «Налаштування» → «З\'єднання».\n\nПодробиці дивіться в посібнику OwnTracks.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Відкрити посібник</string>
     <string name="welcome_connection_setup_title">Налаштування з\'єднання</string>
-    <string name="welcome_description">Наступні кроки допоможуть вам почати роботу з OwnTracks</string>
+    <string name="welcome_description">Наступні кроки допоможуть вам почати роботу з Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Відкрити налаштування</string>
     <string name="welcome_heading">Вітаємо</string>
     <string name="welcome_background_location_permission_request">Запитати дозвіл для фонового режиму</string>
     <string name="welcome_location_permission_title">Дозволи на місцезнаходження</string>
-    <string name="welcome_location_permission_description">Щоб отримувати ваше поточне місцезнаходження й надсилати його на вашу кінцеву точку OwnTracks, OwnTracks потрібен дозвіл на доступ до місцезнаходження пристрою.\n\nЦей дозвіл можна переглянути на сторінці «Стан».\n\nДозвіл на місцезнаходження у фоновому режимі може підвищити частоту й надійність даних про місцезнаходження залежно від пристрою та налаштувань.</string>
+    <string name="welcome_location_permission_description">Щоб отримувати ваше поточне місцезнаходження й надсилати його на вашу кінцеву точку Trailkeep, Trailkeep потрібен дозвіл на доступ до місцезнаходження пристрою.\n\nЦей дозвіл можна переглянути на сторінці «Стан».\n\nДозвіл на місцезнаходження у фоновому режимі може підвищити частоту й надійність даних про місцезнаходження залежно від пристрою та налаштувань.</string>
     <string name="welcome_location_permission_granted">Дозволи на місцезнаходження надано</string>
     <string name="welcome_location_permission_request">Запитати дозвіл</string>
     <string name="welcome_notification_permission_title">Дозволи на сповіщення</string>
-    <string name="welcome_notification_permission_description">Для повноцінної роботи OwnTracks потрібен дозвіл на показ деяких сповіщень.\n\nПостійне сповіщення показуватиметься, щоб відстеження місцезнаходження та з\'єднання не переривалися. Також можна ввімкнути сповіщення, коли контакти заходять у місця або залишають їх.</string>
+    <string name="welcome_notification_permission_description">Для повноцінної роботи Trailkeep потрібен дозвіл на показ деяких сповіщень.\n\nПостійне сповіщення показуватиметься, щоб відстеження місцезнаходження та з\'єднання не переривалися. Також можна ввімкнути сповіщення, коли контакти заходять у місця або залишають їх.</string>
     <string name="welcome_notification_permission_granted">Дозволи на сповіщення надано</string>
     <string name="welcome_notification_permission_request">Запитати дозвіл</string>
-    <string name="welcome_play_description">Для OwnTracks потрібні сервіси Google Play</string>
+    <string name="welcome_play_description">Для Trailkeep потрібні сервіси Google Play</string>
     <string name="welcome_play_heading">Сервіси Google Play</string>
     <string name="waypointMigrationErrorNotificationTitle">Помилка перенесення місць</string>
     <string name="waypointMigrationErrorNotificationText">Під час перенесення місць сталася помилка. Деякі з них могли не перенестися, тому перевірте журнали й додайте їх знову.</string>
     <string name="welcomeFixIssue">Виправити</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Деякі компоненти не вдалося правильно ініціалізувати, тому OwnTracks може працювати некоректно. Можливо, доведеться перевстановити застосунок або очистити дані користувача.\n\nПодробиці дивіться в журналах.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Деякі компоненти не вдалося правильно ініціалізувати, тому Trailkeep може працювати некоректно. Можливо, доведеться перевстановити застосунок або очистити дані користувача.\n\nПодробиці дивіться в журналах.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Відкрити налаштування застосунку</string>
     <string name="workmanagerInitializationErrorDialogTitle">Помилка ініціалізації</string>
     <string name="navigation_drawer_open">Відкрити меню навігації</string>

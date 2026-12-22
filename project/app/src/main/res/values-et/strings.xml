@@ -13,16 +13,16 @@
     <string name="accept">"Nõustu"</string>
     <string name="addWaypoint">"Lisa teekonnapunkt"</string>
     <string name="aLocation">"piirkond"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationPermissionRequestDialogText">"Kui tahad, et OwnTracks koguks asukohaandmeid ka siis, kui ta töötab taustal, siis pead lubama täiendava õiguse, mille alusel OwnTracks võib „kogu aeg“ tuvastada asukohta."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">"Kui tahad, et Trailkeep koguks asukohaandmeid ka siis, kui ta töötab taustal, siis pead lubama täiendava õiguse, mille alusel Trailkeep võib „kogu aeg“ tuvastada asukohta."</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">"Õigused asukoha tuvastamiseks taustal"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"Selles Androidi versioonis ei saa OwnTracks taustal töötades asukohta kindlaks teha enne, kui rakendus on avatud. Avamaks rakendust ja alustamaks jälgimist, klõpsa seda teavituse ikooni."</string>
+    <string name="backgroundLocationRestrictionNotificationText">"Selles Androidi versioonis ei saa Trailkeep taustal töötades asukohta kindlaks teha enne, kui rakendus on avatud. Avamaks rakendust ja alustamaks jälgimist, klõpsa seda teavituse ikooni."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"Asukoha jälgimine on peatatud"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"Akukasutuse optimeerimise seadistused"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"Kui keelad OwnTracksi puhul akukasutuse optimeerimise, siis see võib aidata parandada asukoha täpsemat tuvastamist ning säilitada pidevat ühendust serveriga."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"Kui keelad Trailkeepi puhul akukasutuse optimeerimise, siis see võib aidata parandada asukoha täpsemat tuvastamist ning säilitada pidevat ühendust serveriga."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"Akukasutuse optimeerimine"</string>
     <string name="cancel">"Katkesta"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks kasutab nüüd sertifikaate, mis leiduvad nutiseadme sertifikaadihoidlas.\n\nKui kasutasid enda tehtud sertifikaati oma sertifitseerimiskeskuse poolt looduna või klientsertifikaadina, siis lisa palun need sertifikaadid nutiseadme hoidlasse."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep kasutab nüüd sertifikaate, mis leiduvad nutiseadme sertifikaadihoidlas.\n\nKui kasutasid enda tehtud sertifikaati oma sertifitseerimiskeskuse poolt looduna või klientsertifikaadina, siis lisa palun need sertifikaadid nutiseadme hoidlasse."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"Vajalik on sertifikaadi ümberkolimine"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"Ava seadistused"</string>
     <string name="clear_log">"Kustuta logi"</string>
@@ -55,7 +55,7 @@
     <string name="deleteWaypointConfirmationText">"Kas sa soovid selle teekonnapunkti kustutada?"</string>
     <string name="deleteWaypointTitle">"Kustuta teekonnapunkt"</string>
     <string name="description">"Kirjeldus"</string>
-    <string name="deviceLocationDisabledDialogMessage">"Asukoha tuvastamine on selles seadmes hetkel lülitatud välja ja seega OwnTracks ei saa sinu asukohta üles tähendada.
+    <string name="deviceLocationDisabledDialogMessage">"Asukoha tuvastamine on selles seadmes hetkel lülitatud välja ja seega Trailkeep ei saa sinu asukohta üles tähendada.
 
 Selle kasutamiseks lülita seadistustest asukoha tuvastamine sisse."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"Asukoha seadistused"</string>
@@ -64,14 +64,14 @@ Selle kasutamiseks lülita seadistustest asukoha tuvastamine sisse."</string>
     <string name="divider">"Eraldaja"</string>
     <string name="done_heading">"Valmis"</string>
     <string name="enable">"Lülita sisse"</string>
-    <string name="enjoy_description">"Vali menüüst eelistused (väi kasuta järgnevat linki) ja kasutamise alustamiseks seadista OwnTracks kasutama sinu serverit"</string>
+    <string name="enjoy_description">"Vali menüüst eelistused (väi kasuta järgnevat linki) ja kasutamise alustamiseks seadista Trailkeep kasutama sinu serverit"</string>
     <string name="ERROR">"Viga"</string>
     <string name="ERROR_CONFIGURATION">"Seadistused on poolikud"</string>
     <string name="errorPreferencesImportFailed">"Importimine ei õnnestunud: %s"</string>
     <string name="events">"Sündmused"</string>
     <string name="exportConfiguration">"Ekspordi"</string>
     <string name="exportLogFilePrompt">"Ekspordi logifail"</string>
-    <string name="exportLogFileSubject">"OwnTracksi logifail"</string>
+    <string name="exportLogFileSubject">"Trailkeepi logifail"</string>
     <string name="exportWaypointsToEndpoint">"Avalda teekonnapunkid"</string>
     <string name="fixProblemLabel">"Paranda"</string>
     <string name="geocoderDisabled">"Geokodeerimise teenus pole kasutusel"</string>
@@ -82,7 +82,7 @@ Selle kasutamiseks lülita seadistustest asukoha tuvastamine sisse."</string>
     <string name="geocoderRateLimited">"Geokodeerimise teenus peab hetkel järgima päringute sageduse piirangut. Ootel kuni %s"</string>
     <string name="geocoderUnavailable">"Geokodeerimisteenus pole ajutiselt saadaval"</string>
     <string name="icon_description_done">"Valmis"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"Hoiatus"</string>
     <string name="IDLE">"Jõude"</string>
     <string name="importConfig">"Impordi"</string>
@@ -106,7 +106,7 @@ Selle kasutamiseks lülita seadistustest asukoha tuvastamine sisse."</string>
         <item quantity="other">"%d seadistust on muutmata"</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">"Ligipääs asukohateenustele puudub"</string>
-    <string name="locationPermissionRequestDialogMessage">"Et saaks sinu asukohta tuvastada, palun luba OwnTracksile ligipääs asukohateenustele."</string>
+    <string name="locationPermissionRequestDialogMessage">"Et saaks sinu asukohta tuvastada, palun luba Trailkeepile ligipääs asukohateenustele."</string>
     <string name="locationPermissionRequestDialogTitle">"Asukohatuvastuse luba"</string>
     <string name="logViewerActivityTitle">"Logid"</string>
     <string name="longitude">"Pikkuskraad"</string>
@@ -156,11 +156,11 @@ Selle kasutamiseks lülita seadistustest asukoha tuvastamine sisse."</string>
     <string name="play_services_now_available">"Google Play teenused on nüüd saadaval"</string>
     <string name="play_services_update_required">"Google Play teenuste uuendus on vajalik"</string>
     <string name="preferencesAdvanced">"Seadistused asjatundjatele"</string>
-    <string name="preferencesAdvancedAutostartWarning">"See Androidi versioon piirab rakenduse OwnTracks poolt asukoha tuvastamist, kui rakendus käivitatakse automaatselt koos nutiseadmega käivitamisel, aga rakendus pole veel avatud."</string>
+    <string name="preferencesAdvancedAutostartWarning">"See Androidi versioon piirab rakenduse Trailkeep poolt asukoha tuvastamist, kui rakendus käivitatakse automaatselt koos nutiseadmega käivitamisel, aga rakendus pole veel avatud."</string>
     <string name="preferencesAdvancedOpencagePrivacy">"&lt;a href=\"%s\"&gt;OpenCage'i andmekaitsereeglid&lt;/a&gt;"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">"Nõustu"</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">"Katkesta"</string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"OpenCage'i geokodeerimisteenuse kasutamisel edastab OwnTracks iga töödeldava asukoha andmed teenusele TLS-protokolliga krüptitud ühenduse abil.
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">"OpenCage'i geokodeerimisteenuse kasutamisel edastab Trailkeep iga töödeldava asukoha andmed teenusele TLS-protokolliga krüptitud ühenduse abil.
 
 OpenCage'i andmekautsereeglid leiduvad &lt;a href=\"https://opencagedata.com/api#privacy\"&gt;nende veebisaidis&lt;/a&gt;."</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">"OpenCage'i andmekaitsereeglid"</string>
@@ -344,7 +344,7 @@ OpenCage'i andmekautsereeglid leiduvad &lt;a href=\"https://opencagedata.com/api
     <string name="statusLocationPermissionsNone">"Puudub"</string>
     <string name="statusLocationPermissionsPromptNegativeButton">"Katkesta"</string>
     <string name="statusLocationPermissionsPromptPositiveButton">"Rakenduse seadistused"</string>
-    <string name="statusLocationPermissionsPromptText">"Kui tahad, et OwnTracks koguks asukohaandmeid ka siis, kui ta töötab taustal, siis pead lubama täiendava õiguse, mille alusel OwnTracks võib „kogu aeg“ tuvastada asukohta."</string>
+    <string name="statusLocationPermissionsPromptText">"Kui tahad, et Trailkeep koguks asukohaandmeid ka siis, kui ta töötab taustal, siis pead lubama täiendava õiguse, mille alusel Trailkeep võib „kogu aeg“ tuvastada asukohta."</string>
     <string name="statusLocationPermissionsPromptTitle">"Asukohatuvastus taustal"</string>
     <string name="statusLocationPermissionsUnknown">"Pole teada"</string>
     <string name="title_activity_about">"Rakenduse teave"</string>
@@ -377,10 +377,10 @@ Kui sa oled selle sissejuhatava lõigu läbi vaadanud, siis pead seadistama rake
 Lisateavet leiad OwnTracksi juhendist."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"Ava juhend"</string>
     <string name="welcome_connection_setup_title">"Seadista ühendus"</string>
-    <string name="welcome_description">"Järgmiste sammudega saad OwnTracksi kasutusele võtta"</string>
+    <string name="welcome_description">"Järgmiste sammudega saad Trailkeepi kasutusele võtta"</string>
     <string name="welcome_finish_open_preferences_button_label">"Ava eelistused"</string>
     <string name="welcome_heading">"Tere tulemast"</string>
-    <string name="welcome_location_permission_description">"Selleks, et saaks praegust asukohta tuvastada ja seda OwnTracksi serveriteenusele saata, vajab OwnTracks selleks sinu luba.
+    <string name="welcome_location_permission_description">"Selleks, et saaks praegust asukohta tuvastada ja seda Trailkeepi serveriteenusele saata, vajab Trailkeep selleks sinu luba.
 
 Ülevaate selle õiguse hetkeseisust leiad Olekute lehelt.
 
@@ -388,16 +388,16 @@ Sõltuvalt sinu nutiseadmest ja selle seadistusest võib asukoha tuvastamine tau
     <string name="welcome_location_permission_granted">"Asukoha tuvastamise õigused on olemas"</string>
     <string name="welcome_location_permission_request">"Küsi õigusi"</string>
     <string name="welcome_location_permission_title">"Asukoha tuvastamise õigused"</string>
-    <string name="welcome_notification_permission_description">"Et OwnTracks saaks täismahus toimida, vajab ta sinu luba mõnede teavituste näitamiseks.
+    <string name="welcome_notification_permission_description">"Et Trailkeep saaks täismahus toimida, vajab ta sinu luba mõnede teavituste näitamiseks.
 
 Selleks, et asukoha tuvastamise lahendus ja vajalik ühendus toimiksid, kuvatakse püsiteavitust. Lisaks saad lubada teavitused, kui sinu kontaktid liiguvad teekonnapunktide vahel."</string>
     <string name="welcome_notification_permission_granted">"Teavituste õigused on olemas"</string>
     <string name="welcome_notification_permission_request">"Küsi õigusi"</string>
     <string name="welcome_notification_permission_title">"Teavituste õigused"</string>
-    <string name="welcome_play_description">"OwnTracks eeldab Google Play teenuste kasutamist"</string>
+    <string name="welcome_play_description">"Trailkeep eeldab Google Play teenuste kasutamist"</string>
     <string name="welcome_play_heading">"Google Play Services"</string>
     <string name="welcomeFixIssue">"Paranda"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"Mõnede komponentide valmendus ja käivitus ei toiminud korralikult, seega OwnTracks ei pruugi korralikult toimida. Võib lausa olla vajalik, et paigaldad rakenduse uuesti või kustutad kasutajaandmed.
+    <string name="workmanagerInitializationErrorDialogMessage">"Mõnede komponentide valmendus ja käivitus ei toiminud korralikult, seega Trailkeep ei pruugi korralikult toimida. Võib lausa olla vajalik, et paigaldad rakenduse uuesti või kustutad kasutajaandmed.
 
 Üksikasjalikumat teavet leida logidest."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"Ava rakenduse seadistused"</string>

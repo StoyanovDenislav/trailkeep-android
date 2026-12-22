@@ -15,18 +15,18 @@
     <string name="accept">Onartu</string>
     <string name="addWaypoint">Gehitu bide-puntua</string>
     <string name="aLocation">eskualde bat</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">OwnTracks-ek atzeko planoan dabilenean ere kokapen-datuak biltzea nahi baduzu, baimen gehigarri bat behar da OwnTracks-ek kokapenak «uneoro» jaso ditzan.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Trailkeep-ek atzeko planoan dabilenean ere kokapen-datuak biltzea nahi baduzu, baimen gehigarri bat behar da Trailkeep-ek kokapenak «uneoro» jaso ditzan.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Atzeko planoko kokapen-baimena</string>
-    <string name="backgroundLocationRestrictionNotificationText">Android bertsio honek ez dio uzten OwnTracks-i kokapenak jasotzen atzeko planoan abiarazten denean, aplikazioa ireki arte. Sakatu jakinarazpen hau aplikazioa irekitzeko eta kokapenaren jarraipena hasteko.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Android bertsio honek ez dio uzten Trailkeep-i kokapenak jasotzen atzeko planoan abiarazten denean, aplikazioa ireki arte. Sakatu jakinarazpen hau aplikazioa irekitzeko eta kokapenaren jarraipena hasteko.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Kokapenaren jarraipena pausatuta</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Bateriaren optimizazio-ezarpenak</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">OwnTracks bateriaren optimizaziotik salbuesteak kokapenen jarraipena eta zerbitzariarekiko konexioa fidagarriago egiten lagun dezake.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Trailkeep bateriaren optimizaziotik salbuesteak kokapenen jarraipena eta zerbitzariarekiko konexioa fidagarriago egiten lagun dezake.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Bateriaren optimizazioa</string>
     <string name="cancel">Utzi</string>
     <string name="navigateUp">Joan gora</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Ireki ezarpenak</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks-ek gailuaren ziurtagiri-biltegiko TLS ziurtagiriak erabiltzen ditu orain.\n\nCA pertsonalizatu bat edo TLS bezero-ziurtagiriak erabiltzen bazenituen, gehitu itzazu gailuaren ziurtagiri-biltegira.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep-ek gailuaren ziurtagiri-biltegiko TLS ziurtagiriak erabiltzen ditu orain.\n\nCA pertsonalizatu bat edo TLS bezero-ziurtagiriak erabiltzen bazenituen, gehitu itzazu gailuaren ziurtagiri-biltegira.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Ziurtagiriak migratu behar dira</string>
     <string name="clear_log">Garbitu</string>
     <string name="logViewerClearMessage">Gero partekatzen dituzun erregistroetatik ere kentzen ditu.</string>
@@ -70,20 +70,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Ezabatu</string>
     <string name="deleteWaypointTitle">Ezabatu bide-puntua</string>
     <string name="description">Deskribapena</string>
-    <string name="deviceLocationDisabledDialogMessage">Gailu honetako kokapen-zerbitzuak desgaituta daude une honetan, eta, beraz, OwnTracks-ek ezin du zure uneko kokapenaren jarraipena egin.\n\nHori baimentzeko, gaitu kokapena gailuaren ezarpenetan.</string>
+    <string name="deviceLocationDisabledDialogMessage">Gailu honetako kokapen-zerbitzuak desgaituta daude une honetan, eta, beraz, Trailkeep-ek ezin du zure uneko kokapenaren jarraipena egin.\n\nHori baimentzeko, gaitu kokapena gailuaren ezarpenetan.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Kokapen-ezarpenak</string>
     <string name="deviceLocationDisabledDialogTitle">Gailuaren kokapena desgaituta dago</string>
     <string name="DISCONNECTED">Deskonektatuta</string>
     <string name="divider">Bereizlea</string>
     <string name="done_heading">Eginda</string>
-    <string name="enjoy_description">Hautatu hobespenak menuan (edo erabili beheko esteka) eta konfiguratu OwnTracks zure zerbitzarirako erabiltzen hasi aurretik</string>
+    <string name="enjoy_description">Hautatu hobespenak menuan (edo erabili beheko esteka) eta konfiguratu Trailkeep zure zerbitzarirako erabiltzen hasi aurretik</string>
     <string name="ERROR">Errorea</string>
     <string name="ERROR_CONFIGURATION">Konfigurazioa osatu gabe dago</string>
     <string name="errorPreferencesImportFailed">Inportazioak huts egin du: %s</string>
     <string name="events">Gertaerak</string>
     <string name="exportConfiguration">Esportatu</string>
     <string name="exportLogFilePrompt">Esportatu erregistro-fitxategia</string>
-    <string name="exportLogFileSubject">OwnTracks erregistro-fitxategia</string>
+    <string name="exportLogFileSubject">Trailkeep erregistro-fitxategia</string>
     <string name="exportWaypointsToEndpoint">Argitaratu bide-puntuak</string>
     <string name="fixProblemLabel">Konpondu</string>
     <string name="geocoderDisabled">Geokodetze-zerbitzua desgaituta dago</string>
@@ -94,7 +94,7 @@
     <string name="geocoderRateLimited">Geokodetze-zerbitzuak eskaera-muga gainditu du. Ez da berriro saiatuko %s arte</string>
     <string name="geocoderUnavailable">Geokodetze-zerbitzua ez dago erabilgarri aldi baterako</string>
     <string name="icon_description_done">Eginda</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Abisua</string>
     <string name="IDLE">Inaktibo</string>
     <string name="importConfig">Inportatu</string>
@@ -117,7 +117,7 @@
         <item quantity="other">%d ezarpen aldatu gabe</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Ez da kokapen-baimena eman</string>
-    <string name="locationPermissionRequestDialogMessage">Zure uneko kokapenaren jarraipena egiteko, eman kokapen-baimenak OwnTracks-i.</string>
+    <string name="locationPermissionRequestDialogMessage">Zure uneko kokapenaren jarraipena egiteko, eman kokapen-baimenak Trailkeep-i.</string>
     <string name="locationPermissionRequestDialogTitle">Kokapen-baimenaren eskaera</string>
     <string name="logViewerActivityTitle">Erregistroak</string>
     <string name="longitude">Longitudea</string>
@@ -165,9 +165,9 @@
     <string name="play_services_now_available">Google Play Services erabilgarri dago orain</string>
     <string name="play_services_update_required">Google Play Services eguneratu behar da</string>
     <string name="preferencesAdvanced">Aurreratua</string>
-    <string name="preferencesAdvancedAutostartWarning">Android bertsio honek ez dio uzten OwnTracks-i kokapenak jasotzen gailua piztean automatikoki abiarazten denean, aplikazioa ireki arte.</string>
+    <string name="preferencesAdvancedAutostartWarning">Android bertsio honek ez dio uzten Trailkeep-i kokapenak jasotzen gailua piztean automatikoki abiarazten denean, aplikazioa ireki arte.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCage-ren pribatutasun-politika</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">OpenCage geokodetzailea erabiltzeko, OwnTracks-ek prozesatzen duen kokapen bakoitza bidaliko dio OpenCage-ri TLS bidez enkriptatutako konexio baten bidez.\n\nOpenCage-ren pribatutasun-politika <a href="https://opencagedata.com/api#privacy">haren webgunean</a> aurki daiteke.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">OpenCage geokodetzailea erabiltzeko, Trailkeep-ek prozesatzen duen kokapen bakoitza bidaliko dio OpenCage-ri TLS bidez enkriptatutako konexio baten bidez.\n\nOpenCage-ren pribatutasun-politika <a href="https://opencagedata.com/api#privacy">haren webgunean</a> aurki daiteke.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCage-ren pribatutasun-politika</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Onartu</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Utzi</string>
@@ -352,7 +352,7 @@
     <string name="statusLocationPermissionsFineBackground">Zehatza (atzeko planoan erabilgarri)</string>
     <string name="statusLocationPermissionsUnknown">Ezezaguna</string>
     <string name="statusLocationPermissionsPromptTitle">Atzeko planoko kokapena</string>
-    <string name="statusLocationPermissionsPromptText">Atzeko planoan kokapenen jarraipena automatikoki egin nahi baduzu, atzeko planoko kokapen-baimenak gaitu ditzakezu OwnTracks-i zure kokapenerako sarbidea «uneoro» emanez.</string>
+    <string name="statusLocationPermissionsPromptText">Atzeko planoan kokapenen jarraipena automatikoki egin nahi baduzu, atzeko planoko kokapen-baimenak gaitu ditzakezu Trailkeep-i zure kokapenerako sarbidea «uneoro» emanez.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Aplikazioaren ezarpenak</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Utzi</string>
     <string name="title_activity_about">Honi buruz</string>
@@ -376,24 +376,24 @@
     <string name="welcome_connection_setup_description">OwnTracks-ek zure kokapen-datuak zuk (edo zuk fidagarritzat duzun norbaitek) duzun zerbitzari batera bidaltzen ditu, zure datuen kontrola zuk izan dezazun.\n\nZiurtatu zure zerbitzariaren konexio-xehetasunak ezagutzen dituzula: HTTPS edo MQTT bidez atzi daitekeen, eta saioa hasteko kredentzialak.\n\nOngietorri-atal hau amaitutakoan, aplikazioa zerbitzariaren xehetasunekin konfiguratu beharko duzu, Hobespenak→Konexioa atalean.\n\nXehetasun gehiagorako, begiratu OwnTracks liburuxka.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Ireki liburuxka</string>
     <string name="welcome_connection_setup_title">Konfiguratu konexio bat</string>
-    <string name="welcome_description">Urrats hauek OwnTracks erabiltzen hasten lagunduko dizute</string>
+    <string name="welcome_description">Urrats hauek Trailkeep erabiltzen hasten lagunduko dizute</string>
     <string name="welcome_finish_open_preferences_button_label">Ireki hobespenak</string>
     <string name="welcome_heading">Ongi etorri</string>
     <string name="welcome_background_location_permission_request">Eskatu atzeko planoko baimena</string>
     <string name="welcome_location_permission_title">Kokapen-baimenak</string>
-    <string name="welcome_location_permission_description">Zure uneko kokapena jaso eta zure OwnTracks amaiera-puntura bidaltzeko, OwnTracks-ek zure baimena behar du gailuaren kokapena atzitzeko.\n\nBaimen hau Egoera orritik berrikus dezakezu.\n\nAtzeko planoko kokapen-baimenak kokapen-datuen maiztasuna eta fidagarritasuna hobe ditzake, zure gailuaren eta konfigurazioaren arabera.</string>
+    <string name="welcome_location_permission_description">Zure uneko kokapena jaso eta zure Trailkeep amaiera-puntura bidaltzeko, Trailkeep-ek zure baimena behar du gailuaren kokapena atzitzeko.\n\nBaimen hau Egoera orritik berrikus dezakezu.\n\nAtzeko planoko kokapen-baimenak kokapen-datuen maiztasuna eta fidagarritasuna hobe ditzake, zure gailuaren eta konfigurazioaren arabera.</string>
     <string name="welcome_location_permission_granted">Kokapen-baimenak emanda</string>
     <string name="welcome_location_permission_request">Eskatu baimena</string>
     <string name="welcome_notification_permission_title">Jakinarazpen-baimenak</string>
-    <string name="welcome_notification_permission_description">Guztiz funtzionatzeko, OwnTracks-ek zure baimena behar du jakinarazpen batzuk erakusteko.\n\nJakinarazpen iraunkor bat erakutsiko da kokapenaren jarraipena eta konexioa aktibo mantentzeko, eta kontaktuak bide-puntuen artean mugitzen direnean jakinarazpenak gaitzea ere aukera dezakezu.</string>
+    <string name="welcome_notification_permission_description">Guztiz funtzionatzeko, Trailkeep-ek zure baimena behar du jakinarazpen batzuk erakusteko.\n\nJakinarazpen iraunkor bat erakutsiko da kokapenaren jarraipena eta konexioa aktibo mantentzeko, eta kontaktuak bide-puntuen artean mugitzen direnean jakinarazpenak gaitzea ere aukera dezakezu.</string>
     <string name="welcome_notification_permission_granted">Jakinarazpen-baimenak emanda</string>
     <string name="welcome_notification_permission_request">Eskatu baimena</string>
-    <string name="welcome_play_description">OwnTracks-ek Google Play Services behar du</string>
+    <string name="welcome_play_description">Trailkeep-ek Google Play Services behar du</string>
     <string name="welcome_play_heading">Google Play Services</string>
     <string name="waypointMigrationErrorNotificationTitle">Errorea bide-puntuak migratzean</string>
     <string name="waypointMigrationErrorNotificationText">Errore bat gertatu da bide-puntuak migratzean. Baliteke batzuk migratu ez izana; begiratu erregistroak eta gehitu berriro.</string>
     <string name="welcomeFixIssue">Konpondu</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Osagai batzuk ezin izan dira behar bezala hasieratu, eta, beraz, baliteke OwnTracks-ek ondo ez funtzionatzea. Baliteke aplikazioa berriro instalatu edo erabiltzaile-datuak garbitu behar izatea.\n\nBegiratu erregistroak xehetasun gehiagorako.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Osagai batzuk ezin izan dira behar bezala hasieratu, eta, beraz, baliteke Trailkeep-ek ondo ez funtzionatzea. Baliteke aplikazioa berriro instalatu edo erabiltzaile-datuak garbitu behar izatea.\n\nBegiratu erregistroak xehetasun gehiagorako.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Ireki aplikazioaren ezarpenak</string>
     <string name="workmanagerInitializationErrorDialogTitle">Hasieratze-errorea</string>
     <string name="navigation_drawer_open">Ireki nabigazio-panela</string>

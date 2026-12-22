@@ -14,7 +14,7 @@
     <color name="tk_on_alert">#FFFFFF</color>
     <color name="sos_scrim">#B3000000</color>
     <color name="tk_warn">#8A5300</color>
-    <color name="ic_launcher_background">#3F72B5</color>
+    <color name="ic_launcher_background">#B0207A</color><!-- Trailkeep overprint magenta -->
     <color name="log_debug_tag_color">#616161</color>
     <color name="log_error_tag_color">#b00020</color>
     <color name="log_info_tag_color">#1b7a2f</color>

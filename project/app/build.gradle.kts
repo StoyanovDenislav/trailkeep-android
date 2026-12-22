@@ -21,7 +21,7 @@ val googleMapsAPIKey =
 
 val gmsImplementation: Configuration by configurations.creating
 
-val versionNameValue = "2.6.0"
+val versionNameValue = "0.1.0" // Trailkeep's own version (OwnTracks base: 2.6.0)
 
 fun generateVersionCode(versionName: String): Int {
   val parts = versionName.split(".")
@@ -79,7 +79,8 @@ android {
   namespace = "org.owntracks.android"
 
   defaultConfig {
-    applicationId = "org.owntracks.android"
+    // Trailkeep's own ID, so it installs next to OwnTracks; code packages stay org.owntracks.android
+    applicationId = "io.github.stoyanovdenislav.trailkeep"
     minSdk = 24
     targetSdk = 36
 
@@ -115,9 +116,9 @@ android {
   if (!System.getenv("KEYSTORE_PASSPHRASE").isNullOrBlank()) {
     signingConfigs {
       register("release") {
-        keyAlias = "upload"
+        keyAlias = System.getenv("KEY_ALIAS") ?: "trailkeep"
         keyPassword = System.getenv("KEYSTORE_PASSPHRASE")
-        storeFile = file("../owntracks.release.keystore.jks")
+        storeFile = file(System.getenv("KEYSTORE_FILE") ?: "../trailkeep.release.keystore.jks")
         storePassword = System.getenv("KEYSTORE_PASSPHRASE")
         enableV1Signing = true
         enableV2Signing = true

@@ -15,18 +15,18 @@
     <string name="accept">Αποδοχή</string>
     <string name="addWaypoint">Προσθήκη σημείου</string>
     <string name="aLocation">μια περιοχή</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Αν θέλετε το OwnTracks να συλλέγει δεδομένα τοποθεσίας ακόμα και όταν εκτελείται στο παρασκήνιο, χρειάζεται μια επιπλέον άδεια ώστε το OwnTracks να λαμβάνει την τοποθεσία «Συνεχώς».</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Αν θέλετε το Trailkeep να συλλέγει δεδομένα τοποθεσίας ακόμα και όταν εκτελείται στο παρασκήνιο, χρειάζεται μια επιπλέον άδεια ώστε το Trailkeep να λαμβάνει την τοποθεσία «Συνεχώς».</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Άδεια τοποθεσίας στο παρασκήνιο</string>
-    <string name="backgroundLocationRestrictionNotificationText">Αυτή η έκδοση Android δεν επιτρέπει στο OwnTracks να λαμβάνει τοποθεσίες όταν ξεκινά στο παρασκήνιο, μέχρι να ανοίξει η εφαρμογή. Πατήστε αυτή την ειδοποίηση για να ανοίξετε την εφαρμογή και να ξεκινήσει η παρακολούθηση τοποθεσίας.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Αυτή η έκδοση Android δεν επιτρέπει στο Trailkeep να λαμβάνει τοποθεσίες όταν ξεκινά στο παρασκήνιο, μέχρι να ανοίξει η εφαρμογή. Πατήστε αυτή την ειδοποίηση για να ανοίξετε την εφαρμογή και να ξεκινήσει η παρακολούθηση τοποθεσίας.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Η παρακολούθηση τοποθεσίας τέθηκε σε παύση</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Ρυθμίσεις βελτιστοποίησης μπαταρίας</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Η εξαίρεση του OwnTracks από τη βελτιστοποίηση μπαταρίας μπορεί να το βοηθήσει να παρακολουθεί την τοποθεσία πιο αξιόπιστα και να διατηρεί την επικοινωνία με τον διακομιστή.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Η εξαίρεση του Trailkeep από τη βελτιστοποίηση μπαταρίας μπορεί να το βοηθήσει να παρακολουθεί την τοποθεσία πιο αξιόπιστα και να διατηρεί την επικοινωνία με τον διακομιστή.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Βελτιστοποίηση μπαταρίας</string>
     <string name="cancel">Ακύρωση</string>
     <string name="navigateUp">Πλοήγηση προς τα πάνω</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Άνοιγμα ρυθμίσεων</string>
-    <string name="certificateMigrationRequiredNotificationText">Το OwnTracks χρησιμοποιεί πλέον πιστοποιητικά TLS από τον χώρο αποθήκευσης πιστοποιητικών της συσκευής.\n\nΑν χρησιμοποιούσατε δική σας CA ή πιστοποιητικά πελάτη TLS, προσθέστε τα στον χώρο αποθήκευσης πιστοποιητικών της συσκευής.</string>
+    <string name="certificateMigrationRequiredNotificationText">Το Trailkeep χρησιμοποιεί πλέον πιστοποιητικά TLS από τον χώρο αποθήκευσης πιστοποιητικών της συσκευής.\n\nΑν χρησιμοποιούσατε δική σας CA ή πιστοποιητικά πελάτη TLS, προσθέστε τα στον χώρο αποθήκευσης πιστοποιητικών της συσκευής.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Απαιτείται μεταφορά πιστοποιητικών</string>
     <string name="clear_log">Διαγραφή</string>
     <string name="logViewerClearMessage">Θα αφαιρεθούν επίσης από όποια αρχεία καταγραφής κοινοποιήσετε στη συνέχεια.</string>
@@ -70,20 +70,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Διαγραφή</string>
     <string name="deleteWaypointTitle">Διαγραφή σημείου</string>
     <string name="description">Περιγραφή</string>
-    <string name="deviceLocationDisabledDialogMessage">Οι υπηρεσίες τοποθεσίας αυτής της συσκευής είναι απενεργοποιημένες, οπότε το OwnTracks δεν μπορεί να παρακολουθεί την τρέχουσα τοποθεσία σας.\n\nΓια να το επιτρέψετε, ενεργοποιήστε την Τοποθεσία στις ρυθμίσεις της συσκευής.</string>
+    <string name="deviceLocationDisabledDialogMessage">Οι υπηρεσίες τοποθεσίας αυτής της συσκευής είναι απενεργοποιημένες, οπότε το Trailkeep δεν μπορεί να παρακολουθεί την τρέχουσα τοποθεσία σας.\n\nΓια να το επιτρέψετε, ενεργοποιήστε την Τοποθεσία στις ρυθμίσεις της συσκευής.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Ρυθμίσεις τοποθεσίας</string>
     <string name="deviceLocationDisabledDialogTitle">Η τοποθεσία της συσκευής είναι απενεργοποιημένη</string>
     <string name="DISCONNECTED">Αποσυνδέθηκε</string>
     <string name="divider">Διαχωριστικό</string>
     <string name="done_heading">Τέλος</string>
-    <string name="enjoy_description">Επιλέξτε Προτιμήσεις από το μενού (ή χρησιμοποιήστε τον παρακάτω σύνδεσμο) και ρυθμίστε το OwnTracks για τον διακομιστή σας πριν το χρησιμοποιήσετε</string>
+    <string name="enjoy_description">Επιλέξτε Προτιμήσεις από το μενού (ή χρησιμοποιήστε τον παρακάτω σύνδεσμο) και ρυθμίστε το Trailkeep για τον διακομιστή σας πριν το χρησιμοποιήσετε</string>
     <string name="ERROR">Σφάλμα</string>
     <string name="ERROR_CONFIGURATION">Ελλιπής διαμόρφωση</string>
     <string name="errorPreferencesImportFailed">Η εισαγωγή απέτυχε: %s</string>
     <string name="events">Συμβάντα</string>
     <string name="exportConfiguration">Εξαγωγή</string>
     <string name="exportLogFilePrompt">Εξαγωγή αρχείου καταγραφής</string>
-    <string name="exportLogFileSubject">Αρχείο καταγραφής OwnTracks</string>
+    <string name="exportLogFileSubject">Αρχείο καταγραφής Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Δημοσίευση σημείων</string>
     <string name="fixProblemLabel">Διόρθωση</string>
     <string name="geocoderDisabled">Η υπηρεσία γεωκωδικοποίησης είναι απενεργοποιημένη</string>
@@ -94,7 +94,7 @@
     <string name="geocoderRateLimited">Η υπηρεσία γεωκωδικοποίησης έφτασε το όριο αιτημάτων. Νέα προσπάθεια μετά τις %s</string>
     <string name="geocoderUnavailable">Η υπηρεσία γεωκωδικοποίησης δεν είναι προσωρινά διαθέσιμη</string>
     <string name="icon_description_done">Τέλος</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Προειδοποίηση</string>
     <string name="IDLE">Αδρανές</string>
     <string name="importConfig">Εισαγωγή</string>
@@ -117,7 +117,7 @@
         <item quantity="other">%d ρυθμίσεις χωρίς αλλαγή</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Δεν δόθηκε άδεια τοποθεσίας</string>
-    <string name="locationPermissionRequestDialogMessage">Για να παρακολουθείται η τρέχουσα τοποθεσία σας, δώστε στο OwnTracks άδεια τοποθεσίας.</string>
+    <string name="locationPermissionRequestDialogMessage">Για να παρακολουθείται η τρέχουσα τοποθεσία σας, δώστε στο Trailkeep άδεια τοποθεσίας.</string>
     <string name="locationPermissionRequestDialogTitle">Αίτημα άδειας τοποθεσίας</string>
     <string name="logViewerActivityTitle">Αρχεία καταγραφής</string>
     <string name="longitude">Γεωγραφικό μήκος</string>
@@ -165,9 +165,9 @@
     <string name="play_services_now_available">Οι υπηρεσίες Google Play είναι πλέον διαθέσιμες</string>
     <string name="play_services_update_required">Απαιτείται ενημέρωση των υπηρεσιών Google Play</string>
     <string name="preferencesAdvanced">Για προχωρημένους</string>
-    <string name="preferencesAdvancedAutostartWarning">Αυτή η έκδοση Android δεν επιτρέπει στο OwnTracks να λαμβάνει τοποθεσίες όταν ξεκινά αυτόματα με την εκκίνηση της συσκευής, μέχρι να ανοίξει η εφαρμογή.</string>
+    <string name="preferencesAdvancedAutostartWarning">Αυτή η έκδοση Android δεν επιτρέπει στο Trailkeep να λαμβάνει τοποθεσίες όταν ξεκινά αυτόματα με την εκκίνηση της συσκευής, μέχρι να ανοίξει η εφαρμογή.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Πολιτική απορρήτου OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Για να χρησιμοποιηθεί η γεωκωδικοποίηση OpenCage, το OwnTracks θα στέλνει κάθε τοποθεσία που επεξεργάζεται στην OpenCage μέσω κρυπτογραφημένης σύνδεσης TLS.\n\nΗ πολιτική απορρήτου της OpenCage βρίσκεται <a href="https://opencagedata.com/api#privacy">στον ιστότοπό της</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Για να χρησιμοποιηθεί η γεωκωδικοποίηση OpenCage, το Trailkeep θα στέλνει κάθε τοποθεσία που επεξεργάζεται στην OpenCage μέσω κρυπτογραφημένης σύνδεσης TLS.\n\nΗ πολιτική απορρήτου της OpenCage βρίσκεται <a href="https://opencagedata.com/api#privacy">στον ιστότοπό της</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Πολιτική απορρήτου OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Αποδοχή</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Ακύρωση</string>
@@ -352,7 +352,7 @@
     <string name="statusLocationPermissionsFineBackground">Ακριβής (διαθέσιμη στο παρασκήνιο)</string>
     <string name="statusLocationPermissionsUnknown">Άγνωστο</string>
     <string name="statusLocationPermissionsPromptTitle">Τοποθεσία στο παρασκήνιο</string>
-    <string name="statusLocationPermissionsPromptText">Αν θέλετε να παρακολουθείται αυτόματα η τοποθεσία στο παρασκήνιο, μπορείτε να ενεργοποιήσετε την άδεια τοποθεσίας στο παρασκήνιο δίνοντας στο OwnTracks πρόσβαση στην τοποθεσία σας «Συνεχώς».</string>
+    <string name="statusLocationPermissionsPromptText">Αν θέλετε να παρακολουθείται αυτόματα η τοποθεσία στο παρασκήνιο, μπορείτε να ενεργοποιήσετε την άδεια τοποθεσίας στο παρασκήνιο δίνοντας στο Trailkeep πρόσβαση στην τοποθεσία σας «Συνεχώς».</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Ρυθμίσεις εφαρμογής</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Ακύρωση</string>
     <string name="title_activity_about">Πληροφορίες</string>
@@ -376,24 +376,24 @@
     <string name="welcome_connection_setup_description">Το OwnTracks λειτουργεί στέλνοντας τα δεδομένα τοποθεσίας σας σε έναν διακομιστή που ανήκει σε εσάς (ή σε κάποιον που εμπιστεύεστε), ώστε να έχετε τον έλεγχο των δεδομένων σας.\n\nΒεβαιωθείτε ότι γνωρίζετε τα στοιχεία σύνδεσης του διακομιστή σας, αν είναι προσβάσιμος μέσω HTTPS ή MQTT, καθώς και τα στοιχεία σύνδεσης.\n\nΜόλις ολοκληρώσετε αυτή την ενότητα καλωσορίσματος, θα χρειαστεί να ρυθμίσετε την εφαρμογή με τα στοιχεία του διακομιστή, στις Προτιμήσεις→Σύνδεση.\n\nΓια περισσότερες λεπτομέρειες, δείτε το εγχειρίδιο του OwnTracks.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Άνοιγμα εγχειριδίου</string>
     <string name="welcome_connection_setup_title">Ρύθμιση σύνδεσης</string>
-    <string name="welcome_description">Τα παρακάτω βήματα θα σας βοηθήσουν να ξεκινήσετε με το OwnTracks</string>
+    <string name="welcome_description">Τα παρακάτω βήματα θα σας βοηθήσουν να ξεκινήσετε με το Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Άνοιγμα προτιμήσεων</string>
     <string name="welcome_heading">Καλώς ήρθατε</string>
     <string name="welcome_background_location_permission_request">Αίτημα άδειας παρασκηνίου</string>
     <string name="welcome_location_permission_title">Άδειες τοποθεσίας</string>
-    <string name="welcome_location_permission_description">Για να λαμβάνει την τρέχουσα τοποθεσία σας και να τη στέλνει στο τελικό σημείο σας, το OwnTracks χρειάζεται την άδειά σας για πρόσβαση στην τοποθεσία της συσκευής.\n\nΜπορείτε να ελέγξετε αυτή την άδεια από τη σελίδα Κατάσταση.\n\nΗ άδεια τοποθεσίας στο παρασκήνιο μπορεί να βελτιώσει τη συχνότητα και την αξιοπιστία των δεδομένων τοποθεσίας, ανάλογα με τη συσκευή και τη διαμόρφωσή σας.</string>
+    <string name="welcome_location_permission_description">Για να λαμβάνει την τρέχουσα τοποθεσία σας και να τη στέλνει στο τελικό σημείο σας, το Trailkeep χρειάζεται την άδειά σας για πρόσβαση στην τοποθεσία της συσκευής.\n\nΜπορείτε να ελέγξετε αυτή την άδεια από τη σελίδα Κατάσταση.\n\nΗ άδεια τοποθεσίας στο παρασκήνιο μπορεί να βελτιώσει τη συχνότητα και την αξιοπιστία των δεδομένων τοποθεσίας, ανάλογα με τη συσκευή και τη διαμόρφωσή σας.</string>
     <string name="welcome_location_permission_granted">Δόθηκαν οι άδειες τοποθεσίας</string>
     <string name="welcome_location_permission_request">Αίτημα άδειας</string>
     <string name="welcome_notification_permission_title">Άδειες ειδοποιήσεων</string>
-    <string name="welcome_notification_permission_description">Για να λειτουργεί πλήρως, το OwnTracks χρειάζεται την άδειά σας για να εμφανίζει ορισμένες ειδοποιήσεις.\n\nΘα εμφανίζεται μια μόνιμη ειδοποίηση ώστε να παραμένουν ενεργές η παρακολούθηση τοποθεσίας και η σύνδεση. Μπορείτε επίσης να ενεργοποιήσετε ειδοποιήσεις όταν επαφές μετακινούνται μεταξύ σημείων.</string>
+    <string name="welcome_notification_permission_description">Για να λειτουργεί πλήρως, το Trailkeep χρειάζεται την άδειά σας για να εμφανίζει ορισμένες ειδοποιήσεις.\n\nΘα εμφανίζεται μια μόνιμη ειδοποίηση ώστε να παραμένουν ενεργές η παρακολούθηση τοποθεσίας και η σύνδεση. Μπορείτε επίσης να ενεργοποιήσετε ειδοποιήσεις όταν επαφές μετακινούνται μεταξύ σημείων.</string>
     <string name="welcome_notification_permission_granted">Δόθηκαν οι άδειες ειδοποιήσεων</string>
     <string name="welcome_notification_permission_request">Αίτημα άδειας</string>
-    <string name="welcome_play_description">Το OwnTracks απαιτεί τις υπηρεσίες Google Play</string>
+    <string name="welcome_play_description">Το Trailkeep απαιτεί τις υπηρεσίες Google Play</string>
     <string name="welcome_play_heading">Υπηρεσίες Google Play</string>
     <string name="waypointMigrationErrorNotificationTitle">Σφάλμα μεταφοράς σημείων</string>
     <string name="waypointMigrationErrorNotificationText">Παρουσιάστηκε σφάλμα κατά τη μεταφορά των σημείων. Ορισμένα ίσως δεν μεταφέρθηκαν, οπότε ελέγξτε τα αρχεία καταγραφής και προσθέστε τα ξανά.</string>
     <string name="welcomeFixIssue">Διόρθωση</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Ορισμένα στοιχεία δεν προετοιμάστηκαν σωστά, οπότε το OwnTracks ίσως δεν λειτουργεί σωστά. Ίσως χρειαστεί να εγκαταστήσετε ξανά την εφαρμογή ή να διαγράψετε τα δεδομένα χρήστη.\n\nΔείτε τα αρχεία καταγραφής για περισσότερες λεπτομέρειες.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Ορισμένα στοιχεία δεν προετοιμάστηκαν σωστά, οπότε το Trailkeep ίσως δεν λειτουργεί σωστά. Ίσως χρειαστεί να εγκαταστήσετε ξανά την εφαρμογή ή να διαγράψετε τα δεδομένα χρήστη.\n\nΔείτε τα αρχεία καταγραφής για περισσότερες λεπτομέρειες.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Άνοιγμα ρυθμίσεων εφαρμογής</string>
     <string name="workmanagerInitializationErrorDialogTitle">Σφάλμα προετοιμασίας</string>
     <string name="navigation_drawer_open">Άνοιγμα συρταριού πλοήγησης</string>

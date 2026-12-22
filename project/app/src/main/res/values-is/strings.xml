@@ -15,18 +15,18 @@
     <string name="accept">Samþykkja</string>
     <string name="addWaypoint">Bæta við leiðarpunkti</string>
     <string name="aLocation">svæði</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Ef þú vilt að OwnTracks safni staðsetningargögnum líka þegar forritið keyrir í bakgrunni þarf viðbótarheimild sem leyfir OwnTracks að taka við staðsetningu „alltaf“.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Ef þú vilt að Trailkeep safni staðsetningargögnum líka þegar forritið keyrir í bakgrunni þarf viðbótarheimild sem leyfir Trailkeep að taka við staðsetningu „alltaf“.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Heimild fyrir staðsetningu í bakgrunni</string>
-    <string name="backgroundLocationRestrictionNotificationText">Þessi útgáfa af Android kemur í veg fyrir að OwnTracks taki við staðsetningu þegar forritið er ræst í bakgrunni, þar til það er opnað. Ýttu á þessa tilkynningu til að opna forritið og hefja staðsetningarrakningu.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Þessi útgáfa af Android kemur í veg fyrir að Trailkeep taki við staðsetningu þegar forritið er ræst í bakgrunni, þar til það er opnað. Ýttu á þessa tilkynningu til að opna forritið og hefja staðsetningarrakningu.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Staðsetningarrakning í hléi</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Stillingar rafhlöðusparnaðar</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Ef OwnTracks er undanskilið rafhlöðusparnaði getur það rakið staðsetningu og haldið sambandi við þjóninn á áreiðanlegri hátt.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Ef Trailkeep er undanskilið rafhlöðusparnaði getur það rakið staðsetningu og haldið sambandi við þjóninn á áreiðanlegri hátt.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Rafhlöðusparnaður</string>
     <string name="cancel">Hætta við</string>
     <string name="navigateUp">Fara upp</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Opna stillingar</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks notar nú TLS-skilríki úr skilríkjageymslu tækisins.\n\nEf þú notaðir sérsniðið CA eða TLS-biðlaraskilríki skaltu bæta þeim við skilríkjageymslu tækisins.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep notar nú TLS-skilríki úr skilríkjageymslu tækisins.\n\nEf þú notaðir sérsniðið CA eða TLS-biðlaraskilríki skaltu bæta þeim við skilríkjageymslu tækisins.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Flutningur skilríkja nauðsynlegur</string>
     <string name="clear_log">Hreinsa</string>
     <string name="logViewerClearMessage">Þetta fjarlægir þær líka úr annálum sem þú deilir síðar.</string>
@@ -70,20 +70,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Eyða</string>
     <string name="deleteWaypointTitle">Eyða leiðarpunkti</string>
     <string name="description">Lýsing</string>
-    <string name="deviceLocationDisabledDialogMessage">Slökkt er á staðsetningarþjónustu í þessu tæki, svo OwnTracks getur ekki rakið staðsetningu þína.\nKveiktu á Staðsetningu í stillingum tækisins til að leyfa þetta.</string>
+    <string name="deviceLocationDisabledDialogMessage">Slökkt er á staðsetningarþjónustu í þessu tæki, svo Trailkeep getur ekki rakið staðsetningu þína.\nKveiktu á Staðsetningu í stillingum tækisins til að leyfa þetta.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Staðsetningarstillingar</string>
     <string name="deviceLocationDisabledDialogTitle">Slökkt á staðsetningu tækis</string>
     <string name="DISCONNECTED">Ótengt</string>
     <string name="divider">Skilrúm</string>
     <string name="done_heading">Lokið</string>
-    <string name="enjoy_description">Veldu Stillingar í valmyndinni (eða notaðu tengilinn hér fyrir neðan) og stilltu OwnTracks fyrir þjóninn þinn áður en þú notar forritið</string>
+    <string name="enjoy_description">Veldu Stillingar í valmyndinni (eða notaðu tengilinn hér fyrir neðan) og stilltu Trailkeep fyrir þjóninn þinn áður en þú notar forritið</string>
     <string name="ERROR">Villa</string>
     <string name="ERROR_CONFIGURATION">Stillingar ófullgerðar</string>
     <string name="errorPreferencesImportFailed">Innflutningur mistókst: %s</string>
     <string name="events">Atburðir</string>
     <string name="exportConfiguration">Flytja út</string>
     <string name="exportLogFilePrompt">Flytja út annálsskrá</string>
-    <string name="exportLogFileSubject">Annálsskrá OwnTracks</string>
+    <string name="exportLogFileSubject">Annálsskrá Trailkeep</string>
     <string name="exportWaypointsToEndpoint">Birta leiðarpunkta</string>
     <string name="fixProblemLabel">Laga</string>
     <string name="geocoderDisabled">Slökkt er á staðfangaþjónustu</string>
@@ -94,7 +94,7 @@
     <string name="geocoderRateLimited">Staðfangaþjónustan hefur verið takmörkuð. Reyni ekki aftur fyrr en %s</string>
     <string name="geocoderUnavailable">Staðfangaþjónustan er ekki tiltæk í augnablikinu</string>
     <string name="icon_description_done">Lokið</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Viðvörun</string>
     <string name="IDLE">Aðgerðalaust</string>
     <string name="importConfig">Flytja inn</string>
@@ -117,7 +117,7 @@
         <item quantity="other">%d stillingar óbreyttar</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Staðsetningarheimild ekki veitt</string>
-    <string name="locationPermissionRequestDialogMessage">Veittu OwnTracks staðsetningarheimild til að rekja staðsetningu þína.</string>
+    <string name="locationPermissionRequestDialogMessage">Veittu Trailkeep staðsetningarheimild til að rekja staðsetningu þína.</string>
     <string name="locationPermissionRequestDialogTitle">Beiðni um staðsetningarheimild</string>
     <string name="logViewerActivityTitle">Annálar</string>
     <string name="longitude">Lengdargráða</string>
@@ -165,9 +165,9 @@
     <string name="play_services_now_available">Google Play-þjónusta er nú tiltæk</string>
     <string name="play_services_update_required">Uppfæra þarf Google Play-þjónustu</string>
     <string name="preferencesAdvanced">Ítarlegt</string>
-    <string name="preferencesAdvancedAutostartWarning">Þessi útgáfa af Android kemur í veg fyrir að OwnTracks taki við staðsetningu þegar forritið ræsist sjálfkrafa við ræsingu tækisins, þar til forritið er opnað.</string>
+    <string name="preferencesAdvancedAutostartWarning">Þessi útgáfa af Android kemur í veg fyrir að Trailkeep taki við staðsetningu þegar forritið ræsist sjálfkrafa við ræsingu tækisins, þar til forritið er opnað.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">Persónuverndarstefna OpenCage</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Til að nota staðfangaþjónustu OpenCage sendir OwnTracks hverja staðsetningu sem það vinnur úr til OpenCage um TLS-dulkóðaða tengingu.\n\nPersónuverndarstefnu OpenCage má finna <a href="https://opencagedata.com/api#privacy">á vefsvæði þeirra</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Til að nota staðfangaþjónustu OpenCage sendir Trailkeep hverja staðsetningu sem það vinnur úr til OpenCage um TLS-dulkóðaða tengingu.\n\nPersónuverndarstefnu OpenCage má finna <a href="https://opencagedata.com/api#privacy">á vefsvæði þeirra</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">Persónuverndarstefna OpenCage</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Samþykkja</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Hætta við</string>
@@ -352,7 +352,7 @@
     <string name="statusLocationPermissionsFineBackground">Nákvæm (tiltæk í bakgrunni)</string>
     <string name="statusLocationPermissionsUnknown">Óþekkt</string>
     <string name="statusLocationPermissionsPromptTitle">Staðsetning í bakgrunni</string>
-    <string name="statusLocationPermissionsPromptText">Ef þú vilt rekja staðsetningu sjálfkrafa í bakgrunni getur þú kveikt á staðsetningarheimild í bakgrunni með því að veita OwnTracks aðgang að staðsetningu þinni „alltaf“.</string>
+    <string name="statusLocationPermissionsPromptText">Ef þú vilt rekja staðsetningu sjálfkrafa í bakgrunni getur þú kveikt á staðsetningarheimild í bakgrunni með því að veita Trailkeep aðgang að staðsetningu þinni „alltaf“.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Stillingar forrits</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Hætta við</string>
     <string name="title_activity_about">Um forritið</string>
@@ -376,24 +376,24 @@
     <string name="welcome_connection_setup_description">OwnTracks sendir staðsetningargögnin þín á þjón sem þú (eða einhver sem þú treystir) átt, svo þú hafir áfram stjórn á gögnunum þínum.\nGakktu úr skugga um að þú þekkir tengiupplýsingar þjónsins, hvort hægt sé að ná í hann um HTTPS eða MQTT og allar innskráningarupplýsingar.\nÞegar þú hefur lokið þessum móttökuhluta þarftu að stilla forritið með upplýsingum um þjóninn undir Stillingar → Tenging.\nNánari upplýsingar eru í OwnTracks-handbókinni.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Opna handbók</string>
     <string name="welcome_connection_setup_title">Setja upp tengingu</string>
-    <string name="welcome_description">Eftirfarandi skref hjálpa þér að byrja með OwnTracks</string>
+    <string name="welcome_description">Eftirfarandi skref hjálpa þér að byrja með Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Opna stillingar</string>
     <string name="welcome_heading">Velkomin(n)</string>
     <string name="welcome_background_location_permission_request">Biðja um heimild í bakgrunni</string>
     <string name="welcome_location_permission_title">Staðsetningarheimildir</string>
-    <string name="welcome_location_permission_description">Til að fá núverandi staðsetningu þína og senda hana á OwnTracks-endapunktinn þinn þarf OwnTracks heimild til að nota staðsetningu tækisins.\nÞú getur skoðað þessa heimild á Stöðu-síðunni.\nHeimild fyrir staðsetningu í bakgrunni getur bætt tíðni og áreiðanleika staðsetningargagna, eftir tæki og stillingum.</string>
+    <string name="welcome_location_permission_description">Til að fá núverandi staðsetningu þína og senda hana á Trailkeep-endapunktinn þinn þarf Trailkeep heimild til að nota staðsetningu tækisins.\nÞú getur skoðað þessa heimild á Stöðu-síðunni.\nHeimild fyrir staðsetningu í bakgrunni getur bætt tíðni og áreiðanleika staðsetningargagna, eftir tæki og stillingum.</string>
     <string name="welcome_location_permission_granted">Staðsetningarheimildir veittar</string>
     <string name="welcome_location_permission_request">Biðja um heimild</string>
     <string name="welcome_notification_permission_title">Heimildir fyrir tilkynningum</string>
-    <string name="welcome_notification_permission_description">Til að virka að fullu þarf OwnTracks heimild til að birta sumar tilkynningar.\nVaranleg tilkynning birtist til að halda staðsetningarrakningu og tengingu gangandi, og þú getur líka valið að fá tilkynningar þegar tengiliðir fara milli leiðarpunkta.</string>
+    <string name="welcome_notification_permission_description">Til að virka að fullu þarf Trailkeep heimild til að birta sumar tilkynningar.\nVaranleg tilkynning birtist til að halda staðsetningarrakningu og tengingu gangandi, og þú getur líka valið að fá tilkynningar þegar tengiliðir fara milli leiðarpunkta.</string>
     <string name="welcome_notification_permission_granted">Heimildir fyrir tilkynningum veittar</string>
     <string name="welcome_notification_permission_request">Biðja um heimild</string>
-    <string name="welcome_play_description">OwnTracks krefst Google Play-þjónustu</string>
+    <string name="welcome_play_description">Trailkeep krefst Google Play-þjónustu</string>
     <string name="welcome_play_heading">Google Play-þjónusta</string>
     <string name="waypointMigrationErrorNotificationTitle">Villa við flutning leiðarpunkta</string>
     <string name="waypointMigrationErrorNotificationText">Villa kom upp við flutning leiðarpunkta. Sumir hafa hugsanlega ekki verið fluttir, svo skoðaðu annálana og bættu þeim við aftur.</string>
     <string name="welcomeFixIssue">Laga</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Sumir íhlutir ræstust ekki rétt, svo OwnTracks virkar hugsanlega ekki sem skyldi. Það gæti þurft að setja forritið upp aftur eða hreinsa notandagögnin.\nSkoðaðu annálana til að fá nánari upplýsingar.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Sumir íhlutir ræstust ekki rétt, svo Trailkeep virkar hugsanlega ekki sem skyldi. Það gæti þurft að setja forritið upp aftur eða hreinsa notandagögnin.\nSkoðaðu annálana til að fá nánari upplýsingar.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Opna stillingar forrits</string>
     <string name="workmanagerInitializationErrorDialogTitle">Villa í ræsingu</string>
     <string name="navigation_drawer_open">Opna leiðsagnarvalmynd</string>

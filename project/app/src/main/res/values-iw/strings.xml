@@ -15,14 +15,14 @@
     <string name="accept">"קבל"</string>
     <string name="addWaypoint">"הוסף נקודת ציון"</string>
     <string name="aLocation">"איזור"</string>
-    <string name="app_name">"OwnTracks"</string>
-    <string name="backgroundLocationRestrictionNotificationText">"גרסה זו של אנדרואיד מגבילה את OwnTracks מלקבל מיקומים בעת הפעלתו ברקע עד לפתיחת האפליקציה. לחץ על הודעה זו כדי לפתוח את האפליקציה ולהתחיל לעקוב אחר מיקום."</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationRestrictionNotificationText">"גרסה זו של אנדרואיד מגבילה את Trailkeep מלקבל מיקומים בעת הפעלתו ברקע עד לפתיחת האפליקציה. לחץ על הודעה זו כדי לפתוח את האפליקציה ולהתחיל לעקוב אחר מיקום."</string>
     <string name="backgroundLocationRestrictionNotificationTitle">"מעקב אחר מיקום מושהה"</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">"הגדרות אופטימיזציה של הסוללה"</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">"רישום ברשימת המורשת של OwnTracks מאופטימיזציה של סוללה עשוי לעזור לו לעקוב בצורה מהימנה יותר אחר מיקומים ולשמור על קשר עם השרת."</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">"רישום ברשימת המורשת של Trailkeep מאופטימיזציה של סוללה עשוי לעזור לו לעקוב בצורה מהימנה יותר אחר מיקומים ולשמור על קשר עם השרת."</string>
     <string name="batteryOptimizationWhitelistDialogTitle">"אופטימיזצית סוללה"</string>
     <string name="cancel">"ביטול"</string>
-    <string name="certificateMigrationRequiredNotificationText">"OwnTracks משתמש כעת באישורי TLS ממאגר אישורי המכשיר.\n\nאם השתמשת ב-CA מותאם אישית או באישורי לקוח TLS, הוסף אותם למאגר אישורי המכשיר."</string>
+    <string name="certificateMigrationRequiredNotificationText">"Trailkeep משתמש כעת באישורי TLS ממאגר אישורי המכשיר.\n\nאם השתמשת ב-CA מותאם אישית או באישורי לקוח TLS, הוסף אותם למאגר אישורי המכשיר."</string>
     <string name="certificateMigrationRequiredNotificationTitle">"נדרשת העברת אישורים"</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">"פתח את ההגדרות"</string>
     <string name="clear_log">"נקה"</string>
@@ -53,20 +53,20 @@
     <string name="contactsListPlaceholder">"לא נמצאו אנשי קשר"</string>
     <string name="currentLocationButtonLabel">"מיקום נוכחי"</string>
     <string name="description">"תיאור"</string>
-    <string name="deviceLocationDisabledDialogMessage">"שירותי המיקום במכשיר זה מושבתים כעת, כך ש- OwnTracks אינו יכול לעקוב אחר המיקום הנוכחי שלך. כדי לאפשר זאת, אנא הפעל את המיקום בהגדרות המכשיר."</string>
+    <string name="deviceLocationDisabledDialogMessage">"שירותי המיקום במכשיר זה מושבתים כעת, כך ש- Trailkeep אינו יכול לעקוב אחר המיקום הנוכחי שלך. כדי לאפשר זאת, אנא הפעל את המיקום בהגדרות המכשיר."</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">"הגדרות מיקום"</string>
     <string name="deviceLocationDisabledDialogTitle">"מיקום המכשיר מושבת"</string>
     <string name="DISCONNECTED">"מנותק"</string>
     <string name="divider">"מחלק"</string>
     <string name="done_heading">"סיום"</string>
-    <string name="enjoy_description">"בחר העדפות מהתפריט (או השתמש בקישור למטה) והגדר את OwnTracks עבור השרת שלך לפני השימוש בו"</string>
+    <string name="enjoy_description">"בחר העדפות מהתפריט (או השתמש בקישור למטה) והגדר את Trailkeep עבור השרת שלך לפני השימוש בו"</string>
     <string name="ERROR">"שגיאה"</string>
     <string name="ERROR_CONFIGURATION">"התצורה לא הושלמה"</string>
     <string name="errorPreferencesImportFailed">"יבוא נכשל: %s"</string>
     <string name="events">"אירועים"</string>
     <string name="exportConfiguration">"יצא"</string>
     <string name="exportLogFilePrompt">"ייצוא קובץ יומן"</string>
-    <string name="exportLogFileSubject">"קובץ יומן OwnTracks"</string>
+    <string name="exportLogFileSubject">"קובץ יומן Trailkeep"</string>
     <string name="exportWaypointsToEndpoint">"פרסם נקודות ציון"</string>
     <string name="fixProblemLabel">"תקן"</string>
     <string name="geocoderDisabled">"שירות גיאקודר מושבת"</string>
@@ -77,7 +77,7 @@
     <string name="geocoderRateLimited">"שירות גיאקודר הוגבל בתעריף. לא מנסה שוב עד %s"</string>
     <string name="geocoderUnavailable">"שירות גיאקודר אינו זמין באופן זמני"</string>
     <string name="icon_description_done">"סיום"</string>
-    <string name="icon_description_owntracks">"OwnTracks"</string>
+    <string name="icon_description_owntracks">"Trailkeep"</string>
     <string name="icon_description_warning">"אזהרה"</string>
     <string name="IDLE">"ממתין"</string>
     <string name="importConfig">"יבוא"</string>
@@ -87,7 +87,7 @@
     <string name="loadActivitySelectAFile">"בחר קובץ"</string>
     <string name="locationPermissionNotGrantedNotification">"הרשאת מיקום לא ניתנה
 "</string>
-    <string name="locationPermissionRequestDialogMessage">"כדי לעקוב אחר המיקום הנוכחי שלך, אנא הענק הרשאות מיקום ל- OwnTracks."</string>
+    <string name="locationPermissionRequestDialogMessage">"כדי לעקוב אחר המיקום הנוכחי שלך, אנא הענק הרשאות מיקום ל- Trailkeep."</string>
     <string name="locationPermissionRequestDialogTitle">"בקשה להרשאת מיקום"</string>
     <string name="logViewerActivityTitle">"לוגים"</string>
     <string name="longitude">"קו אורך"</string>
@@ -133,7 +133,7 @@
     <string name="play_services_now_available">"שירותי Google Play זמינים כעת"</string>
     <string name="play_services_update_required">"נדרש עדכון של שירותי Google Play"</string>
     <string name="preferencesAdvanced">"מתקדם"</string>
-    <string name="preferencesAdvancedAutostartWarning">"גרסה זו של אנדרואיד מגבילה את OwnTracks מלקבל מיקומים כאשר היא מופעלת אוטומטית באתחול המכשיר עד לפתיחת האפליקציה."</string>
+    <string name="preferencesAdvancedAutostartWarning">"גרסה זו של אנדרואיד מגבילה את Trailkeep מלקבל מיקומים כאשר היא מופעלת אוטומטית באתחול המכשיר עד לפתיחת האפליקציה."</string>
     <string name="preferencesAutostart">"התחל אוטומטית"</string>
     <string name="preferencesAutostartSummary">"התחל אוטומטית בעת אתחול מכשיר"</string>
     <string name="preferencesBrokerPassword">"סיסמא"</string>
@@ -273,7 +273,7 @@
     <string name="statusLocationPermissionsPromptPositiveButton">"הגדרות אפליקציה"</string>
 
     <!-- Fuzzy -->
-    <string name="statusLocationPermissionsPromptText">"אם ברצונך לעקוב אוטומטית אחר מיקומים בעת הפעלה מחדש של המכשיר, תוכל להפעיל הרשאות מיקום ברקע על ידי הענקת גישה ל- OwnTracks למיקום שלך \"כל הזמן\"."</string>
+    <string name="statusLocationPermissionsPromptText">"אם ברצונך לעקוב אוטומטית אחר מיקומים בעת הפעלה מחדש של המכשיר, תוכל להפעיל הרשאות מיקום ברקע על ידי הענקת גישה ל- Trailkeep למיקום שלך \"כל הזמן\"."</string>
     <string name="statusLocationPermissionsPromptTitle">"מיקום ברקע"</string>
     <string name="statusLocationPermissionsUnknown">"לא ידוע"</string>
     <string name="title_activity_about">"אודות"</string>
@@ -299,12 +299,12 @@
     <string name="welcome_connection_setup_description">"OwnTracks פועלת על ידי שליחת נתוני המיקום שלך לשרת שבבעלותך (או מישהו שאתה סומך עליו), מוודא שאתה נשאר בשליטה על הנתונים שלך. ודא שאתה יודע את פרטי החיבור של השרת שלך, בין אם הוא נגיש באמצעות HTTPS או MQTT וכל אישורי כניסה. לאחר שתשלים את קטע הפתיחה הזה, תצטרך להגדיר את היישום עם פרטי השרת, הזמינים בהעדפות -&gt; חיבור. לפרטים נוספים, עיין בחוברת OwnTracks."</string>
     <string name="welcome_connection_setup_learn_more_button_label">"פתח את המדריך"</string>
     <string name="welcome_connection_setup_title">"הגדר חיבור"</string>
-    <string name="welcome_description">"השלבים הבאים יעזרו לך להתחיל עם OwnTracks"</string>
+    <string name="welcome_description">"השלבים הבאים יעזרו לך להתחיל עם Trailkeep"</string>
     <string name="welcome_finish_open_preferences_button_label">"פתח את העדפות"</string>
     <string name="welcome_heading">"ברוך הבא"</string>
 
     <!-- Fuzzy -->
-    <string name="welcome_location_permission_description">"על מנת לקבל את המיקום הנוכחי שלך כדי לשלוח לנקודת הקצה של OwnTracks, OwnTracks זקוקה להרשאתך כדי לגשת למיקום המכשיר שלך.
+    <string name="welcome_location_permission_description">"על מנת לקבל את המיקום הנוכחי שלך כדי לשלוח לנקודת הקצה של Trailkeep, Trailkeep זקוקה להרשאתך כדי לגשת למיקום המכשיר שלך.
 
 אתה יכול לעיין בהרשאה זו ולבקש הרשאות מיקום נוספות (ברקע) במידת הצורך מדף הסטטוס."</string>
     <string name="welcome_location_permission_granted">"ניתנו הרשאות מיקום"</string>
@@ -312,13 +312,13 @@
     <!-- Fuzzy -->
     <string name="welcome_location_permission_request">"בקשה"</string>
     <string name="welcome_location_permission_title">"הרשאות מיקום"</string>
-    <string name="welcome_notification_permission_description">"כדי לתפקד באופן מלא, OwnTracks זקוק לרשותך כדי להציג כמה התראות. הודעה קבועה תוצג על מנת לשמור על מעקב המיקום והחיבור בחיים, ותוכלו גם לבחור לאפשר התראות לאנשי קשר העוברים בין נקודות ציון."</string>
+    <string name="welcome_notification_permission_description">"כדי לתפקד באופן מלא, Trailkeep זקוק לרשותך כדי להציג כמה התראות. הודעה קבועה תוצג על מנת לשמור על מעקב המיקום והחיבור בחיים, ותוכלו גם לבחור לאפשר התראות לאנשי קשר העוברים בין נקודות ציון."</string>
     <string name="welcome_notification_permission_granted">"ניתנו הרשאות הודעה"</string>
     <string name="welcome_notification_permission_title">"הרשאות הודעה"</string>
-    <string name="welcome_play_description">"OwnTracks דורש שירותי Google Play"</string>
+    <string name="welcome_play_description">"Trailkeep דורש שירותי Google Play"</string>
     <string name="welcome_play_heading">"שירותי Google Play"</string>
     <string name="welcomeFixIssue">"תיקון"</string>
-    <string name="workmanagerInitializationErrorDialogMessage">"חלק מהרכיבים לא הצליחו לאתחל כראוי, כך ש- OwnTracks עשוי שלא לפעול כראוי. ייתכן שיהיה צורך להתקין מחדש את היישום או לנקות את נתוני המשתמש.
+    <string name="workmanagerInitializationErrorDialogMessage">"חלק מהרכיבים לא הצליחו לאתחל כראוי, כך ש- Trailkeep עשוי שלא לפעול כראוי. ייתכן שיהיה צורך להתקין מחדש את היישום או לנקות את נתוני המשתמש.
 
 אנא בדוק את היומנים לפרטים נוספים."</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">"פתח את הגדרות האפליקציה"</string>

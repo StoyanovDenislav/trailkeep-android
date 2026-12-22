@@ -16,18 +16,18 @@
     <string name="accept">Pieņemt</string>
     <string name="addWaypoint">Pievienot punktu</string>
     <string name="aLocation">reģions</string>
-    <string name="app_name">OwnTracks</string>
-    <string name="backgroundLocationPermissionRequestDialogText">Ja vēlaties, lai OwnTracks vāktu atrašanās vietas datus arī tad, kad tā darbojas fonā, nepieciešama papildu atļauja, kas ļauj OwnTracks saņemt atrašanās vietu „vienmēr”.</string>
+    <string name="app_name">Trailkeep</string>
+    <string name="backgroundLocationPermissionRequestDialogText">Ja vēlaties, lai Trailkeep vāktu atrašanās vietas datus arī tad, kad tā darbojas fonā, nepieciešama papildu atļauja, kas ļauj Trailkeep saņemt atrašanās vietu „vienmēr”.</string>
     <string name="backgroundLocationPermissionRequestDialogTitle">Atrašanās vietas atļauja fonā</string>
-    <string name="backgroundLocationRestrictionNotificationText">Šī Android versija neļauj OwnTracks saņemt atrašanās vietu, ja tā palaista fonā, līdz lietotne tiek atvērta. Pieskarieties šim paziņojumam, lai atvērtu lietotni un sāktu atrašanās vietas izsekošanu.</string>
+    <string name="backgroundLocationRestrictionNotificationText">Šī Android versija neļauj Trailkeep saņemt atrašanās vietu, ja tā palaista fonā, līdz lietotne tiek atvērta. Pieskarieties šim paziņojumam, lai atvērtu lietotni un sāktu atrašanās vietas izsekošanu.</string>
     <string name="backgroundLocationRestrictionNotificationTitle">Atrašanās vietas izsekošana apturēta</string>
     <string name="batteryOptimizationWhitelistDialogButtonLabel">Akumulatora optimizācijas iestatījumi</string>
-    <string name="batteryOptimizationWhitelistDialogMessage">Ja OwnTracks tiek izslēgta no akumulatora optimizācijas, tā var uzticamāk izsekot atrašanās vietu un uzturēt savienojumu ar serveri.</string>
+    <string name="batteryOptimizationWhitelistDialogMessage">Ja Trailkeep tiek izslēgta no akumulatora optimizācijas, tā var uzticamāk izsekot atrašanās vietu un uzturēt savienojumu ar serveri.</string>
     <string name="batteryOptimizationWhitelistDialogTitle">Akumulatora optimizācija</string>
     <string name="cancel">Atcelt</string>
     <string name="navigateUp">Pārvietoties augšup</string>
     <string name="certificateMigrationRequiredOpenSettingsAction">Atvērt iestatījumus</string>
-    <string name="certificateMigrationRequiredNotificationText">OwnTracks tagad izmanto TLS sertifikātus no ierīces sertifikātu krātuves.\n\nJa izmantojāt pielāgotu CA vai TLS klienta sertifikātus, lūdzu, pievienojiet tos ierīces sertifikātu krātuvei.</string>
+    <string name="certificateMigrationRequiredNotificationText">Trailkeep tagad izmanto TLS sertifikātus no ierīces sertifikātu krātuves.\n\nJa izmantojāt pielāgotu CA vai TLS klienta sertifikātus, lūdzu, pievienojiet tos ierīces sertifikātu krātuvei.</string>
     <string name="certificateMigrationRequiredNotificationTitle">Nepieciešama sertifikātu migrācija</string>
     <string name="clear_log">Notīrīt</string>
     <string name="logViewerClearMessage">Tie tiks noņemti arī no žurnāliem, ko kopīgosiet pēc tam.</string>
@@ -71,20 +71,20 @@
     <string name="deleteWaypointConfirmationButtonLabel">Dzēst</string>
     <string name="deleteWaypointTitle">Dzēst punktu</string>
     <string name="description">Apraksts</string>
-    <string name="deviceLocationDisabledDialogMessage">Atrašanās vietas pakalpojumi šajā ierīcē pašlaik ir izslēgti, tāpēc OwnTracks nevar noteikt jūsu pašreizējo atrašanās vietu.\n\nLai to atļautu, lūdzu, ieslēdziet atrašanās vietu ierīces iestatījumos.</string>
+    <string name="deviceLocationDisabledDialogMessage">Atrašanās vietas pakalpojumi šajā ierīcē pašlaik ir izslēgti, tāpēc Trailkeep nevar noteikt jūsu pašreizējo atrašanās vietu.\n\nLai to atļautu, lūdzu, ieslēdziet atrašanās vietu ierīces iestatījumos.</string>
     <string name="deviceLocationDisabledDialogPositiveButtonLabel">Atrašanās vietas iestatījumi</string>
     <string name="deviceLocationDisabledDialogTitle">Ierīces atrašanās vieta izslēgta</string>
     <string name="DISCONNECTED">Atvienots</string>
     <string name="divider">Atdalītājs</string>
     <string name="done_heading">Gatavs</string>
-    <string name="enjoy_description">Pirms lietošanas izvēlnē atveriet iestatījumus (vai izmantojiet saiti zemāk) un konfigurējiet OwnTracks savam serverim</string>
+    <string name="enjoy_description">Pirms lietošanas izvēlnē atveriet iestatījumus (vai izmantojiet saiti zemāk) un konfigurējiet Trailkeep savam serverim</string>
     <string name="ERROR">Kļūda</string>
     <string name="ERROR_CONFIGURATION">Konfigurācija nav pabeigta</string>
     <string name="errorPreferencesImportFailed">Importēšana neizdevās: %s</string>
     <string name="events">Notikumi</string>
     <string name="exportConfiguration">Eksportēt</string>
     <string name="exportLogFilePrompt">Eksportēt žurnāla failu</string>
-    <string name="exportLogFileSubject">OwnTracks žurnāla fails</string>
+    <string name="exportLogFileSubject">Trailkeep žurnāla fails</string>
     <string name="exportWaypointsToEndpoint">Publicēt punktus</string>
     <string name="fixProblemLabel">Labot</string>
     <string name="geocoderDisabled">Ģeokodēšanas pakalpojums ir izslēgts</string>
@@ -95,7 +95,7 @@
     <string name="geocoderRateLimited">Ģeokodēšanas pakalpojumam sasniegts pieprasījumu ierobežojums. Atkārtots mēģinājums ne agrāk kā %s</string>
     <string name="geocoderUnavailable">Ģeokodēšanas pakalpojums īslaicīgi nav pieejams</string>
     <string name="icon_description_done">Gatavs</string>
-    <string name="icon_description_owntracks">OwnTracks</string>
+    <string name="icon_description_owntracks">Trailkeep</string>
     <string name="icon_description_warning">Brīdinājums</string>
     <string name="IDLE">Dīkstāvē</string>
     <string name="importConfig">Importēt</string>
@@ -119,7 +119,7 @@
         <item quantity="other">%d iestatījumi nav mainīti</item>
     </plurals>
     <string name="locationPermissionNotGrantedNotification">Atrašanās vietas atļauja nav piešķirta</string>
-    <string name="locationPermissionRequestDialogMessage">Lai noteiktu jūsu pašreizējo atrašanās vietu, lūdzu, piešķiriet OwnTracks atrašanās vietas atļaujas.</string>
+    <string name="locationPermissionRequestDialogMessage">Lai noteiktu jūsu pašreizējo atrašanās vietu, lūdzu, piešķiriet Trailkeep atrašanās vietas atļaujas.</string>
     <string name="locationPermissionRequestDialogTitle">Atrašanās vietas atļaujas pieprasījums</string>
     <string name="logViewerActivityTitle">Žurnāli</string>
     <string name="longitude">Garums</string>
@@ -168,9 +168,9 @@
     <string name="play_services_now_available">Google Play pakalpojumi tagad ir pieejami</string>
     <string name="play_services_update_required">Nepieciešams atjaunināt Google Play pakalpojumus</string>
     <string name="preferencesAdvanced">Papildu</string>
-    <string name="preferencesAdvancedAutostartWarning">Šī Android versija neļauj OwnTracks saņemt atrašanās vietu, ja tā palaista automātiski ierīces ieslēgšanas laikā, līdz lietotne tiek atvērta.</string>
+    <string name="preferencesAdvancedAutostartWarning">Šī Android versija neļauj Trailkeep saņemt atrašanās vietu, ja tā palaista automātiski ierīces ieslēgšanas laikā, līdz lietotne tiek atvērta.</string>
     <string name="preferencesAdvancedOpencagePrivacy"><a href="%s">OpenCage privātuma politika</a></string>
-    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Lai izmantotu OpenCage ģeokodētāju, OwnTracks sūtīs uz OpenCage katru apstrādāto atrašanās vietu, izmantojot ar TLS šifrētu savienojumu.\n\nOpenCage privātuma politika ir pieejama <a href="https://opencagedata.com/api#privacy">viņu tīmekļa vietnē</a>.</string>
+    <string name="preferencesAdvancedOpencagePrivacyDialogMessage">Lai izmantotu OpenCage ģeokodētāju, Trailkeep sūtīs uz OpenCage katru apstrādāto atrašanās vietu, izmantojot ar TLS šifrētu savienojumu.\n\nOpenCage privātuma politika ir pieejama <a href="https://opencagedata.com/api#privacy">viņu tīmekļa vietnē</a>.</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogTitle">OpenCage privātuma politika</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogAccept">Pieņemt</string>
     <string name="preferencesAdvancedOpencagePrivacyDialogCancel">Atcelt</string>
@@ -355,7 +355,7 @@
     <string name="statusLocationPermissionsFineBackground">Precīza (pieejama fonā)</string>
     <string name="statusLocationPermissionsUnknown">Nezināma</string>
     <string name="statusLocationPermissionsPromptTitle">Atrašanās vieta fonā</string>
-    <string name="statusLocationPermissionsPromptText">Ja vēlaties automātiski izsekot atrašanās vietu fonā, varat ieslēgt fona atrašanās vietas atļauju, piešķirot OwnTracks piekļuvi jūsu atrašanās vietai „vienmēr”.</string>
+    <string name="statusLocationPermissionsPromptText">Ja vēlaties automātiski izsekot atrašanās vietu fonā, varat ieslēgt fona atrašanās vietas atļauju, piešķirot Trailkeep piekļuvi jūsu atrašanās vietai „vienmēr”.</string>
     <string name="statusLocationPermissionsPromptPositiveButton">Lietotnes iestatījumi</string>
     <string name="statusLocationPermissionsPromptNegativeButton">Atcelt</string>
     <string name="title_activity_about">Par lietotni</string>
@@ -379,24 +379,24 @@
     <string name="welcome_connection_setup_description">OwnTracks darbojas, sūtot jūsu atrašanās vietas datus uz serveri, kas pieder jums (vai kādam, kam uzticaties), lai jūs saglabātu kontroli pār saviem datiem.\n\nPārliecinieties, ka zināt sava servera savienojuma informāciju, vai tas ir pieejams caur HTTPS vai MQTT, un visus pieteikšanās datus.\n\nPēc šīs sveiciena sadaļas lietotnē būs jānorāda servera informācija, kas pieejama sadaļā Iestatījumi → Savienojums.\n\nSīkāka informācija ir OwnTracks rokasgrāmatā.</string>
     <string name="welcome_connection_setup_learn_more_button_label">Atvērt rokasgrāmatu</string>
     <string name="welcome_connection_setup_title">Savienojuma iestatīšana</string>
-    <string name="welcome_description">Šie soļi palīdzēs jums sākt lietot OwnTracks</string>
+    <string name="welcome_description">Šie soļi palīdzēs jums sākt lietot Trailkeep</string>
     <string name="welcome_finish_open_preferences_button_label">Atvērt iestatījumus</string>
     <string name="welcome_heading">Laipni lūdzam</string>
     <string name="welcome_background_location_permission_request">Pieprasīt fona atļauju</string>
     <string name="welcome_location_permission_title">Atrašanās vietas atļaujas</string>
-    <string name="welcome_location_permission_description">Lai saņemtu jūsu pašreizējo atrašanās vietu un nosūtītu to uz jūsu OwnTracks galapunktu, OwnTracks nepieciešama jūsu atļauja piekļūt ierīces atrašanās vietai.\n\nŠo atļauju varat pārskatīt lapā Statuss.\n\nFona atrašanās vietas atļauja var uzlabot atrašanās vietas datu biežumu un uzticamību atkarībā no jūsu ierīces un konfigurācijas.</string>
+    <string name="welcome_location_permission_description">Lai saņemtu jūsu pašreizējo atrašanās vietu un nosūtītu to uz jūsu Trailkeep galapunktu, Trailkeep nepieciešama jūsu atļauja piekļūt ierīces atrašanās vietai.\n\nŠo atļauju varat pārskatīt lapā Statuss.\n\nFona atrašanās vietas atļauja var uzlabot atrašanās vietas datu biežumu un uzticamību atkarībā no jūsu ierīces un konfigurācijas.</string>
     <string name="welcome_location_permission_granted">Atrašanās vietas atļaujas piešķirtas</string>
     <string name="welcome_location_permission_request">Pieprasīt atļauju</string>
     <string name="welcome_notification_permission_title">Paziņojumu atļaujas</string>
-    <string name="welcome_notification_permission_description">Lai pilnvērtīgi darbotos, OwnTracks nepieciešama jūsu atļauja rādīt dažus paziņojumus.\n\nTiks rādīts pastāvīgs paziņojums, lai uzturētu atrašanās vietas izsekošanu un savienojumu, un varat arī ieslēgt paziņojumus par kontaktiem, kas šķērso punktus.</string>
+    <string name="welcome_notification_permission_description">Lai pilnvērtīgi darbotos, Trailkeep nepieciešama jūsu atļauja rādīt dažus paziņojumus.\n\nTiks rādīts pastāvīgs paziņojums, lai uzturētu atrašanās vietas izsekošanu un savienojumu, un varat arī ieslēgt paziņojumus par kontaktiem, kas šķērso punktus.</string>
     <string name="welcome_notification_permission_granted">Paziņojumu atļaujas piešķirtas</string>
     <string name="welcome_notification_permission_request">Pieprasīt atļauju</string>
-    <string name="welcome_play_description">OwnTracks nepieciešami Google Play pakalpojumi</string>
+    <string name="welcome_play_description">Trailkeep nepieciešami Google Play pakalpojumi</string>
     <string name="welcome_play_heading">Google Play pakalpojumi</string>
     <string name="waypointMigrationErrorNotificationTitle">Kļūda, migrējot punktus</string>
     <string name="waypointMigrationErrorNotificationText">Migrējot punktus, radās kļūda. Daži punkti, iespējams, netika migrēti, tāpēc pārbaudiet žurnālus un pievienojiet tos vēlreiz.</string>
     <string name="welcomeFixIssue">Labot</string>
-    <string name="workmanagerInitializationErrorDialogMessage">Dažus komponentus neizdevās pareizi inicializēt, tāpēc OwnTracks var nedarboties pareizi. Iespējams, lietotne jāpārinstalē vai jānotīra lietotāja dati.\n\nSīkāka informācija ir žurnālos.</string>
+    <string name="workmanagerInitializationErrorDialogMessage">Dažus komponentus neizdevās pareizi inicializēt, tāpēc Trailkeep var nedarboties pareizi. Iespējams, lietotne jāpārinstalē vai jānotīra lietotāja dati.\n\nSīkāka informācija ir žurnālos.</string>
     <string name="workmanagerInitializationErrorDialogOpenSettingsLabel">Atvērt lietotnes iestatījumus</string>
     <string name="workmanagerInitializationErrorDialogTitle">Inicializācijas kļūda</string>
     <string name="navigation_drawer_open">Atvērt navigācijas paneli</string>
