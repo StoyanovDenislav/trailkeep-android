@@ -14,11 +14,12 @@ AutoName: Trailkeep
 
 RepoType: git
 Repo: https://github.com/StoyanovDenislav/trailkeep-android.git
+Binaries: https://github.com/StoyanovDenislav/trailkeep-android/releases/download/v%v/Trailkeep-%v.apk
 
 Builds:
   - versionName: 0.1.2
     versionCode: 400102000
-    commit: v0.1.2
+    commit: 3b8141a32f403e319c73e4feaf7c20bbf160d9b2
     subdir: project/app
     sudo:
       - apt-get update
@@ -29,6 +30,8 @@ Builds:
       - sed -i -e 's/storage.*"/jitpack.io"/' ../build.gradle.kts
       - sed -i -e '/versionCode/s/packageVersionCode/$$VERCODE$$/' build.gradle.kts
       - sed -i -e '/foojay/d' ../settings.gradle.kts
+
+AllowedAPKSigningKeys: 099981959f507866fc8d28e4bb1cf5e261bbcc1d7b76c6d3151793b4bd8169d6
 
 AutoUpdateMode: Version v%v
 UpdateCheckMode: HTTP
