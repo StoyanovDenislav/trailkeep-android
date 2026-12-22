@@ -21,7 +21,7 @@ val googleMapsAPIKey =
 
 val gmsImplementation: Configuration by configurations.creating
 
-val versionNameValue = "0.1.0" // Trailkeep's own version (OwnTracks base: 2.6.0)
+val versionNameValue = "0.1.1" // Trailkeep's own version (OwnTracks base: 2.6.0)
 
 fun generateVersionCode(versionName: String): Int {
   val parts = versionName.split(".")
@@ -112,6 +112,13 @@ android {
   }
 
   androidResources { generateLocaleConfig = true }
+
+  // No "Dependency metadata" signing block: it's encrypted for Google Play only, and F-Droid and
+  // IzzyOnDroid reject APKs that carry it
+  dependenciesInfo {
+    includeInApk = false
+    includeInBundle = false
+  }
 
   if (!System.getenv("KEYSTORE_PASSPHRASE").isNullOrBlank()) {
     signingConfigs {

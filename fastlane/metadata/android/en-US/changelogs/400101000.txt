@@ -1,0 +1,1 @@
+Removes Google's encrypted "dependency metadata" block from the APK, which F-Droid and IzzyOnDroid don't accept. No other changes since 0.1.0.
