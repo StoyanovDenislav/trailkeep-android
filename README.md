@@ -33,6 +33,22 @@ Trailkeep is provided as is, without warranty of any kind. It is not medically o
   `09:99:81:95:9F:50:78:66:FC:8D:28:E4:BB:1C:F5:E2:61:BB:CC:1D:7B:76:C6:D3:15:17:93:B4:BD:81:69:D6`
 - **Making a release:** see [fdroid/RELEASING.md](fdroid/RELEASING.md).
 
+## Help test Trailkeep
+
+Trailkeep is new, and its safety features need testing on as many different phones as possible. Reports that something **works** are as valuable as bug reports.
+
+1. **Install it:** download the APK from [Releases](https://github.com/StoyanovDenislav/trailkeep-android/releases), or add this repository to **Obtainium** to get updates automatically.
+2. **Get a server:** run your own with Docker (see [trailkeep-server](https://github.com/StoyanovDenislav/trailkeep-server)), or join a friend's.
+3. **Try things:** setup by QR, groups and invites, the map and status lines, battery use over a day, and the safety features.
+4. **Report what you find:** [open an issue](https://github.com/StoyanovDenislav/trailkeep-android/issues/new/choose). There's a template for bugs and one for SOS, crash and fall tests. Please leave out your location, server address and passwords.
+
+**Testing SOS safely:**
+- Use the admin panel's **Test SOS**. It's marked TEST everywhere, and it plays the same alarm.
+- Or warn the people in your group before you send a real SOS.
+- **Never test crash detection while driving.** Trailkeep is not certified and must not be relied on in an emergency.
+
+The phones we most want reports from are Samsung, Xiaomi, OnePlus and others with aggressive battery saving, plus GrapheneOS and phones without Google services.
+
 ## Hosting and name
 
 **We do not host any Trailkeep instances.** Trailkeep is self-hosted: you run your own server. Anyone offering you a Trailkeep server or account is not us. If that ever changes, we will announce it in the `trailkeep-server` README first. Trailkeep™ is this project's name: please give modified versions their own name.

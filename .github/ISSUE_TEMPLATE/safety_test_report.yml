@@ -1,0 +1,74 @@
+name: SOS / crash / fall test report
+description: Tell us how SOS alerts, crash detection or fall detection behaved on your phone (works or not, both help)
+labels: [safety-test]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These features need testing on many different phones. Reports that say "it worked" are just as useful as bug reports.
+
+        **Test safely:** use the admin panel's *Test SOS* (marked TEST everywhere), or warn the people in your group before sending a real SOS. Never test crash detection while driving. The app is not certified and must not be relied on in an emergency.
+  - type: dropdown
+    id: feature
+    attributes:
+      label: What did you test?
+      multiple: true
+      options:
+        - Sending an SOS (button, tile or app-icon shortcut)
+        - Receiving a friend's SOS / admin test SOS
+        - Crash detection
+        - Fall detection (running/cycling)
+        - Fall detection at home
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Did it work?
+      options:
+        - Yes, as expected
+        - Partly (see below)
+        - No
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: How quickly did the alert arrive? Was the phone locked, on silent, in battery saver? Did the alarm sound and show over the lock screen?
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 15
+    validations:
+      required: true
+  - type: dropdown
+    id: rom
+    attributes:
+      label: System
+      options:
+        - Stock Android with Google services
+        - Stock Android without Google services (removed/disabled)
+        - GrapheneOS
+        - LineageOS / other custom ROM
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: battery
+    attributes:
+      label: Is Trailkeep exempt from battery optimisation?
+      options:
+        - "Yes"
+        - "No"
+        - Don't know
+  - type: input
+    id: version
+    attributes:
+      label: Trailkeep version
+      placeholder: "0.1.2"
+    validations:
+      required: true

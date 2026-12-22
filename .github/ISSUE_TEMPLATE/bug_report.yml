@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in Trailkeep doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Trailkeep. Please don't post your location, server address, usernames or passwords.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. See …
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Galaxy A15, Android 14 (One UI 6.1)
+    validations:
+      required: true
+  - type: dropdown
+    id: rom
+    attributes:
+      label: System
+      options:
+        - Stock Android with Google services
+        - Stock Android without Google services (removed/disabled)
+        - GrapheneOS
+        - LineageOS / other custom ROM
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Trailkeep version
+      description: Menu → About, or the release you installed.
+      placeholder: "0.1.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: Server
+      options:
+        - Trailkeep server (Docker)
+        - Trailkeep server (built from source)
+        - OwnTracks recorder
+        - Other / not set up yet
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Menu → Status → Logs. Remove coordinates and anything personal before pasting.
+      render: text

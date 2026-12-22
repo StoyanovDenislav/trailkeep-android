@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Server problems (Docker, setup, web app)
+    url: https://github.com/StoyanovDenislav/trailkeep-server/issues
+    about: Problems with the Trailkeep server or web app go to the server repository.
