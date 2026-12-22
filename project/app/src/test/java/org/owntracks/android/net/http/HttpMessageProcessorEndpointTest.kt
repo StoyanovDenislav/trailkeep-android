@@ -320,6 +320,31 @@ class HttpMessageProcessorEndpointTest {
       }
 
   @Test
+  fun `Given a received MessageLocation with the server's topic, the contact is that person's device`() =
+      runTest {
+        val endpoint =
+            HttpMessageProcessorEndpoint(
+                messageProcessor,
+                parser,
+                testPreferences,
+                application,
+                endpointStateRepo,
+                mock {},
+                this,
+                StandardTestDispatcher(),
+            )
+        // Two friends with the same initials stay apart, and the account name is readable (own-SOS check)
+        val mila = MessageLocation().apply { trackerId = "MP"; visibleTopic = "owntracks/mila/phone" }
+        val max = MessageLocation().apply { trackerId = "MP"; visibleTopic = "owntracks/max/pixel" }
+        endpoint.onMessageReceived(mila)
+        endpoint.onMessageReceived(max)
+        assertEquals("owntracks/mila/phone", mila.getContactId())
+        assertEquals("owntracks/max/pixel", max.getContactId())
+        assertEquals(null, HttpMessageProcessorEndpoint.realTopic("owntracks/mila"))
+        assertEquals(null, HttpMessageProcessorEndpoint.realTopic(""))
+      }
+
+  @Test
   fun `Given a received MessageCmd, when processing the message, then it is parsed with the correct topic`() =
       runTest {
         val httpMessageProcessorEndpoint =

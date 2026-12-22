@@ -279,6 +279,14 @@
         </service>
 
         <activity
+            android:name=".ui.sos.FriendSosActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Owntracks" />
+
+        <activity
             android:name=".ui.sos.CrashAlertActivity"
             android:excludeFromRecents="true"
             android:exported="false"

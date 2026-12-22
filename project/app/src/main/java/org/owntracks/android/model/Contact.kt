@@ -70,6 +70,7 @@ class Contact(id: String) : BaseObservable() {
     inregions = messageLocation.inregions ?: emptyList()
     // Every location sent during an SOS carries sos=true, so its absence means none is active
     sosReason = if (messageLocation.sos == true) messageLocation.sosReason ?: "manual" else null
+    sosTest = messageLocation.sosTest
     return true
   }
 
@@ -131,6 +132,10 @@ class Contact(id: String) : BaseObservable() {
   @get:Bindable
   val sos: Boolean
     get() = sosReason != null
+
+  /** Id of an admin's test SOS, see FriendSosNotifier. Never makes [sos] true. */
+  var sosTest: Long? = null
+    private set
 
   @get:Bindable
   var geocodedLocation: String? = null

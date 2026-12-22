@@ -39,6 +39,14 @@ const val NOTIFICATION_CHANNEL_SOS = "sos_alerts"
 const val NOTIFICATION_CHANNEL_CRASH_CHECK = "crash_check"
 private const val NOTIFICATION_ID_FRIEND_SOS = 3
 private const val NOTIFICATION_ID_CRASH_CHECK = 4
+private const val NOTIFICATION_TAG_TEST_SOS = "trailkeep-test-sos"
+
+/**
+ * The admin's test SOS to announce, or null. The server marks only our own location with "sosTest"
+ * and never touches "sos", so a test can't look like a real SOS ([Contact.sos]) anywhere.
+ */
+internal fun testSosToAnnounce(contact: Contact, lastAnnounced: Long?): Long? =
+    contact.sosTest?.takeIf { it != lastAnnounced }
 
 private fun Context.canPostNotifications() =
     (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
@@ -208,8 +216,10 @@ class FriendSosNotifier
 constructor(
     @param:ApplicationContext private val context: Context,
     private val preferences: Preferences,
+    private val alarm: FriendSosAlarm,
 ) {
   private val inSos = mutableSetOf<String>()
+  private var lastTestSos: Long? = null
 
   // shortcut: SOS state per friend lives in memory, so a friend still in SOS is announced again
   // after the app restarts or contacts are reloaded; persist the set if that proves noisy.
@@ -225,10 +235,20 @@ constructor(
   }
 
   private fun check(contact: Contact) {
-    if (contact.id == preferences.pubTopicLocations) return // our own location coming back
+    testSosToAnnounce(contact, lastTestSos)?.let {
+      lastTestSos = it
+      val title = context.getString(R.string.testSosTitle)
+      val body = context.getString(R.string.testSosBody)
+      // The same loud alarm and lock-screen alert as a real SOS (the point of the test), marked TEST
+      alarm.start(FriendSosAlarm.Alert(title, body, null, test = true))
+      notify(NOTIFICATION_TAG_TEST_SOS, null, title, body, urgent = true)
+    }
+    // Never alarm for our own SOS coming back, or for another phone on the same account: the person
+    // in danger must not have their phone blare (kidnapping). Matched by account, not by device name,
+    // which can differ between phone and server.
+    if (isOwnLocation(contact.id, preferences.username, preferences.pubTopicLocations)) return
     if (contact.sos && inSos.add(contact.id)) {
-      notify(
-          contact,
+      val title =
           context.getString(
               when (contact.sosReason) {
                 SosReason.CRASH.value -> R.string.friendSosTitleCrash
@@ -236,25 +256,51 @@ constructor(
                 else -> R.string.friendSosTitle
               },
               contact.displayName,
-          ),
-          context.getString(R.string.friendSosBody),
-          urgent = true,
-      )
+          )
+      val body = context.getString(R.string.friendSosBody)
+      alarm.start(FriendSosAlarm.Alert(title, body, contact.id, test = false))
+      notify(contact.id, contact.id, title, body, urgent = true)
     } else if (!contact.sos && inSos.remove(contact.id)) {
-      notify(contact, context.getString(R.string.friendSafeTitle, contact.displayName), null, false)
+      alarm.stop(contact.id)
+      notify(
+          contact.id,
+          contact.id,
+          context.getString(R.string.friendSafeTitle, contact.displayName),
+          null,
+          false,
+      )
     }
   }
 
   @SuppressLint("MissingPermission") // checked by canPostNotifications
-  private fun notify(contact: Contact, title: String, text: String?, urgent: Boolean) {
+  private fun notify(
+      tag: String,
+      contactId: String?,
+      title: String,
+      text: String?,
+      urgent: Boolean,
+      fullScreen: Boolean = urgent,
+  ) {
+    if (urgent) {
+      try {
+        context.startActivity(alertIntent())
+      } catch (e: Exception) {
+        Timber.w(e, "Could not open the SOS alert directly; the notification's full-screen intent will")
+      }
+    }
     if (!context.canPostNotifications()) return
+    val alertScreen =
+        PendingIntent.getActivity(context, tag.hashCode() + 1, alertIntent(), BackgroundService.UPDATE_CURRENT_INTENT_FLAGS)
     val open =
         PendingIntent.getActivity(
             context,
-            contact.id.hashCode(),
+            tag.hashCode(),
             Intent(context, MapActivity::class.java)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                .putExtra("_args", bundleOf(MapActivity.BUNDLE_KEY_CONTACT_ID to contact.id)),
+                .apply {
+                  if (contactId != null)
+                      putExtra("_args", bundleOf(MapActivity.BUNDLE_KEY_CONTACT_ID to contactId))
+                },
             BackgroundService.UPDATE_CURRENT_INTENT_FLAGS,
         )
     NotificationCompat.Builder(context, NOTIFICATION_CHANNEL_SOS)
@@ -269,7 +315,8 @@ constructor(
             setColor(context.getColor(R.color.tk_alert))
             setPriority(NotificationCompat.PRIORITY_MAX)
             setCategory(NotificationCompat.CATEGORY_ALARM)
-            if (context.canUseFullScreenIntent()) setFullScreenIntent(open, true)
+            setContentIntent(alertScreen)
+            if (fullScreen && context.canUseFullScreenIntent()) setFullScreenIntent(alertScreen, true)
           } else {
             setPriority(NotificationCompat.PRIORITY_DEFAULT)
           }
@@ -277,7 +324,18 @@ constructor(
         .build()
         // Same tag and id per person, so "is safe" replaces their SOS
         .let {
-          NotificationManagerCompat.from(context).notify(contact.id, NOTIFICATION_ID_FRIEND_SOS, it)
+          NotificationManagerCompat.from(context).notify(tag, NOTIFICATION_ID_FRIEND_SOS, it)
         }
   }
+
+  private fun alertIntent() =
+      Intent(context, org.owntracks.android.ui.sos.FriendSosActivity::class.java)
+          .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+}
+
+/** Locations are topics owntracks/<user>/<device>: ours if it's our topic or our account (any device). */
+internal fun isOwnLocation(contactId: String, username: String, ownTopic: String): Boolean {
+  if (contactId == ownTopic) return true
+  val user = contactId.split('/').getOrNull(1) ?: return false
+  return username.isNotBlank() && user.equals(username, ignoreCase = true)
 }

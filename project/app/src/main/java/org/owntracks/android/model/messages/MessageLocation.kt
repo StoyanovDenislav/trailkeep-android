@@ -119,6 +119,9 @@ open class MessageLocation(
   /** manual|crash|fall, sent alongside [sos] */
   @SerialName("sosReason") var sosReason: String? = null
 
+  /** Trailkeep test SOS sent by an admin: the test's id, only on our own location echoed by the server */
+  @SerialName("sosTest") var sosTest: Long? = null
+
   @SerialName("inregions") var inregions: List<String>? = null
 
   @SerialName("BSSID") var bssid: String? = null

@@ -85,6 +85,10 @@ constructor(
     private val outgoingQueue: AsyncDeQueue,
 ) : Preferences.OnPreferenceChangeListener {
   private var messageProcessorEndpoint: MessageProcessorEndpoint? = null
+
+  /** The current endpoint if in HTTP mode: [SosStream] borrows its client and its incoming path. */
+  internal val httpEndpoint: HttpMessageProcessorEndpoint?
+    get() = messageProcessorEndpoint as? HttpMessageProcessorEndpoint
   private val queueInitJob: Job =
       scope.launch(ioDispatcher) {
         outgoingQueue.initialize(applicationContext.filesDir)

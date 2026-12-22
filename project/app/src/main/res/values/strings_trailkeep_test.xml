@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Trailkeep: test SOS sent by an admin from the web admin panel (kept apart from strings.xml) -->
+<resources>
+    <string name="testSosTitle">Test SOS from your admin</string>
+    <string name="testSosBody">This is only a test. Alerts reach this phone.</string>
+    <string name="friendSosLabel">SOS</string>
+    <string name="friendSosLabelTest">TEST SOS: only a test</string>
+    <string name="friendSosShowOnMap">Show on map</string>
+    <string name="fullScreenAlertsTitle">Let SOS alerts take over the screen</string>
+    <string name="fullScreenAlertsBody">When someone in your groups sends an SOS, Trailkeep sounds a loud alarm and shows who needs help, even on the lock screen. Android needs your permission for the full-screen part.</string>
+    <string name="fullScreenAlertsAllow">Allow</string>
+    <string name="notNow">Not now</string>
+</resources>

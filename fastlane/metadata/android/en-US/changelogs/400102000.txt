@@ -1,1 +1,7 @@
-New app icon: a map pin on its spot.
+- New icon: a trail winding into the distance
+- SOS alerts from friends arrive within seconds, even on a sleeping phone
+- A friend's SOS sounds a loud alarm over the lock screen, even on silent
+- Your own SOS never sets off an alarm on your phones
+- Admins can send a test SOS
+- Friends with the same initials no longer merge
+- Fall detection at home works on more phones

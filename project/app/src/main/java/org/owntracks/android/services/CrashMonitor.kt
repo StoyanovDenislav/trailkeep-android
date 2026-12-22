@@ -33,6 +33,14 @@ constructor(
   private var wakeLock: android.os.PowerManager.WakeLock? = null
 
   /**
+   * Phones whose accelerometer can neither batch (no hardware FIFO) nor wake the phone (Galaxy A15)
+   * lose every reading while asleep, so a fall with the screen off is never seen. On those, keep
+   * the CPU awake while detection is armed. shortcut: costs battery (roughly a few % per hour); a
+   * cheaper path would need the sensor hub to detect impacts, which these phones don't expose.
+   */
+  private var keepAwake: android.os.PowerManager.WakeLock? = null
+
+  /**
    * Phones without a wake-up accelerometer (Pixel 7 Pro) don't deliver readings while asleep; the
    * sensor chip keeps the last minute or so. A wake-up tilt detector (fires when the phone turns
    * ~35°, as a fall does) wakes us: then fetch the buffered readings and stay awake long enough to
@@ -134,6 +142,14 @@ constructor(
         val tilt = sensorManager.getSensorList(Sensor.TYPE_ALL).firstOrNull { it.type == TYPE_TILT_DETECTOR && it.isWakeUpSensor }
         tiltRegistered = tilt != null && sensorManager.registerListener(tiltListener, tilt, SensorManager.SENSOR_DELAY_NORMAL)
         if (!tiltRegistered) Timber.w("No wake-up accelerometer or tilt sensor: falls with the screen off may be missed")
+        if (sensor.fifoMaxEventCount == 0) {
+          keepAwake =
+              context
+                  .getSystemService(android.os.PowerManager::class.java)
+                  .newWakeLock(android.os.PowerManager.PARTIAL_WAKE_LOCK, "trailkeep:falldetection")
+                  .apply { acquire() } // released when detection is disarmed
+          Timber.w("Accelerometer can't batch or wake the phone: keeping the CPU awake while fall detection is on")
+        }
       }
       Timber.i(
           "Crash detection armed for $activity (home falls ${detector.homeFalls}), wake-up ${sensor.isWakeUpSensor}, " +
@@ -144,6 +160,8 @@ constructor(
       if (tiltRegistered) sensorManager.unregisterListener(tiltListener)
       tiltRegistered = false
       wakeLock?.takeIf { it.isHeld }?.release()
+      keepAwake?.takeIf { it.isHeld }?.release()
+      keepAwake = null
       registered = false
       detector.reset()
       Timber.i("Crash detection disarmed")

@@ -281,13 +281,15 @@ class HttpMessageProcessorEndpoint(
   }
 
   override fun onFinalizeMessage(message: MessageBase): MessageBase {
-    // Build pseudo topic based on tid
+    // Contact ID: the real topic (owntracks/<user>/<device>) when the server sends one, as the Trailkeep
+    // server and recorder do; a pseudo topic from the tid only when it doesn't. The real topic keeps two
+    // friends with the same initials apart, and lets us recognise our own account (never alarm for our own SOS).
     when (message) {
       is MessageLocation -> {
-        message.topic = HTTPTOPIC + message.trackerId
+        message.topic = realTopic(message.visibleTopic) ?: (HTTPTOPIC + message.trackerId)
       }
       is MessageCard -> {
-        message.topic = HTTPTOPIC + message.trackerId
+        message.topic = realTopic(message.visibleTopic) ?: (HTTPTOPIC + message.trackerId)
       }
       else -> {
         message.topic = "NOKEY"
@@ -309,5 +311,9 @@ class HttpMessageProcessorEndpoint(
     const val HEADER_USERAGENT = "User-Agent"
     const val USERAGENT = "Owntracks-Android/${BuildConfig.FLAVOR}/${BuildConfig.VERSION_CODE}"
     private const val HTTPTOPIC = "owntracks/http/"
+
+    /** owntracks/<user>/<device> as sent by the server, or null if missing or malformed */
+    internal fun realTopic(topic: String): String? =
+        topic.takeIf { it.split('/').let { parts -> parts.size >= 3 && parts.all(String::isNotBlank) } }
   }
 }

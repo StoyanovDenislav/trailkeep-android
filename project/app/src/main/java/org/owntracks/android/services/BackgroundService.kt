@@ -110,6 +110,8 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
 
   @Inject lateinit var friendSosNotifier: FriendSosNotifier
 
+  @Inject lateinit var sosStream: SosStream
+
   @Inject lateinit var geocoderProvider: GeocoderProvider
 
   @Inject lateinit var contactsRepo: ContactsRepo
@@ -234,6 +236,7 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
         },
     )
     powerStateLogger.logPowerState("serviceOnCreate")
+    sosStream.start()
 
     lifecycleScope.launch {
       // Every time a waypoint is inserted, updated or deleted, we need to update the geofences, and
@@ -295,6 +298,7 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
     trackingHandler.removeCallbacks(applyTrackingPolicyRunnable)
     preferences.unregisterOnPreferenceChangedListener(this)
     messageProcessor.stopSendingMessages()
+    sosStream.stop()
     super.onDestroy()
   }
 

@@ -778,6 +778,7 @@ class MapActivity :
     }
     super.onResume()
     groupSwitcher.refresh() // also hides groups/invites when the server isn't a Trailkeep server
+    askForFullScreenAlertsOnce()
     updateMonitoringModeMenu()
     viewModel.updateMyLocationStatus()
     drawerProvider.updateHighlight()
@@ -834,6 +835,29 @@ class MapActivity :
     super.onNewIntent(intent)
     service?.clearEventStackNotification()
     handleIntentExtras(intent)
+  }
+
+  /** Android 14+: full-screen alerts need the person's OK. Without it a friend's SOS is only a banner. */
+  private fun askForFullScreenAlertsOnce() {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE) return
+    if (getSystemService(android.app.NotificationManager::class.java).canUseFullScreenIntent()) return
+    val ui = getSharedPreferences("trailkeep_ui", Context.MODE_PRIVATE)
+    if (ui.getBoolean("asked_full_screen_alerts", false)) return
+    ui.edit().putBoolean("asked_full_screen_alerts", true).apply()
+    MaterialAlertDialogBuilder(this)
+        .setTitle(R.string.fullScreenAlertsTitle)
+        .setMessage(R.string.fullScreenAlertsBody)
+        .setPositiveButton(R.string.fullScreenAlertsAllow) { _, _ ->
+          try {
+            startActivity(
+                Intent(android.provider.Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT, android.net.Uri.parse("package:$packageName")),
+            )
+          } catch (e: Exception) {
+            Timber.w(e, "No full-screen intent settings screen")
+          }
+        }
+        .setNegativeButton(R.string.notNow, null)
+        .show()
   }
 
   override fun onCreateOptionsMenu(menu: Menu): Boolean {

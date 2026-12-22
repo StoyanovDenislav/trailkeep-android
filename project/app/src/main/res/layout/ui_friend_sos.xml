@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A friend's SOS over the lock screen: who, why, stop the alarm, show them on the map -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/friendSosRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tk_alert"
+    android:fitsSystemWindows="true"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <TextView
+        android:id="@+id/friendSosLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/barlow_semi_condensed_bold"
+        android:text="@string/friendSosLabel"
+        android:textColor="@color/tk_on_alert"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/friendSosTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:accessibilityLiveRegion="assertive"
+        android:fontFamily="@font/barlow_bold"
+        android:textColor="@color/tk_on_alert"
+        android:textSize="34sp" />
+
+    <TextView
+        android:id="@+id/friendSosBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/barlow_regular"
+        android:textColor="@color/tk_on_alert"
+        android:textSize="18sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/friendSosShow"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="40dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/friendSosShowOnMap"
+        android:textAllCaps="false"
+        android:textColor="@color/tk_alert"
+        android:textSize="22sp"
+        app:backgroundTint="@color/tk_on_alert"
+        app:cornerRadius="20dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/friendSosStop"
+        style="?attr/materialButtonOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/sosStopAlarm"
+        android:textAllCaps="false"
+        android:textColor="@color/tk_on_alert"
+        android:textSize="20sp"
+        app:cornerRadius="20dp"
+        app:strokeColor="@color/tk_on_alert" />
+</LinearLayout>
