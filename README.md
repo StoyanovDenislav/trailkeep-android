@@ -34,6 +34,14 @@ Trailkeep is provided as is, without warranty of any kind. It is not medically o
   `09:99:81:95:9F:50:78:66:FC:8D:28:E4:BB:1C:F5:E2:61:BB:CC:1D:7B:76:C6:D3:15:17:93:B4:BD:81:69:D6`
 - **Making a release:** see [fdroid/RELEASING.md](fdroid/RELEASING.md).
 
+## iPhone (iOS)
+
+There is no Trailkeep app for iPhone, and none is being worked on. Publishing on the App Store needs Apple's paid developer account (about €99 or $99 a year), and Trailkeep is a free project with no funding. If that changes, an iOS version can be looked at again.
+
+Until then, there are two ways forward:
+- **The official OwnTracks app for iOS** speaks the same protocol, so it can probably be used with a Trailkeep server: the person shows up on the map and sees the others in their groups. Trailkeep's own features (sending an SOS, fall and crash detection, groups in the app) aren't available that way. SOS alerts from others can arrive through the ntfy app. This hasn't been tested yet.
+- **Contributing back to OwnTracks.** If the OwnTracks team is interested, I'm happy to offer everything Trailkeep adds to the OwnTracks project, so its features could reach their apps, including the one on iOS.
+
 ## Help test Trailkeep
 
 Trailkeep is new, and its safety features need testing on as many different phones as possible. Reports that something **works** are as valuable as bug reports.
