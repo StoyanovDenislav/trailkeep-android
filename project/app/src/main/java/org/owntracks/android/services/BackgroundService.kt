@@ -80,6 +80,7 @@ import org.owntracks.android.preferences.types.ConnectionMode
 import org.owntracks.android.preferences.types.MonitoringMode
 import org.owntracks.android.preferences.types.MonitoringMode.Companion.getByValue
 import org.owntracks.android.services.worker.Scheduler
+import org.owntracks.android.support.BackgroundRunning
 import org.owntracks.android.support.DateFormatter.formatDate
 import org.owntracks.android.support.DeviceMetricsProvider
 import org.owntracks.android.support.RequirementsChecker
@@ -284,6 +285,36 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
         endpointStateRepo.setServiceStartedNow()
       }
     }
+    // After a reboot or OS update (MIUI resets the exemption then): warn if it's gone
+    BackgroundRunning.checkAndNotify(applicationContext, preferences.setupCompleted)
+    scheduleHeartbeatAlarm()
+  }
+
+  /**
+   * WorkManager's ping is deferred for hours in Doze on a phone lying still overnight, which would
+   * miss Auto's hourly heartbeat and set off the server's "stopped reporting" alert. An
+   * allow-while-idle alarm still fires in Doze (rate-limited by the system, far above this rate),
+   * and needs no exact-alarm permission. It only re-checks the policy: GPS runs only when a
+   * heartbeat is due.
+   */
+  private fun scheduleHeartbeatAlarm() {
+    val intent =
+        PendingIntent.getService(
+            applicationContext,
+            1,
+            Intent(applicationContext, BackgroundService::class.java)
+                .setAction(INTENT_ACTION_HEARTBEAT_CHECK),
+            UPDATE_CURRENT_INTENT_FLAGS,
+        )
+    try {
+      alarmManager.setAndAllowWhileIdle(
+          AlarmManager.ELAPSED_REALTIME_WAKEUP,
+          SystemClock.elapsedRealtime() + HEARTBEAT_CHECK_EVERY.inWholeMilliseconds,
+          intent,
+      )
+    } catch (e: Exception) {
+      Timber.e(e, "Unable to schedule the heartbeat check")
+    }
   }
 
   override fun onDestroy() {
@@ -424,6 +455,11 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
         // usual reason for getting here is that the process was killed and this one is new. Doing
         // it again in the process that scheduled it — a device where the swipe did not kill
         // anything — is harmless: everything setupAndStartService does can be repeated.
+        INTENT_ACTION_HEARTBEAT_CHECK -> {
+          onLocationPing()
+          scheduleHeartbeatAlarm()
+          return
+        }
         INTENT_ACTION_RESTART_AFTER_TASK_REMOVED -> {
           setupAndStartService()
           return
@@ -729,6 +765,7 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
   // shortcut: heartbeat granularity is the ping interval (15 min default) and WorkManager defers
   // it in Doze, so heartbeats land 60-75+ min apart; use an exact alarm if that's not enough.
   fun onLocationPing(): Boolean {
+    BackgroundRunning.checkAndNotify(applicationContext, preferences.setupCompleted)
     if (preferences.monitoring != MonitoringMode.Auto) return false
     reevaluateTracking()
     return true
@@ -916,6 +953,12 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
       significantMotionSensor.setup()
       setupActivityDetector()
       ongoingNotification.setMonitoringMode(preferences.monitoring)
+      if (preferences.monitoring == MonitoringMode.Paused) {
+        // One last report saying "paused" (m = -1), so the server doesn't warn that we went quiet
+        lifecycleScope.launch {
+          locationProcessor.publishLocationMessage(MessageLocation.ReportType.USER)
+        }
+      }
     }
     if (properties.intersect(PREFERENCES_THAT_WIPE_QUEUE_AND_CONTACTS).isNotEmpty()) {
       lifecycleScope.launch { contactsRepo.clearAll() }
@@ -967,6 +1010,9 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
     const val INTENT_ACTION_CHANGE_MONITORING = "org.owntracks.android.CHANGE_MONITORING"
     private const val INTENT_ACTION_RESTART_AFTER_TASK_REMOVED =
         "org.owntracks.android.RESTART_AFTER_TASK_REMOVED"
+    private const val INTENT_ACTION_HEARTBEAT_CHECK = "org.owntracks.android.HEARTBEAT_CHECK"
+    // Well under the 60 min heartbeat, so one is never skipped for being a few seconds early
+    private val HEARTBEAT_CHECK_EVERY = 20.minutes
     private const val INTENT_ACTION_BOOT_COMPLETED = "android.intent.action.BOOT_COMPLETED"
     private const val INTENT_ACTION_PACKAGE_REPLACED = "android.intent.action.MY_PACKAGE_REPLACED"
     /**

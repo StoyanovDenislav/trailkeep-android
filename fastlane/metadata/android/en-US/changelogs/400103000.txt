@@ -1,1 +1,5 @@
 - People who were removed, left your groups or had their phone revoked now disappear from the map and People
+- Setup asks Android to let Trailkeep run in the background, with extra steps for Xiaomi, Samsung and other phones that stop apps on their own
+- A notification warns you when background running gets turned off again
+- The hourly check-in now also arrives at night, while the phone lies still
+- Switching to Paused tells your server, so it doesn't warn that your phone went quiet

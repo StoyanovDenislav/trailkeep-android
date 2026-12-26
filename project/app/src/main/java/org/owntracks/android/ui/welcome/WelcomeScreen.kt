@@ -62,6 +62,7 @@ object WelcomeTestTags {
   const val DONE = "welcomeDone"
   const val LOCATION_PERMISSION_REQUEST = "welcomeLocationPermissionRequest"
   const val NOTIFICATION_PERMISSION_REQUEST = "welcomeNotificationPermissionRequest"
+  const val BACKGROUND_RUNNING_REQUEST = "welcomeBackgroundRunningRequest"
 }
 
 /**
@@ -76,6 +77,8 @@ data class WelcomeActions(
     val onRequestLocationPermission: () -> Unit = {},
     val onRequestBackgroundLocationPermission: () -> Unit = {},
     val onRequestNotificationPermission: () -> Unit = {},
+    val onAllowBackgroundRunning: () -> Boolean = { true },
+    val onOpenOemSettings: () -> Boolean = { true },
     val onFixPlayServices: () -> Boolean = { true },
     val onOpenPreferences: () -> Unit = {},
 )
@@ -244,6 +247,47 @@ private fun WelcomePageContent(
           BodyText(R.string.welcome_notification_permission_description)
           if (uiState.notificationPermissionGranted) {
             BodyText(R.string.welcome_notification_permission_granted)
+          }
+        }
+    WelcomePage.BACKGROUND_RUNNING ->
+        WelcomePageLayout(
+            image = R.drawable.ic_baseline_battery_charging_full_24,
+            imageDescription = R.string.welcome_background_running_title,
+            heading = R.string.welcome_background_running_title,
+            action =
+                if (uiState.backgroundUnrestricted) {
+                  null
+                } else {
+                  {
+                    WelcomeOutlinedButton(
+                        R.string.welcome_background_running_request,
+                        WelcomeTestTags.BACKGROUND_RUNNING_REQUEST,
+                    ) {
+                      if (!actions.onAllowBackgroundRunning()) {
+                        showMessage(R.string.welcome_background_running_unavailable)
+                      }
+                    }
+                  }
+                },
+        ) {
+          BodyText(R.string.welcome_background_running_description)
+          if (uiState.backgroundUnrestricted) {
+            BodyText(R.string.welcome_background_running_granted)
+          }
+          uiState.oemLimits?.let { limits ->
+            Text(
+                stringResource(R.string.welcome_background_running_oem_heading),
+                style = bodyStyle.copy(fontSize = 18.sp),
+                modifier = Modifier.fillMaxWidth().padding(top = 12.dp).semantics { heading() },
+            )
+            BodyText(limits.steps)
+            Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+              WelcomeOutlinedButton(R.string.welcome_background_running_oem_button) {
+                if (!actions.onOpenOemSettings()) {
+                  showMessage(R.string.welcome_background_running_unavailable)
+                }
+              }
+            }
           }
         }
     WelcomePage.PLAY_SERVICES ->

@@ -503,4 +503,16 @@ Please check the logs for more details."</string>
     <string name="notificationChannelSosDescription">When someone you follow sends an SOS, or is safe again</string>
     <string name="notificationChannelCrashCheck">Crash and fall check</string>
     <string name="notificationChannelCrashCheckDescription">Asks if you are OK after a possible crash or fall</string>
+    <string name="welcome_background_running_title">Run in the background</string>
+    <string name="welcome_background_running_description">Trailkeep shares your location and sends SOS alerts while the phone is in your pocket. For that, Android has to let it run in the background. Android will ask you; you can change this later in Settings.</string>
+    <string name="welcome_background_running_request">Allow background running</string>
+    <string name="welcome_background_running_granted">Allowed. Thanks!</string>
+    <string name="welcome_background_running_unavailable">This phone has no such settings page.</string>
+    <string name="welcome_background_running_oem_heading">Your phone has extra battery limits</string>
+    <string name="welcome_background_running_oem_button">Open phone settings</string>
+    <string name="backgroundRunningStepsXiaomi">Xiaomi stops apps on its own. In the settings that open: 1. Turn on Autostart. 2. Under Battery saver, choose No restrictions. 3. In recent apps, hold Trailkeep and tap the lock.</string>
+    <string name="backgroundRunningStepsSamsung">Samsung puts apps to sleep on its own. In the settings that open: Battery, then Unrestricted. Also make sure Trailkeep isn\'t under Sleeping apps or Deep sleeping apps (Settings, Battery, Background usage limits).</string>
+    <string name="backgroundRunningStepsOther">This phone stops apps on its own. In the settings that open, allow Trailkeep to start automatically and to run in the background without battery limits.</string>
+    <string name="backgroundRunningOffTitle">Background running was turned off</string>
+    <string name="backgroundRunningOffText">Your phone may stop Trailkeep, and then nobody sees where you are or gets your SOS. Tap to allow it again.</string>
 </resources>

@@ -8,6 +8,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import org.owntracks.android.preferences.Preferences
+import org.owntracks.android.support.BackgroundRunning
 import org.owntracks.android.support.RequirementsChecker
 
 enum class WelcomePage {
@@ -15,6 +16,7 @@ enum class WelcomePage {
   CONNECTION_SETUP,
   LOCATION_PERMISSION,
   NOTIFICATION_PERMISSION,
+  BACKGROUND_RUNNING,
   PLAY_SERVICES,
   FINISH,
 }
@@ -32,6 +34,9 @@ data class WelcomeUiState(
     val currentPageIndex: Int = 0,
     val locationAccess: LocationAccess = LocationAccess.NONE,
     val notificationPermissionGranted: Boolean = false,
+    val backgroundUnrestricted: Boolean = false,
+    /** The phone maker's extra app killer, if any (not on Pixel or GrapheneOS). */
+    val oemLimits: BackgroundRunning.OemLimits? = null,
     val playServices: PlayServicesStatus = PlayServicesStatus(available = true),
     /** Whether the user can move on from the current page. */
     val canProceed: Boolean = true,
@@ -129,6 +134,8 @@ constructor(
               else -> LocationAccess.FOREGROUND_AND_BACKGROUND
             },
         notificationPermissionGranted = hasNotifications,
+        backgroundUnrestricted = requirementsChecker.isBackgroundUnrestricted(),
+        oemLimits = BackgroundRunning.oemLimits(),
         playServices = playServices,
         canProceed = canProceed,
     )

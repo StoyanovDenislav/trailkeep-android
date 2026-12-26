@@ -10,4 +10,7 @@ interface RequirementsChecker {
   fun isPlayServicesCheckPassed(): Boolean
 
   fun hasNotificationPermissions(): Boolean
+
+  /** Exempt from Android's battery optimisation. */
+  fun isBackgroundUnrestricted(): Boolean
 }

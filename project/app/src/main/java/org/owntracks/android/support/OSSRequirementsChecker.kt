@@ -44,4 +44,6 @@ open class OSSRequirementsChecker @Inject constructor(open val context: Context)
       } else {
         true
       }
+
+  override fun isBackgroundUnrestricted(): Boolean = BackgroundRunning.isUnrestricted(context)
 }

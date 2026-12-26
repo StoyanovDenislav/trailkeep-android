@@ -19,10 +19,12 @@ import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 import org.owntracks.android.R
 import org.owntracks.android.preferences.Preferences
+import org.owntracks.android.support.BackgroundRunning
 import org.owntracks.android.ui.map.MapActivity
 import org.owntracks.android.ui.mixins.BackgroundLocationPermissionRequester
 import org.owntracks.android.ui.mixins.LocationPermissionRequester
 import org.owntracks.android.ui.preferences.PreferencesActivity
+import org.owntracks.android.ui.status.BatteryOptimizingIntents
 import org.owntracks.android.ui.theme.OwnTracksTheme
 
 // An AppCompatActivity rather than a ComponentActivity, so AppCompatDelegate applies the app's
@@ -90,6 +92,15 @@ class WelcomeActivity : AppCompatActivity() {
                 notificationPermissionRequest.launch(POST_NOTIFICATIONS)
               }
             },
+            onAllowBackgroundRunning = {
+              try {
+                startActivity(BatteryOptimizingIntents(this).directPackageIntent)
+                true
+              } catch (_: ActivityNotFoundException) {
+                false
+              }
+            },
+            onOpenOemSettings = { BackgroundRunning.openOemSettings(this) },
             onFixPlayServices = {
               playServicesChecker.showResolution(this).also { viewModel.refresh() }
             },

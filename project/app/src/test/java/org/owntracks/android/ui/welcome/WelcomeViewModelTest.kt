@@ -26,6 +26,8 @@ internal class WelcomeViewModelTest {
     override fun isPlayServicesCheckPassed() = true
 
     override fun hasNotificationPermissions() = notifications
+
+    override fun isBackgroundUnrestricted() = false
   }
 
   private class FakePlayServicesChecker(var status: PlayServicesStatus) : PlayServicesChecker {
@@ -56,6 +58,7 @@ internal class WelcomeViewModelTest {
             WelcomePage.INTRO,
             WelcomePage.CONNECTION_SETUP,
             WelcomePage.LOCATION_PERMISSION,
+            WelcomePage.BACKGROUND_RUNNING,
             WelcomePage.FINISH,
         ),
         viewModel().uiState.value.pages,
@@ -79,6 +82,7 @@ internal class WelcomeViewModelTest {
             WelcomePage.CONNECTION_SETUP,
             WelcomePage.LOCATION_PERMISSION,
             WelcomePage.NOTIFICATION_PERMISSION,
+            WelcomePage.BACKGROUND_RUNNING,
             WelcomePage.FINISH,
         ),
         welcomePages(sdkInt = 33, playServicesAvailable = true),
