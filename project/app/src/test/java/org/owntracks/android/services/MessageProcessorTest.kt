@@ -343,4 +343,23 @@ class MessageProcessorTest {
     runBlocking { withTimeoutOrNull(TIMEOUT) { while (processed.size < 2) delay(10) } }
     assertEquals(listOf("location", "transition"), processed.toList())
   }
+
+  @Test
+  fun `a complete list from the server drops contacts missing from it`() {
+    val removed = Collections.synchronizedList(mutableListOf<String>())
+    val contactsRepo =
+        mock<ContactsRepo> {
+          on { all } doReturn
+              listOf("owntracks/a/phone", "owntracks/b/pixel", "owntracks/c/phone").associateWith { mock() }
+          onBlocking { remove(any()) } doSuspendableAnswer
+              {
+                removed.add(it.getArgument(0))
+                Unit
+              }
+        }
+    buildMessageProcessor(contactsRepo).keepOnlyContacts(setOf("owntracks/a/phone"))
+
+    runBlocking { withTimeoutOrNull(TIMEOUT) { while (removed.size < 2) delay(10) } }
+    assertEquals(setOf("owntracks/b/pixel", "owntracks/c/phone"), removed.toSet())
+  }
 }

@@ -134,6 +134,8 @@ class HttpMessageProcessorEndpoint(
             Result.failure(OutgoingMessageSendingException(httpException))
           } else {
             try {
+              // Trailkeep sends everyone the account may see, so anyone missing is gone (revoked, left the group)
+              val completeList = response.header("X-Trailkeep-Circle") == "full"
               val responseString = response.body.string()
               Timber.d("HTTP response body: ${responseString.take(1000)}")
               val responseStream = ByteArrayInputStream(responseString.toByteArray())
@@ -151,6 +153,9 @@ class HttpMessageProcessorEndpoint(
                     ),
                 )
                 result.forEach { onMessageReceived(it) }
+                if (completeList) {
+                  messageProcessor.keepOnlyContacts(result.map { it.getContactId() }.toSet())
+                }
               }
               return Result.success(Unit)
             } catch (e: IOException) {

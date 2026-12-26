@@ -601,6 +601,13 @@ constructor(
     incomingMessageHandlers.trySend(handler)
   }
 
+  /** The server sent its complete list of people: drop everyone not on it, after the updates queued before. */
+  fun keepOnlyContacts(ids: Set<String>) {
+    processInOrder {
+      contactsRepo.all.keys.toList().filterNot { it in ids }.forEach { contactsRepo.remove(it) }
+    }
+  }
+
   private fun processIncomingMessage(message: MessageClear) {
     processInOrder {
       Timber.d("Received clear message for ${message.getContactId()}")
