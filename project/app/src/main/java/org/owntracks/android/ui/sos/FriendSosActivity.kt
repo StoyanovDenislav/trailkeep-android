@@ -48,7 +48,9 @@ class FriendSosActivity : AppCompatActivity() {
         alarm.alert.collect { a ->
           if (a == null) return@collect finish()
           label.setText(if (a.test) R.string.friendSosLabelTest else R.string.friendSosLabel)
-          root.setBackgroundColor(getColor(if (a.test) R.color.tk_discreet_surface else R.color.tk_alert))
+          val background = getColor(if (a.test) R.color.tk_discreet_surface else R.color.tk_sos_screen)
+          root.setBackgroundColor(background)
+          show.setTextColor(background) // white button, text in the screen's colour
           title.text = a.title
           body.text = a.body
           show.visibility = if (a.contactId != null) View.VISIBLE else View.GONE

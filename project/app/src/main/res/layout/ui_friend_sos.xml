@@ -5,7 +5,7 @@
     android:id="@+id/friendSosRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/tk_alert"
+    android:background="@color/tk_sos_screen"
     android:fitsSystemWindows="true"
     android:gravity="center_vertical"
     android:orientation="vertical"
@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:fontFamily="@font/barlow_semi_condensed_bold"
         android:text="@string/friendSosLabel"
-        android:textColor="@color/tk_on_alert"
+        android:textColor="@color/tk_on_sos_screen"
         android:textSize="22sp" />
 
     <TextView
@@ -27,7 +27,7 @@
         android:layout_marginTop="8dp"
         android:accessibilityLiveRegion="assertive"
         android:fontFamily="@font/barlow_bold"
-        android:textColor="@color/tk_on_alert"
+        android:textColor="@color/tk_on_sos_screen"
         android:textSize="34sp" />
 
     <TextView
@@ -36,7 +36,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
         android:fontFamily="@font/barlow_regular"
-        android:textColor="@color/tk_on_alert"
+        android:textColor="@color/tk_on_sos_screen"
         android:textSize="18sp" />
 
     <com.google.android.material.button.MaterialButton
@@ -48,9 +48,9 @@
         android:insetBottom="0dp"
         android:text="@string/friendSosShowOnMap"
         android:textAllCaps="false"
-        android:textColor="@color/tk_alert"
+        android:textColor="@color/tk_sos_screen"
         android:textSize="22sp"
-        app:backgroundTint="@color/tk_on_alert"
+        app:backgroundTint="@color/tk_on_sos_screen"
         app:cornerRadius="20dp" />
 
     <com.google.android.material.button.MaterialButton
@@ -61,8 +61,8 @@
         android:layout_marginTop="12dp"
         android:text="@string/sosStopAlarm"
         android:textAllCaps="false"
-        android:textColor="@color/tk_on_alert"
+        android:textColor="@color/tk_on_sos_screen"
         android:textSize="20sp"
         app:cornerRadius="20dp"
-        app:strokeColor="@color/tk_on_alert" />
+        app:strokeColor="@color/tk_on_sos_screen" />
 </LinearLayout>

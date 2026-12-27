@@ -1,0 +1,1 @@
+- The SOS alarm screen is now readable in dark mode (the test alarm was dark on dark)

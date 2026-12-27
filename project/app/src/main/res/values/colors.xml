@@ -32,4 +32,7 @@
     <!-- Discreet SOS countdown (tile, shortcut): same in light and dark, meant to look like nothing much -->
     <color name="tk_discreet_text">#7D8894</color>
     <color name="tk_discreet_surface">#1F252C</color>
+    <!-- Full-screen SOS alarm: same in light and dark, so it is never dark-on-dark -->
+    <color name="tk_sos_screen">#C8102E</color>
+    <color name="tk_on_sos_screen">#FFFFFF</color>
 </resources>
