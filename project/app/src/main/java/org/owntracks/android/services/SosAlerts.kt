@@ -217,6 +217,7 @@ constructor(
     @param:ApplicationContext private val context: Context,
     private val preferences: Preferences,
     private val alarm: FriendSosAlarm,
+    private val sosStream: dagger.Lazy<SosStream>,
 ) {
   private val inSos = mutableSetOf<String>()
   private var lastTestSos: Long? = null
@@ -242,6 +243,7 @@ constructor(
       // The same loud alarm and lock-screen alert as a real SOS (the point of the test), marked TEST
       alarm.start(FriendSosAlarm.Alert(title, body, null, test = true))
       notify(NOTIFICATION_TAG_TEST_SOS, null, title, body, urgent = true)
+      sosStream.get().confirmTest(it) // tells the admin this phone got it (not that anyone saw it)
     }
     // Never alarm for our own SOS coming back, or for another phone on the same account: the person
     // in danger must not have their phone blare (kidnapping). Matched by account, not by device name,

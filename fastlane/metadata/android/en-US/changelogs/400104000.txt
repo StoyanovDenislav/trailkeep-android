@@ -1,1 +1,2 @@
 - The SOS alarm screen is now readable in dark mode (the test alarm was dark on dark)
+- The admin's test SOS sounds for 5 seconds, and your phone tells the admin it got it

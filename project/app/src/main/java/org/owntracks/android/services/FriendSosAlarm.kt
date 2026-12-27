@@ -139,7 +139,7 @@ class FriendSosAlarm @Inject constructor(@param:ApplicationContext private val c
   companion object {
     /** A real SOS sounds until someone answers, but not forever: 5 minutes */
     const val MAX_MS = 5 * 60_000L
-    /** A test is as loud as the real thing, but short */
-    const val TEST_MAX_MS = 20_000L
+    /** A test is as loud as the real thing, but short: people may be away from their phones */
+    const val TEST_MAX_MS = 5_000L
   }
 }

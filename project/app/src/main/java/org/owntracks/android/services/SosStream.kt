@@ -20,8 +20,13 @@ import javax.inject.Inject
 import javax.inject.Singleton
 import kotlin.concurrent.thread
 import okhttp3.Call
+import okhttp3.Callback
 import okhttp3.Credentials
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.RequestBody.Companion.toRequestBody
+import okhttp3.Response
+import org.json.JSONObject
 import okhttp3.Request
 import org.owntracks.android.model.Parser
 import org.owntracks.android.net.http.HttpMessageProcessorEndpoint
@@ -237,6 +242,39 @@ constructor(
         }
       }
     }
+  }
+
+  /** Tells the server this phone received the admin's test SOS [id]. Best-effort, in the background. */
+  fun confirmTest(id: Long) {
+    val client = messageProcessor.httpEndpoint?.httpClientAndConfiguration?.client ?: return
+    val base = preferences.url.toHttpUrlOrNull() ?: return
+    val url = base.resolve("api/sos/test-ack") ?: return
+    val username = base.username.ifEmpty { preferences.username }
+    val password = base.password.ifEmpty { preferences.password }
+    val body = "{\"id\":$id,\"device\":" + JSONObject.quote(preferences.deviceId) + "}"
+    val request =
+        Request.Builder()
+            .url(url.newBuilder().username("").password("").build())
+            .header(HttpMessageProcessorEndpoint.HEADER_USERAGENT, HttpMessageProcessorEndpoint.USERAGENT)
+            .apply {
+              if (username.isNotEmpty() && password.isNotEmpty())
+                  header(HttpMessageProcessorEndpoint.HEADER_AUTHORIZATION, Credentials.basic(username, password))
+            }
+            .post(body.toRequestBody("application/json".toMediaType()))
+            .build()
+    client
+        .newCall(request)
+        .enqueue(
+            object : Callback {
+              override fun onFailure(call: Call, e: IOException) {
+                Timber.w("Test SOS receipt not sent: ${e.message}")
+              }
+
+              override fun onResponse(call: Call, response: Response) {
+                response.use { Timber.i("Test SOS receipt: HTTP ${it.code}") }
+              }
+            },
+        )
   }
 
   private fun connectOnce(me: Thread): Outcome {
