@@ -198,7 +198,8 @@ class MapActivity :
       object : ServiceConnection {
         override fun onServiceConnected(name: ComponentName?, service: IBinder?) {
           Timber.d("MapActivity connected to service")
-          this@MapActivity.service = (service as BackgroundService.LocalBinder).service
+          this@MapActivity.service =
+              (service as BackgroundService.LocalBinder).service.also { it.onAppOpened() }
         }
 
         override fun onServiceDisconnected(name: ComponentName?) {

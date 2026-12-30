@@ -766,10 +766,32 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
   // it in Doze, so heartbeats land 60-75+ min apart; use an exact alarm if that's not enough.
   fun onLocationPing(): Boolean {
     BackgroundRunning.checkAndNotify(applicationContext, preferences.setupCompleted)
-    if (preferences.monitoring != MonitoringMode.Auto) return false
-    reevaluateTracking()
-    return true
+    return when (preferences.monitoring) {
+      MonitoringMode.Paused -> false
+      MonitoringMode.Auto -> {
+        reevaluateTracking() // Auto has its own hourly heartbeat
+        true
+      }
+      // Other modes take no new fix while still: never let the last one get older than an hour.
+      // Returns false so the ping worker still re-sends the last location as it always has.
+      else -> {
+        if (publishedAgoMs() >= TrackingPolicy.HEARTBEAT_INTERVAL_SECONDS * 1000) {
+          requestOnDemandLocationUpdate(MessageLocation.ReportType.PING)
+        }
+        false
+      }
+    }
   }
+
+  /** The app was opened: share a fresh fix, unless paused or one just went out. */
+  fun onAppOpened() {
+    if (preferences.monitoring == MonitoringMode.Paused) return
+    if (publishedAgoMs() < APP_OPEN_MIN_GAP.inWholeMilliseconds) return
+    requestOnDemandLocationUpdate(MessageLocation.ReportType.USER)
+  }
+
+  private fun publishedAgoMs() =
+      System.currentTimeMillis() - (locationRepo.currentPublishedLocation.value?.time ?: 0)
 
   private fun setupActivityDetector() {
     if (preferences.monitoring == MonitoringMode.Paused) activityDetector.stop()
@@ -1013,6 +1035,7 @@ class BackgroundService : LifecycleService(), Preferences.OnPreferenceChangeList
     private const val INTENT_ACTION_HEARTBEAT_CHECK = "org.owntracks.android.HEARTBEAT_CHECK"
     // Well under the 60 min heartbeat, so one is never skipped for being a few seconds early
     private val HEARTBEAT_CHECK_EVERY = 20.minutes
+    private val APP_OPEN_MIN_GAP = 1.minutes
     private const val INTENT_ACTION_BOOT_COMPLETED = "android.intent.action.BOOT_COMPLETED"
     private const val INTENT_ACTION_PACKAGE_REPLACED = "android.intent.action.MY_PACKAGE_REPLACED"
     /**

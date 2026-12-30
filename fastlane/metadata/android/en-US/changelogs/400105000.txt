@@ -1,0 +1,2 @@
+- Opening the app shares your location right away
+- Your location is refreshed at least every hour, in every mode except Paused
