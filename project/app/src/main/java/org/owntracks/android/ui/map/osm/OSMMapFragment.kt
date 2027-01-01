@@ -402,6 +402,13 @@ internal constructor(
     }
   }
 
+  override fun moveMarkerOnMap(id: String, latLng: LatLng) {
+    mapView?.run {
+      (overlays.firstOrNull { it is Marker && it.id == id } as Marker?)?.position = latLng.toGeoPoint()
+      invalidate()
+    }
+  }
+
   override fun removeMarkerFromMap(id: String) {
     mapView?.overlays?.removeAll { it is Marker && it.id == id }
   }

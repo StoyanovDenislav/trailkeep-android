@@ -239,6 +239,10 @@ internal constructor(
     }
   }
 
+  override fun moveMarkerOnMap(id: String, latLng: LatLng) {
+    markersOnMap[id]?.position = latLng.toGMSLatLng()
+  }
+
   override fun removeMarkerFromMap(id: String) {
     markersOnMap.remove(id)?.remove()
   }

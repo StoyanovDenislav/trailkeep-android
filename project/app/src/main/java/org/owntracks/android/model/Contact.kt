@@ -65,6 +65,7 @@ class Contact(id: String) : BaseObservable() {
     locationAccuracy = messageLocation.accuracy
     altitude = messageLocation.altitude
     velocity = messageLocation.velocity
+    bearing = messageLocation.bearing
     activity = messageLocation.activity
     battery = messageLocation.battery
     inregions = messageLocation.inregions ?: emptyList()
@@ -105,6 +106,10 @@ class Contact(id: String) : BaseObservable() {
       field = value
       notifyPropertyChanged(BR.velocity)
     }
+
+  /** Heading in degrees (cog), for moving the marker smoothly between fixes */
+  var bearing: Int = 0
+    private set
 
   @get:Bindable
   var activity: String? = null

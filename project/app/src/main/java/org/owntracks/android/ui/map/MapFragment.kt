@@ -15,6 +15,7 @@ import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import org.owntracks.android.R
 import org.owntracks.android.data.repos.ContactsRepoChange
@@ -41,6 +42,12 @@ internal constructor(
   abstract fun showAll(points: List<LatLng>)
 
   abstract fun updateMarkerOnMap(id: String, latLng: LatLng, image: Bitmap)
+
+  /** Moves an existing marker without redrawing its image (the smooth-marker animation). */
+  abstract fun moveMarkerOnMap(id: String, latLng: LatLng)
+
+  /** Where each friend's marker is drawn now, which glides towards [MarkerPrediction]'s spot. */
+  private val drawnAt = mutableMapOf<String, LatLng>()
 
   abstract fun removeMarkerFromMap(id: String)
 
@@ -110,6 +117,7 @@ internal constructor(
       lifecycleScope.launch {
         viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
           updateAllMarkers(allContacts.values.toSet())
+          launch { glideMarkers() }
           launch { visibleUsernames.collect { updateAllMarkers(allContacts.values.toSet()) } }
           launch { mapCenter.collect { updateCamera(it) } }
           launch {
@@ -161,6 +169,36 @@ internal constructor(
     return binding.root
   }
 
+  /** While the map is showing: 4 steps a second, each marker a bit closer to its predicted spot. */
+  private suspend fun glideMarkers() {
+    while (true) {
+      delay(250)
+      val now = System.currentTimeMillis() / 1000
+      val shown = currentMarkersOnMap()
+      drawnAt.keys.retainAll(shown)
+      for (contact in viewModel.allContacts.values) {
+        val from = drawnAt[contact.id] ?: continue
+        val real = contact.latLng ?: continue
+        val target =
+            MarkerPrediction.predict(
+                real.latitude.value,
+                real.longitude.value,
+                contact.locationTimestamp,
+                contact.velocity,
+                contact.bearing,
+                contact.sosReason != null,
+                now,
+            )
+        val dLat = target.first - from.latitude.value
+        val dLon = target.second - from.longitude.value
+        if (dLat * dLat + dLon * dLon < 1e-14) continue // there already (~1 cm): don't redraw
+        val next = MarkerPrediction.glide(from, target)
+        drawnAt[contact.id] = next
+        moveMarkerOnMap(contact.id, next)
+      }
+    }
+  }
+
   private fun updateAllMarkers(contacts: Set<Contact>) {
     val visible = contacts.filter(viewModel::isVisible)
     currentMarkersOnMap().subtract(visible.map { it.id }.toSet()).forEach(::removeMarkerFromMap)
@@ -179,7 +217,9 @@ internal constructor(
     Timber.v("updating marker for contact: ${contact.id}")
     lifecycleScope.launch {
       contactImageBindingAdapter.run {
-        updateMarkerOnMap(contact.id, contact.latLng!!, getMarkerBitmap(contact))
+        // Keep it where it's drawn; glideMarkers carries it to the new fix instead of jumping
+        val at = drawnAt.getOrPut(contact.id) { contact.latLng!! }
+        updateMarkerOnMap(contact.id, at, getMarkerBitmap(contact))
       }
       if (contact == viewModel.currentContact.value) {
         viewModel.refreshGeocodeForContact(contact)

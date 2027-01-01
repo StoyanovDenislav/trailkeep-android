@@ -1,0 +1,1 @@
+- Smooth map: friends' dots glide between updates and briefly follow their heading while moving (never during an SOS)
